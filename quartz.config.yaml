@@ -6,7 +6,7 @@ configuration:
   enablePopovers: true
   analytics: null
   locale: fr-FR
-  baseUrl: cartographie-desordre.pages.dev
+  baseUrl: cartographiedundesordre.oeildetigre69.workers.dev
   ignorePatterns:
   - private
   - templates
