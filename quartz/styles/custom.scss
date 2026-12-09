@@ -1,0 +1,97 @@
+@use "./base.scss";
+
+// ===== Cartographie d'un désordre : thème (ciel de nuit, or, frises des Cinq Temples) =====
+
+:root[saved-theme="dark"] body {
+  background:
+    radial-gradient(1200px 600px at 20% -10%, rgba(123, 92, 200, 0.18), transparent 60%),
+    radial-gradient(900px 500px at 90% 0%, rgba(232, 190, 106, 0.08), transparent 60%),
+    var(--light);
+}
+
+body { font-size: 18px; }
+h1, h2, h3, .page-title { letter-spacing: 0.02em; }
+.page-title a { font-family: "Cinzel", serif; }
+
+// Accueil : grand bandeau avec le fond d'écran
+.cdd-hero {
+  margin: 0 0 2rem;
+  min-height: 420px;
+  padding: 2.5rem 2rem;
+  border-radius: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background:
+    linear-gradient(180deg, rgba(18, 15, 38, 0.1) 0%, rgba(18, 15, 38, 0.45) 55%, rgba(18, 15, 38, 0.95) 100%),
+    url("/_images/fond.jpg") center 30% / cover no-repeat;
+  color: #fbf4e2;
+}
+.cdd-kicker { margin: 0; font-family: var(--codeFont); font-size: 0.75rem; letter-spacing: 0.22em; text-transform: uppercase; color: #e8be6a; }
+.cdd-hero-title { margin: 0.3rem 0 0; font-family: "Cinzel", serif; font-weight: 700; font-size: clamp(2.2rem, 6vw, 4.2rem); line-height: 1.02; color: #fbf4e2; }
+.cdd-hero-sub { margin: 0.8rem 0 0; max-width: 36rem; font-size: 1.15rem; line-height: 1.5; color: #e6dcc6; }
+
+// Frises des temples
+.cdd-orn { display: block; height: 6px; width: 100%; opacity: 0.9; }
+.cdd-orn-short { width: 180px; margin: -0.4rem 0 1rem; }
+.cdd-orn-egypte { background: repeating-linear-gradient(90deg, var(--secondary) 0 10px, transparent 10px 14px); }
+.cdd-orn-japon { background: radial-gradient(circle, #d65a52 2.4px, transparent 3px) 0 0 / 12px 6px repeat-x; }
+.cdd-orn-nord {
+  background:
+    linear-gradient(135deg, #4f95bd 25%, transparent 25%) -6px 0 / 12px 6px repeat-x,
+    linear-gradient(225deg, #4f95bd 25%, transparent 25%) -6px 0 / 12px 6px repeat-x;
+}
+.cdd-orn-grece {
+  background:
+    linear-gradient(#d07a4c, #d07a4c) 0 0 / 100% 2px no-repeat,
+    linear-gradient(#d07a4c, #d07a4c) 0 4px / 100% 2px no-repeat;
+}
+.cdd-orn-azteque { background: linear-gradient(45deg, transparent 50%, #2fae9c 50%) 0 0 / 12px 6px repeat-x, linear-gradient(-45deg, transparent 50%, #2fae9c 50%) 6px 0 / 12px 6px repeat-x; }
+
+// Cartes des territoires
+.cdd-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin: 1rem 0 2rem; }
+.cdd-card {
+  display: flex; flex-direction: column; gap: 0.6rem; padding: 1.2rem !important;
+  border-radius: 14px; border: 1px solid var(--lightgray);
+  background: var(--highlight); color: var(--darkgray) !important; font-weight: 400;
+  text-decoration: none; transition: border-color 0.2s, transform 0.2s;
+  strong { font-family: "Cinzel", serif; font-size: 1.25rem; color: var(--dark); }
+  span:not(.cdd-orn) { font-size: 1rem; line-height: 1.45; }
+  &:hover { border-color: var(--secondary); transform: translateY(-2px); }
+}
+.cdd-card-obs {
+  min-height: 220px; justify-content: flex-end;
+  background: linear-gradient(180deg, rgba(18, 15, 38, 0) 40%, rgba(18, 15, 38, 0.92) 100%), url("/_images/colibri.jpg") center 20% / cover no-repeat;
+  strong, span:not(.cdd-orn) { color: #fbf4e2; }
+}
+
+// Thèmes du Digest
+.cdd-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 1.5rem; }
+.cdd-chips a { padding: 0.35rem 0.9rem; border-radius: 99px; border: 1px solid var(--lightgray); font-size: 1rem; }
+
+// Qui suis-je
+.cdd-moi { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem; }
+.cdd-moi img { width: 160px; height: 160px; object-fit: cover; object-position: center 25%; border-radius: 50%; border: 3px solid #e8be6a; margin: 0; }
+.cdd-moi p { flex: 1 1 260px; }
+
+// Frise de l'agrég
+.cdd-frise { direction: rtl; display: grid; grid-auto-flow: column; grid-auto-columns: 132px; overflow-x: auto; padding-bottom: 0.8rem; margin: 1rem 0 2rem; }
+.cdd-mois {
+  direction: ltr;
+  display: flex; flex-direction: column; gap: 0.45rem; padding-right: 0.6rem;
+  i { display: block; height: 2px; background: var(--lightgray); position: relative; margin: 0.4rem 0; }
+  i::before { content: ""; position: absolute; left: 0; top: -5px; width: 10px; height: 10px; border-radius: 50%; border: 2px solid var(--gray); background: var(--light); }
+  b { font-family: var(--codeFont); font-size: 0.72rem; font-weight: 400; text-transform: uppercase; letter-spacing: 0.06em; color: #c99a3e; }
+  > span:last-child { font-size: 0.95rem; line-height: 1.35; color: var(--gray); }
+  &.jalon i::before { background: #e8be6a; border-color: #e8be6a; width: 14px; height: 14px; top: -7px; }
+  &.jalon > span:last-child { color: var(--darkgray); }
+  &.todo i::before { border: 2px dashed #e8be6a; }
+  &.todo > span:last-child { font-style: italic; }
+}
+.cdd-grade { align-self: flex-start; font-size: 0.75rem; padding: 0.2rem 0.6rem; border-radius: 99px; background: #e8be6a; color: #1a1530; white-space: nowrap; }
+.cdd-grade.vide { visibility: hidden; }
+
+// L'accueil a déjà son grand titre : on cache le titre et la date de la page
+body[data-slug="index"] .article-title,
+body[data-slug="index"] .content-meta { display: none; }
+a.internal, .center a { color: var(--secondary); }
