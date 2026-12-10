@@ -7,7 +7,7 @@ import re
 import sys
 import urllib.parse
 
-CADENAS = ('<svg aria-hidden="true" viewBox="0 0 14 16" fill="none" stroke="currentColor" stroke-width="1.6">'
+CADENAS = ('<svg aria-hidden="true" width="12" height="14" viewBox="0 0 14 16" fill="none" stroke="currentColor" stroke-width="1.6">'
            '<rect x="1.5" y="7" width="11" height="8" rx="1.5"></rect><path d="M4 7V4.5a3 3 0 0 1 6 0V7"></path></svg>')
 
 # (libellé, lien, préfixe de slug qui rend l'entrée « courante »)
@@ -32,8 +32,8 @@ def menu(slug):
         icone = CADENAS if lib.startswith("Qui suis-je") else ""
         h = urllib.parse.quote(href, safe="/#'")
         items.append(f'<li><a href="{h}"{aria}>{icone}{lib}</a></li>')
-    return ('<nav class="cdd-nav" aria-label="Menu du site"><a class="logo" href="/">✦ C·d·D</a>'
-            f'<ul>{"".join(items)}</ul></nav>')
+    return ('<nav class="cdd-nav" aria-label="Menu du site" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.4rem 1.2rem"><a class="logo" href="/">✦ C·d·D</a>'
+            f'<ul style="display:flex;flex-wrap:wrap;gap:.2rem 1.3rem;list-style:none;margin:0;padding:0">{"".join(items)}</ul></nav>')
 
 
 def main(dossier):
