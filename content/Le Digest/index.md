@@ -25,6 +25,7 @@ Chaque matin, un numéro. Ici, les articles sont rangés par thème : choisis-en
 - [[Le Digest/2026-12-07|Lundi 7 décembre 2026]]
 - [[Le Digest/2026-12-06|Dimanche 6 décembre 2026]]
 - [[Le Digest/2026-12-05|Samedi 5 décembre 2026]]
+- [[Le Digest/2026-11-25|Mercredi 25 novembre 2026]]
 - [[Le Digest/2026-11-24|Mardi 24 novembre 2026]]
 - [[Le Digest/2026-11-23|Lundi 23 novembre 2026]]
 - [[Le Digest/2026-11-22|Dimanche 22 novembre 2026]]
