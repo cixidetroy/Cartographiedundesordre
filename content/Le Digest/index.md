@@ -20,6 +20,11 @@ Chaque matin, un numéro. Ici, les articles sont rangés par thème : choisis-en
 
 ## Les numéros
 
+- [[Le Digest/2026-11-22|Dimanche 22 novembre 2026]]
+- [[Le Digest/2026-11-21|Samedi 21 novembre 2026]]
+- [[Le Digest/2026-11-20|Vendredi 20 novembre 2026]]
+- [[Le Digest/2026-11-19|Jeudi 19 novembre 2026]]
+- [[Le Digest/2026-11-18|Mercredi 18 novembre 2026]]
 - [[Le Digest/2026-11-17|Mardi 17 novembre 2026]]
 - [[Le Digest/2026-11-16|Lundi 16 novembre 2026]]
 - [[Le Digest/2026-11-15|Dimanche 15 novembre 2026]]
