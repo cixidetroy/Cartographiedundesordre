@@ -2,7 +2,7 @@
 title: "GTA VI : 212 Go et un compte à rebours"
 date: 2026-11-06
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-11-06]]"
 ---
 

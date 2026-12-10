@@ -2,7 +2,7 @@
 title: "Valve suspend la Steam Next Fest de février : les petits studios perdent leur meilleure vitrine"
 date: 2026-12-07
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-12-07]]"
 ---
 

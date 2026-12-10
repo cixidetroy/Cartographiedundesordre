@@ -2,7 +2,7 @@
 title: "Splendor (2014) : trois actions possibles, et pourtant…"
 date: 2026-11-10
 tags:
-  - digest/jeux
+  - digest/jeux-societe
 numero: "[[Le Digest/2026-11-10]]"
 ---
 

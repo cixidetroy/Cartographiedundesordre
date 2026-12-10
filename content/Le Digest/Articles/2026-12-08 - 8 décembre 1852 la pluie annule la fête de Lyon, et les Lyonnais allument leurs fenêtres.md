@@ -3,6 +3,9 @@ title: "8 décembre 1852 : la pluie annule la fête de Lyon, et les Lyonnais all
 date: 2026-12-08
 tags:
   - digest/culture
+  - digest/ca-s-est-passe
+jour: "12-08"
+annee: "1852"
 numero: "[[Le Digest/2026-12-08]]"
 ---
 

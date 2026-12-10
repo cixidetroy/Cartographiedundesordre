@@ -2,7 +2,8 @@
 title: "Épisode 5 · mars-mai 1500 : une flotte partie pour l'Inde aperçoit une montagne"
 date: 2026-12-09
 tags:
-  - digest/histoire
+  - digest/feuilleton-bresil
+episode: 5
 numero: "[[Le Digest/2026-12-09]]"
 ---
 
@@ -22,3 +23,5 @@ Le scribe de la flotte, Pero Vaz de Caminha, raconte tout cela au roi du Portuga
 > Les historiens débattent toujours pour savoir si Cabral a trouvé le Brésil par hasard ou s'il savait qu'il y avait une terre à l'ouest. Les sources divergent sur le capitaine du navire renvoyé à Lisbonne. L'âge de Cabral, le surnom d'« acte de naissance » donné à la lettre et l'origine du nom Brésil sont de mes connaissances générales.
 
 **Sources :** Wikipédia (« Pedro Álvares Cabral » et « Pero Vaz de Caminha », anglais)
+
+<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-08---%C3%A9pisode-4-%C2%B7-du-d%C3%A9but-de-notre-%C3%A8re-%C3%A0-1500-les-peuples-tupis-descendent-de-l'amazonie-jusqu'%C3%A0-la-mer"><small>← Épisode 4</small>Les peuples tupis descendent de l&#x27;Amazonie jusqu&#x27;à la mer</a><a class="droite" href="/le-digest/articles/2026-12-10---%C3%A9pisode-6-%C2%B7-1501-1530-environ-un-arbre-couleur-de-braise-donne-son-nom-au-pays"><small>Épisode 6 →</small>Un arbre couleur de braise donne son nom au pays</a></nav>

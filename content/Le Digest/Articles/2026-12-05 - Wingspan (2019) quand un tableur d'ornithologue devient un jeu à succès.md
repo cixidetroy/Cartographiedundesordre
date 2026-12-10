@@ -2,7 +2,7 @@
 title: "Wingspan (2019) : quand un tableur d'ornithologue devient un jeu à succès"
 date: 2026-12-05
 tags:
-  - digest/jeux
+  - digest/jeux-societe
 numero: "[[Le Digest/2026-12-05]]"
 ---
 

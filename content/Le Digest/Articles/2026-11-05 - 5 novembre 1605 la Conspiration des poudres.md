@@ -2,7 +2,9 @@
 title: "5 novembre 1605 : la Conspiration des poudres"
 date: 2026-11-05
 tags:
-  - digest/histoire
+  - digest/ca-s-est-passe
+jour: "11-05"
+annee: "1605"
 numero: "[[Le Digest/2026-11-05]]"
 ---
 

@@ -3,6 +3,9 @@ title: "29 octobre 1969 : « LO », le premier mot d'Internet"
 date: 2026-10-29
 tags:
   - digest/culture
+  - digest/ca-s-est-passe
+jour: "10-29"
+annee: "1969"
 numero: "[[Le Digest/2026-10-29]]"
 ---
 

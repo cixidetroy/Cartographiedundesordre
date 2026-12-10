@@ -2,7 +2,9 @@
 title: "En plus, ce jour-là… 5 décembre 1952 : le « grand smog » de Londres commence"
 date: 2026-12-05
 tags:
-  - digest/histoire
+  - digest/ca-s-est-passe
+jour: "12-05"
+annee: "1952"
 numero: "[[Le Digest/2026-12-05]]"
 ---
 

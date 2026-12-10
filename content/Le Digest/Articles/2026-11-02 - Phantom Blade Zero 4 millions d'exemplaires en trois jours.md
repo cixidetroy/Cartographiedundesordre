@@ -2,7 +2,7 @@
 title: "Phantom Blade Zero : 4 millions d'exemplaires en trois jours"
 date: 2026-11-02
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-11-02]]"
 ---
 

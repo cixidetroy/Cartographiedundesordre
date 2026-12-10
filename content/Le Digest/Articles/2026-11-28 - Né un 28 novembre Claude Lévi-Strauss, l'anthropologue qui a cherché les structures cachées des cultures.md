@@ -3,6 +3,9 @@ title: "Né un 28 novembre : Claude Lévi-Strauss, l'anthropologue qui a cherch�
 date: 2026-11-28
 tags:
   - digest/culture
+  - digest/ca-s-est-passe
+jour: "11-28"
+annee: "1908"
 numero: "[[Le Digest/2026-11-28]]"
 ---
 

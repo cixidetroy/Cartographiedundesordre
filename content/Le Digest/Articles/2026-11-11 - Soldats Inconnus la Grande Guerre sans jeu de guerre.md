@@ -2,7 +2,7 @@
 title: "Soldats Inconnus : la Grande Guerre sans jeu de guerre"
 date: 2026-11-11
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-11-11]]"
 ---
 

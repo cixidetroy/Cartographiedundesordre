@@ -16,3 +16,7 @@ if [ -d public ]; then
            -e 's/Incorrect password\. Please try again\./Ce n’est pas le bon code. Réessaie./g' "$f"
   done
 fi
+# Menu du site en haut de chaque page
+if [ -d public ]; then
+  python3 -I scripts/menu.py public
+fi

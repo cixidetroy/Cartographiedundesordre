@@ -2,7 +2,8 @@
 title: "Épisode 4 · du début de notre ère à 1500 : les peuples tupis descendent de l'Amazonie jusqu'à la mer"
 date: 2026-12-08
 tags:
-  - digest/histoire
+  - digest/feuilleton-bresil
+episode: 4
 numero: "[[Le Digest/2026-12-08]]"
 ---
 
@@ -22,3 +23,5 @@ En 1500, les peuples tupis occupent environ les trois quarts de la côte du Bré
 > Les dates de la migration (début de notre ère, vers l'an 1000) sont des estimations d'archéologues et de linguistes, discutées. Le chiffre d'un million d'habitants en 1500 est une estimation (Wikipédia anglais) ; l'ampleur réelle de l'anthropophagie rituelle est débattue par les historiens, car on la connaît surtout par des récits européens. La pauvreté des sols de la forêt, le sens du mot « Tapuia » et l'origine tupi de « jaguar », « ananas » et « tapioca » sont de mes connaissances générales.
 
 **Sources :** Wikipédia (« Tupis », portugais ; « Tupi people » et « Tupinambá people », anglais)
+
+<nav class="cdd-prevnext"><span></span><a class="droite" href="/le-digest/articles/2026-12-09---%C3%A9pisode-5-%C2%B7-mars-mai-1500-une-flotte-partie-pour-l'inde-aper%C3%A7oit-une-montagne"><small>Épisode 5 →</small>Une flotte partie pour l&#x27;Inde aperçoit une montagne</a></nav>

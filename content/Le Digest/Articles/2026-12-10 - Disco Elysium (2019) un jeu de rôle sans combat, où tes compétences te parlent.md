@@ -2,7 +2,7 @@
 title: "Disco Elysium (2019) : un jeu de rôle sans combat, où tes compétences te parlent"
 date: 2026-12-10
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-12-10]]"
 ---
 

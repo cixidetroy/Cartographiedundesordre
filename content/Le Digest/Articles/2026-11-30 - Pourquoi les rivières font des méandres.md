@@ -2,7 +2,7 @@
 title: "Pourquoi les rivières font des méandres"
 date: 2026-11-30
 tags:
-  - digest/sciences
+  - digest/physique
 numero: "[[Le Digest/2026-11-30]]"
 ---
 

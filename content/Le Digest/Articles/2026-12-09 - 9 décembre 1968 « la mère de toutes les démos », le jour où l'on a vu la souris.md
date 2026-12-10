@@ -3,6 +3,9 @@ title: "9 décembre 1968 : « la mère de toutes les démos », le jour où l'on
 date: 2026-12-09
 tags:
   - digest/culture
+  - digest/ca-s-est-passe
+jour: "12-09"
+annee: "1968"
 numero: "[[Le Digest/2026-12-09]]"
 ---
 

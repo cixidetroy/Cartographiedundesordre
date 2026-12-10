@@ -2,7 +2,7 @@
 title: "Les Aventuriers du Rail (2004) : la peur de perdre la ligne"
 date: 2026-11-18
 tags:
-  - digest/jeux
+  - digest/jeux-societe
 numero: "[[Le Digest/2026-11-18]]"
 ---
 

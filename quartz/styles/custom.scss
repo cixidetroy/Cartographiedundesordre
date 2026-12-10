@@ -95,3 +95,106 @@ h1, h2, h3, .page-title { letter-spacing: 0.02em; }
 body[data-slug="index"] .article-title,
 body[data-slug="index"] .content-meta { display: none; }
 a.internal, .center a { color: var(--secondary); }
+
+// ===== Menu du site (injecté par scripts/menu.py dans chaque page) =====
+.cdd-nav {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 0.4rem 1.2rem; margin: 0 0 1.6rem; padding: 0.6rem 0 0.8rem;
+  border-bottom: 1px solid var(--lightgray);
+  .logo { font-family: "Cormorant Garamond", "Cinzel", serif; font-size: 1.3rem; font-weight: 600; color: var(--dark); letter-spacing: 0.04em; }
+  ul { display: flex; flex-wrap: wrap; gap: 0.2rem 1.3rem; margin: 0; padding: 0; list-style: none; }
+  li { margin: 0; }
+  a { color: var(--secondary); font-size: 1.05rem; text-decoration: none; background: none; padding: 0.3rem 0; display: inline-block; }
+  a:hover { color: var(--tertiary); }
+  a[aria-current="page"] { color: var(--dark); border-bottom: 2px solid #e8be6a; }
+  svg { width: 0.8em; height: 0.9em; margin-right: 0.25em; vertical-align: -0.05em; }
+}
+
+// ===== Page du Digest =====
+.cdd-digest-tete, .cdd-creme {
+  padding: 1.6rem 1.8rem; border-radius: 18px; margin: 0 0 2rem;
+  background: #ede3cc; color: #2a2140;
+  p { color: #3d3355; }
+  h2, h3 { color: #2a2140; margin-top: 0.2rem; }
+  a.internal, a { color: #8a5a1e !important; }
+  .cdd-kicker { color: #8a5a1e; }
+}
+.cdd-cherche {
+  margin-top: 0.4rem; min-height: 44px; padding: 0 1.1rem; border-radius: 10px; cursor: pointer;
+  border: 1px solid #b9a982; background: #f7f0de; color: #5a4e70; font-family: inherit; font-size: 1.05rem; text-align: left; min-width: 260px;
+}
+.cdd-deux { display: flex; flex-wrap: wrap; gap: 1.6rem; margin-bottom: 2rem; }
+.cdd-dernier { flex: 999 1 420px; min-width: 0; h2 { margin-top: 0.2rem; } }
+.cdd-liste, .cdd-eph, .cdd-episodes, .cdd-xp, .cdd-rubriques ul { list-style: none; margin: 0; padding: 0; }
+.cdd-liste li, .cdd-eph li {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2rem 1rem;
+  padding: 0.6rem 0; margin: 0; border-top: 1px solid var(--lightgray);
+}
+.cdd-liste .rub { flex: 0 0 9.5rem; font-family: var(--codeFont); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gray); }
+.cdd-liste a, .cdd-eph a { flex: 1 1 16rem; min-width: 0; }
+.cdd-creme .cdd-eph li { border-top-color: #d5c7a6; }
+.cdd-eph .an { flex: 0 0 5.5rem; font-family: "Cinzel", serif; font-weight: 700; font-size: 1.15rem; color: #c99a3e; }
+.cdd-creme .cdd-eph .an { color: #8a5a1e; }
+.cdd-rubriques {
+  flex: 1 1 260px; align-self: flex-start; padding: 1.2rem 1.3rem; border-radius: 14px;
+  border: 1px solid var(--lightgray); background: var(--highlight);
+  h3 { margin-top: 0; }
+  li { margin: 0; border-bottom: 1px solid var(--lightgray); }
+  li:last-child { border-bottom: 0; }
+  a { display: flex; justify-content: space-between; gap: 0.8rem; align-items: center; min-height: 44px; }
+  b { font-family: var(--codeFont); font-weight: 400; font-size: 0.85rem; color: var(--gray); }
+}
+.cdd-liens { display: flex; flex-wrap: wrap; gap: 0.4rem 1.6rem; }
+.cdd-legende { display: flex; align-items: center; gap: 0.5rem; color: var(--gray); font-size: 0.95rem;
+  i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; border: 1.5px solid var(--gray); margin-left: 0.6rem; }
+  i.orig { background: #e8be6a; border-color: #e8be6a; margin-left: 0; }
+}
+.cdd-calendriers { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.2rem; margin: 1rem 0 2rem; }
+.cdd-cal {
+  padding: 1rem 1.1rem; border-radius: 14px; border: 1px solid var(--lightgray); background: var(--highlight);
+  h3 { margin: 0 0 0.6rem; }
+  .grille { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+  .grille > * { display: flex; align-items: center; justify-content: center; height: 34px; border-radius: 8px; font-size: 0.95rem; }
+  b { height: 22px !important; font-family: var(--codeFont); font-weight: 400; font-size: 0.7rem; color: var(--gray); }
+  span { color: var(--lightgray); }
+  a.num { border: 1.5px solid var(--lightgray); color: var(--dark); }
+  a.orig { background: #e8be6a; color: #1a1530 !important; font-weight: 500; }
+  a:hover { border-color: var(--secondary); }
+}
+
+// ===== Feuilletons et expériences =====
+.cdd-duo { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin: 1rem 0 2rem; }
+.cdd-bloc {
+  display: flex; flex-direction: column; gap: 0.5rem; padding: 1.3rem; border-radius: 14px;
+  border: 1px solid var(--lightgray); background: var(--highlight);
+  h3 { margin: 0.3rem 0 0; font-family: "Cinzel", serif; }
+  p { margin: 0; }
+  .cdd-gros { font-size: 1.2rem; line-height: 1.3; color: var(--dark); }
+}
+.cdd-episodes li {
+  display: flex; gap: 0.9rem; padding: 0.7rem 0.4rem; margin: 0; border-bottom: 1px solid var(--lightgray);
+  .n { flex: 0 0 3.2rem; font-family: var(--codeFont); font-size: 0.85rem; color: #c99a3e; padding-top: 0.2rem; }
+  small { display: block; color: var(--gray); }
+}
+.cdd-prevnext {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; margin-top: 2rem; padding-top: 1rem;
+  border-top: 1px solid var(--lightgray);
+  a { display: flex; flex-direction: column; max-width: 45%; min-height: 44px; }
+  a.droite { text-align: right; align-items: flex-end; }
+  small { color: var(--gray); font-size: 0.85rem; }
+}
+.cdd-xp { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 0.9rem; margin: 0.8rem 0 2rem !important;
+  li { display: flex; flex-direction: column; gap: 0.4rem; margin: 0; padding: 1rem 1.1rem; border-radius: 12px; border: 1px solid var(--lightgray); background: var(--highlight); }
+  p { margin: 0; font-size: 0.95rem; line-height: 1.45; color: var(--darkgray); }
+  small { color: var(--gray); }
+  .dom { font-family: var(--codeFont); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--tertiary); }
+}
+
+// Pages construites : pas de liste automatique du dossier, liens sans surlignage
+body[data-slug="le-digest/index"] .page-listing,
+body[data-slug="feuilletons/index"] .page-listing,
+body[data-slug="experiences/index"] .page-listing { display: none; }
+.cdd-liste a, .cdd-eph a, .cdd-episodes a, .cdd-xp a, .cdd-rubriques a, .cdd-cal a,
+.cdd-bloc a, .cdd-prevnext a, .cdd-liens a, .cdd-dernier a, .cdd-nav a { background: none !important; padding-left: 0; padding-right: 0; }
+.cdd-cal a { padding: 0 !important; }
+.cdd-cal a.orig { background: #e8be6a !important; color: #1a1530 !important; }

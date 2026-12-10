@@ -2,7 +2,7 @@
 title: "Harmonies : Crescendo, trois modules pour enrichir un jeu de paysages"
 date: 2026-12-10
 tags:
-  - digest/jeux
+  - digest/jeux-societe
 numero: "[[Le Digest/2026-12-10]]"
 ---
 

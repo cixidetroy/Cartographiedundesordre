@@ -2,7 +2,7 @@
 title: "Le grand retour des remakes : Ocarina of Time cartonne"
 date: 2026-11-21
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-11-21]]"
 ---
 

@@ -2,7 +2,7 @@
 title: "Une semaine après GTA VI, Miami fait du tourisme… dans un jeu vidéo"
 date: 2026-11-26
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-11-26]]"
 ---
 

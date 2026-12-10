@@ -2,7 +2,9 @@
 title: "En plus, ce jour-là… 10 décembre 1868 : le premier feu de circulation… explose un mois plus tard"
 date: 2026-12-10
 tags:
-  - digest/histoire
+  - digest/ca-s-est-passe
+jour: "12-10"
+annee: "1868"
 numero: "[[Le Digest/2026-12-10]]"
 ---
 

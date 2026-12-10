@@ -2,7 +2,7 @@
 title: "Phantom Blade Zero sort, et les critiques sont conquises"
 date: 2026-10-29
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-10-29]]"
 ---
 

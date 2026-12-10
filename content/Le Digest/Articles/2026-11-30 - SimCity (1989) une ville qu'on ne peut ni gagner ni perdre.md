@@ -2,7 +2,7 @@
 title: "SimCity (1989) : une ville qu'on ne peut ni gagner ni perdre"
 date: 2026-11-30
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-11-30]]"
 ---
 

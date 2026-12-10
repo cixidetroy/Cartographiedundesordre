@@ -3,6 +3,9 @@ title: "30 octobre 1974 : Ali-Foreman, le « combat dans la jungle »"
 date: 2026-10-30
 tags:
   - digest/culture
+  - digest/ca-s-est-passe
+jour: "10-30"
+annee: "1974"
 numero: "[[Le Digest/2026-10-30]]"
 ---
 

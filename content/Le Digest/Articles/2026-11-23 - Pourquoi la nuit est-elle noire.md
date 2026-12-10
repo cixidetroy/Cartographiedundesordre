@@ -2,7 +2,7 @@
 title: "Pourquoi la nuit est-elle noire ?"
 date: 2026-11-23
 tags:
-  - digest/sciences
+  - digest/physique
 numero: "[[Le Digest/2026-11-23]]"
 ---
 

@@ -2,7 +2,7 @@
 title: "Tenebris Somnia : de l'horreur en pixels… et en vrais films"
 date: 2026-10-31
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-10-31]]"
 ---
 

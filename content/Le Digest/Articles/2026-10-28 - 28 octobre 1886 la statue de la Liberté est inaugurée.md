@@ -2,7 +2,9 @@
 title: "28 octobre 1886 : la statue de la Liberté est inaugurée"
 date: 2026-10-28
 tags:
-  - digest/histoire
+  - digest/ca-s-est-passe
+jour: "10-28"
+annee: "1886"
 numero: "[[Le Digest/2026-10-28]]"
 ---
 

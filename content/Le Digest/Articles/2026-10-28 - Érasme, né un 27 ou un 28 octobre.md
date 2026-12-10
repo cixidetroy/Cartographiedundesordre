@@ -3,6 +3,8 @@ title: "Érasme, né un 27 ou un 28 octobre"
 date: 2026-10-28
 tags:
   - digest/culture
+  - digest/ca-s-est-passe
+jour: "10-28"
 numero: "[[Le Digest/2026-10-28]]"
 ---
 

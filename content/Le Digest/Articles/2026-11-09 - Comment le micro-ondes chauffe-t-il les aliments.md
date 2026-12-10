@@ -2,7 +2,7 @@
 title: "Comment le micro-ondes chauffe-t-il les aliments ?"
 date: 2026-11-09
 tags:
-  - digest/sciences
+  - digest/physique
 numero: "[[Le Digest/2026-11-09]]"
 ---
 

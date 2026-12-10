@@ -2,7 +2,7 @@
 title: "80 Days : le tour du monde réinventé en récit interactif"
 date: 2026-11-14
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-11-14]]"
 ---
 

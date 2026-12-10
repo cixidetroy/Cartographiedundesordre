@@ -2,7 +2,7 @@
 title: "GTA VI : 99 sur Metacritic, record égalé"
 date: 2026-11-18
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-11-18]]"
 ---
 

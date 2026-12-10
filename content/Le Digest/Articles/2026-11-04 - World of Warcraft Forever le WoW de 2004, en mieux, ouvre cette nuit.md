@@ -2,7 +2,7 @@
 title: "World of Warcraft: Forever : le WoW de 2004, en mieux, ouvre cette nuit"
 date: 2026-11-04
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-11-04]]"
 ---
 

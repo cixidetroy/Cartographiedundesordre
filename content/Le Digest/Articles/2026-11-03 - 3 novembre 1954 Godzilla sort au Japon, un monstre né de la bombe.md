@@ -3,6 +3,9 @@ title: "3 novembre 1954 : Godzilla sort au Japon, un monstre né de la bombe"
 date: 2026-11-03
 tags:
   - digest/culture
+  - digest/ca-s-est-passe
+jour: "11-03"
+annee: "1954"
 numero: "[[Le Digest/2026-11-03]]"
 ---
 

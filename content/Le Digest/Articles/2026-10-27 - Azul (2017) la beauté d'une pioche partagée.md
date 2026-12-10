@@ -2,7 +2,7 @@
 title: "Azul (2017) : la beauté d'une pioche partagée"
 date: 2026-10-27
 tags:
-  - digest/jeux
+  - digest/jeux-societe
 numero: "[[Le Digest/2026-10-27]]"
 ---
 

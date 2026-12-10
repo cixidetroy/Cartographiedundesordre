@@ -2,7 +2,7 @@
 title: "Pandemic (2008) : tous ensemble contre le jeu"
 date: 2026-11-21
 tags:
-  - digest/jeux
+  - digest/jeux-societe
 numero: "[[Le Digest/2026-11-21]]"
 ---
 

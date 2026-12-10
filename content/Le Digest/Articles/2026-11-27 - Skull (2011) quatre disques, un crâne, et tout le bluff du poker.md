@@ -2,7 +2,7 @@
 title: "Skull (2011) : quatre disques, un crâne, et tout le bluff du poker"
 date: 2026-11-27
 tags:
-  - digest/jeux
+  - digest/jeux-societe
 numero: "[[Le Digest/2026-11-27]]"
 ---
 

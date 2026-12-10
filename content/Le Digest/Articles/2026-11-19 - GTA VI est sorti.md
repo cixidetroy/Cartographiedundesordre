@@ -2,7 +2,7 @@
 title: "GTA VI est sorti"
 date: 2026-11-19
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-11-19]]"
 ---
 

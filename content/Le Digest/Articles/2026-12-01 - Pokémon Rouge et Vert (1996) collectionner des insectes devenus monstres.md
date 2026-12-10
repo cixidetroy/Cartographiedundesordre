@@ -2,7 +2,7 @@
 title: "Pokémon Rouge et Vert (1996) : collectionner des insectes devenus monstres"
 date: 2026-12-01
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-12-01]]"
 ---
 

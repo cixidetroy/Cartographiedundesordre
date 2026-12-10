@@ -2,7 +2,9 @@
 title: "8 décembre 1991 : dans une forêt de Biélorussie, trois hommes signent la fin de l'URSS"
 date: 2026-12-08
 tags:
-  - digest/histoire
+  - digest/ca-s-est-passe
+jour: "12-08"
+annee: "1991"
 numero: "[[Le Digest/2026-12-08]]"
 ---
 

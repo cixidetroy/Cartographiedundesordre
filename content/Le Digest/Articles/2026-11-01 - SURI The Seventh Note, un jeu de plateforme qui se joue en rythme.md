@@ -2,7 +2,7 @@
 title: "SURI : The Seventh Note, un jeu de plateforme qui se joue en rythme"
 date: 2026-11-01
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-11-01]]"
 ---
 

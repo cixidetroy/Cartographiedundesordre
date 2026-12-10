@@ -2,7 +2,7 @@
 title: "GTA VI : ouverture des téléchargements, J-9"
 date: 2026-11-10
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-11-10]]"
 ---
 

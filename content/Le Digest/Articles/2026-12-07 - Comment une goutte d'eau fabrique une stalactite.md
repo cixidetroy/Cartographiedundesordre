@@ -2,7 +2,7 @@
 title: "Comment une goutte d'eau fabrique une stalactite"
 date: 2026-12-07
 tags:
-  - digest/sciences
+  - digest/physique
 numero: "[[Le Digest/2026-12-07]]"
 ---
 

@@ -2,7 +2,7 @@
 title: "Halo a 25 ans : le jeu qui a fait vendre une console"
 date: 2026-11-15
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-11-15]]"
 ---
 

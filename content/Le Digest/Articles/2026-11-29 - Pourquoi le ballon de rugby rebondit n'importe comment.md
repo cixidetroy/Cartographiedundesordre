@@ -2,7 +2,7 @@
 title: "Pourquoi le ballon de rugby rebondit n'importe comment"
 date: 2026-11-29
 tags:
-  - digest/sciences
+  - digest/physique
 numero: "[[Le Digest/2026-11-29]]"
 ---
 

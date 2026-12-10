@@ -2,7 +2,7 @@
 title: "29 novembre 1972 : Pong, le jeu qui a lancé l'industrie"
 date: 2026-11-29
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-11-29]]"
 ---
 

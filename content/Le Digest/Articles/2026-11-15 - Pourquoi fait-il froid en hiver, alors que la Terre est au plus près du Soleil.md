@@ -2,7 +2,7 @@
 title: "Pourquoi fait-il froid en hiver, alors que la Terre est au plus près du Soleil ?"
 date: 2026-11-15
 tags:
-  - digest/sciences
+  - digest/physique
 numero: "[[Le Digest/2026-11-15]]"
 ---
 

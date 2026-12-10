@@ -2,7 +2,7 @@
 title: "7 Wonders (2010) : tout le monde joue en même temps"
 date: 2026-11-03
 tags:
-  - digest/jeux
+  - digest/jeux-societe
 numero: "[[Le Digest/2026-11-03]]"
 ---
 

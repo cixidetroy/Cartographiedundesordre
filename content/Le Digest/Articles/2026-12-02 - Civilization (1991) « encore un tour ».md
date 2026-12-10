@@ -2,7 +2,7 @@
 title: "Civilization (1991) : « encore un tour »"
 date: 2026-12-02
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-12-02]]"
 ---
 

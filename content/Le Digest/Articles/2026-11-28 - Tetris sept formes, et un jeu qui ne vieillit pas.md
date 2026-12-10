@@ -2,7 +2,7 @@
 title: "Tetris : sept formes, et un jeu qui ne vieillit pas"
 date: 2026-11-28
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-11-28]]"
 ---
 

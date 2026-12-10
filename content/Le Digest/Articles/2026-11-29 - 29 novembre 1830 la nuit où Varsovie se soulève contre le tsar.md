@@ -2,7 +2,9 @@
 title: "29 novembre 1830 : la nuit où Varsovie se soulève contre le tsar"
 date: 2026-11-29
 tags:
-  - digest/histoire
+  - digest/ca-s-est-passe
+jour: "11-29"
+annee: "1830"
 numero: "[[Le Digest/2026-11-29]]"
 ---
 

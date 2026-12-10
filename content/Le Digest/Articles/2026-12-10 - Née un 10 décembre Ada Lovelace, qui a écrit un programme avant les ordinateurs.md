@@ -3,6 +3,9 @@ title: "Née un 10 décembre : Ada Lovelace, qui a écrit un programme avant les
 date: 2026-12-10
 tags:
   - digest/culture
+  - digest/ca-s-est-passe
+jour: "12-10"
+annee: "1815"
 numero: "[[Le Digest/2026-12-10]]"
 ---
 

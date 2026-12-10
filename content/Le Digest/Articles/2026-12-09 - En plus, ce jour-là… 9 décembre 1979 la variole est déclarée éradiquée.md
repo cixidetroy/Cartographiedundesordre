@@ -2,7 +2,9 @@
 title: "En plus, ce jour-là… 9 décembre 1979 : la variole est déclarée éradiquée"
 date: 2026-12-09
 tags:
-  - digest/histoire
+  - digest/ca-s-est-passe
+jour: "12-09"
+annee: "1979"
 numero: "[[Le Digest/2026-12-09]]"
 ---
 

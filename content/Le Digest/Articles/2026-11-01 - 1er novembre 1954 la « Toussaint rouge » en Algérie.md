@@ -2,7 +2,9 @@
 title: "1er novembre 1954 : la « Toussaint rouge » en Algérie"
 date: 2026-11-01
 tags:
-  - digest/histoire
+  - digest/ca-s-est-passe
+jour: "11-01"
+annee: "1954"
 numero: "[[Le Digest/2026-11-01]]"
 ---
 

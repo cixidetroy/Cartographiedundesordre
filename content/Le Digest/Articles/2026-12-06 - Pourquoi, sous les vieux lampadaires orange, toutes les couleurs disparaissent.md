@@ -2,7 +2,7 @@
 title: "Pourquoi, sous les vieux lampadaires orange, toutes les couleurs disparaissent"
 date: 2026-12-06
 tags:
-  - digest/sciences
+  - digest/physique
 numero: "[[Le Digest/2026-12-06]]"
 ---
 

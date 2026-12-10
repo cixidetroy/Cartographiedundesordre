@@ -2,7 +2,7 @@
 title: "Catan (1995) : le jeu qui a fait parler les joueurs"
 date: 2026-10-29
 tags:
-  - digest/jeux
+  - digest/jeux-societe
 numero: "[[Le Digest/2026-10-29]]"
 ---
 

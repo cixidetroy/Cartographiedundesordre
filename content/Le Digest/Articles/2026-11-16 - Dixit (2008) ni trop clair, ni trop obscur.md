@@ -2,7 +2,7 @@
 title: "Dixit (2008) : ni trop clair, ni trop obscur"
 date: 2026-11-16
 tags:
-  - digest/jeux
+  - digest/jeux-societe
 numero: "[[Le Digest/2026-11-16]]"
 ---
 

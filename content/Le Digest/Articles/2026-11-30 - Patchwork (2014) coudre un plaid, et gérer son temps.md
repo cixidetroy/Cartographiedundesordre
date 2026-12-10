@@ -2,7 +2,7 @@
 title: "Patchwork (2014) : coudre un plaid, et gérer son temps"
 date: 2026-11-30
 tags:
-  - digest/jeux
+  - digest/jeux-societe
 numero: "[[Le Digest/2026-11-30]]"
 ---
 

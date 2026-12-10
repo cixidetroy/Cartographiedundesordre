@@ -2,7 +2,8 @@
 title: "Épisode 47 · 1420-1431 : la course au sacre de Reims"
 date: 2026-12-08
 tags:
-  - digest/histoire
+  - digest/feuilleton-france
+episode: 47
 numero: "[[Le Digest/2026-12-08]]"
 ---
 
@@ -22,3 +23,5 @@ Jeanne pousse alors le dauphin vers Reims. Pourquoi Reims, à 250 km, en plein t
 > La date de naissance de Jeanne (vers 1412) est approximative, d'où son âge. Le début du siège d'Orléans varie selon les sources, je ne l'ai pas daté. La tradition du sacre à Reims et la Sainte Ampoule sont de mes connaissances générales ; la date du traité de Troyes (1420) et la mort des deux rois en 1422 aussi. La distance Chinon-Reims est une estimation.
 
 **Sources :** Wikipédia (« Joan of Arc », anglais), Encyclopædia Britannica (« Saint Joan of Arc »)
+
+<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-07---%C3%A9pisode-46-%C2%B7-1380-1415-un-roi-devient-fou,-et-le-royaume-se-d%C3%A9chire"><small>← Épisode 46</small>Un roi devient fou, et le royaume se déchire</a><a class="droite" href="/le-digest/articles/2026-12-09---%C3%A9pisode-48-%C2%B7-1431-1453-%C3%A0-castillon,-les-canons-mettent-fin-%C3%A0-la-guerre-de-cent-ans"><small>Épisode 48 →</small>À Castillon, les canons mettent fin à la guerre de Cent Ans</a></nav>

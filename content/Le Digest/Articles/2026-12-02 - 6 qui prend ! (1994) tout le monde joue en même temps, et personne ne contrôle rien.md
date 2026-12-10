@@ -2,7 +2,7 @@
 title: "6 qui prend ! (1994) : tout le monde joue en même temps, et personne ne contrôle rien"
 date: 2026-12-02
 tags:
-  - digest/jeux
+  - digest/jeux-societe
 numero: "[[Le Digest/2026-12-02]]"
 ---
 

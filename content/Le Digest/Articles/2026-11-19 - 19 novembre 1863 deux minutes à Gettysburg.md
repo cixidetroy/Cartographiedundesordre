@@ -2,7 +2,9 @@
 title: "19 novembre 1863 : deux minutes à Gettysburg"
 date: 2026-11-19
 tags:
-  - digest/histoire
+  - digest/ca-s-est-passe
+jour: "11-19"
+annee: "1863"
 numero: "[[Le Digest/2026-11-19]]"
 ---
 

@@ -2,7 +2,7 @@
 title: "GTA VI entre à la Bibliothèque nationale de France"
 date: 2026-12-03
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-12-03]]"
 ---
 

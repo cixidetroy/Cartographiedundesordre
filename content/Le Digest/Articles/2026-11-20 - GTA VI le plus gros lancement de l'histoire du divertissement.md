@@ -2,7 +2,7 @@
 title: "GTA VI : le plus gros lancement de l'histoire du divertissement"
 date: 2026-11-20
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-11-20]]"
 ---
 

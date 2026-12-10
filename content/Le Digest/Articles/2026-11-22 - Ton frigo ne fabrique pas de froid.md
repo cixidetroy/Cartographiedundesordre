@@ -2,7 +2,7 @@
 title: "Ton frigo ne fabrique pas de froid"
 date: 2026-11-22
 tags:
-  - digest/sciences
+  - digest/physique
 numero: "[[Le Digest/2026-11-22]]"
 ---
 

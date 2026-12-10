@@ -2,7 +2,9 @@
 title: "16 novembre 1945 : construire la paix dans l'esprit des hommes"
 date: 2026-11-16
 tags:
-  - digest/histoire
+  - digest/ca-s-est-passe
+jour: "11-16"
+annee: "1945"
 numero: "[[Le Digest/2026-11-16]]"
 ---
 

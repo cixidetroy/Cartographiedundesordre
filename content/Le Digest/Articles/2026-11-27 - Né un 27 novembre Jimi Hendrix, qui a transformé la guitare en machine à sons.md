@@ -3,6 +3,9 @@ title: "Né un 27 novembre : Jimi Hendrix, qui a transformé la guitare en machi
 date: 2026-11-27
 tags:
   - digest/culture
+  - digest/ca-s-est-passe
+jour: "11-27"
+annee: "1942"
 numero: "[[Le Digest/2026-11-27]]"
 ---
 

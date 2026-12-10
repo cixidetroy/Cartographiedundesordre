@@ -2,7 +2,7 @@
 title: "Stardew Valley (2016) : un homme seul, cinq ans de travail, et la naissance du jeu « cosy »"
 date: 2026-12-08
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-12-08]]"
 ---
 

@@ -2,7 +2,9 @@
 title: "En plus, ce jour-là… 8 décembre 1980 : John Lennon est assassiné devant chez lui, à New York"
 date: 2026-12-08
 tags:
-  - digest/histoire
+  - digest/ca-s-est-passe
+jour: "12-08"
+annee: "1980"
 numero: "[[Le Digest/2026-12-08]]"
 ---
 

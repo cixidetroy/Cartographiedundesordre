@@ -2,7 +2,7 @@
 title: "Pandemic (2008) : gagner ou perdre tous ensemble"
 date: 2026-10-30
 tags:
-  - digest/jeux
+  - digest/jeux-societe
 numero: "[[Le Digest/2026-10-30]]"
 ---
 

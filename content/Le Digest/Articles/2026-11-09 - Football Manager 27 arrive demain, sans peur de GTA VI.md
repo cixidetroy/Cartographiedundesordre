@@ -2,7 +2,7 @@
 title: "Football Manager 27 arrive demain, sans peur de GTA VI"
 date: 2026-11-09
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-11-09]]"
 ---
 

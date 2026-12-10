@@ -2,7 +2,7 @@
 title: "Silver Pines, l'horreur façon Twin Peaks pour Halloween"
 date: 2026-10-27
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-10-27]]"
 ---
 

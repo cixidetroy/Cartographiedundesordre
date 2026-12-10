@@ -2,7 +2,7 @@
 title: "Pourquoi une passoire thermique coûte si cher à chauffer"
 date: 2026-11-24
 tags:
-  - digest/sciences
+  - digest/physique
 numero: "[[Le Digest/2026-11-24]]"
 ---
 

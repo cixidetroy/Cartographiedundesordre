@@ -2,7 +2,7 @@
 title: "La fresque : peindre en faisant de la chimie"
 date: 2026-12-01
 tags:
-  - digest/sciences
+  - digest/physique
 numero: "[[Le Digest/2026-12-01]]"
 ---
 

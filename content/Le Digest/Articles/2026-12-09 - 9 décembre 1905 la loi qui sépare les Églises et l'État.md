@@ -2,7 +2,9 @@
 title: "9 décembre 1905 : la loi qui sépare les Églises et l'État"
 date: 2026-12-09
 tags:
-  - digest/histoire
+  - digest/ca-s-est-passe
+jour: "12-09"
+annee: "1905"
 numero: "[[Le Digest/2026-12-09]]"
 ---
 

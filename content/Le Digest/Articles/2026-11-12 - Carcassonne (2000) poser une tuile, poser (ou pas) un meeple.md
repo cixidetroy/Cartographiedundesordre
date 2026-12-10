@@ -2,7 +2,7 @@
 title: "Carcassonne (2000) : poser une tuile, poser (ou pas) un meeple"
 date: 2026-11-12
 tags:
-  - digest/jeux
+  - digest/jeux-societe
 numero: "[[Le Digest/2026-11-12]]"
 ---
 

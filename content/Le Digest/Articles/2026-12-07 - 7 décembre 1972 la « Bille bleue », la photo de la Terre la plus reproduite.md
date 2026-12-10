@@ -3,6 +3,9 @@ title: "7 décembre 1972 : la « Bille bleue », la photo de la Terre la plus re
 date: 2026-12-07
 tags:
   - digest/culture
+  - digest/ca-s-est-passe
+jour: "12-07"
+annee: "1972"
 numero: "[[Le Digest/2026-12-07]]"
 ---
 

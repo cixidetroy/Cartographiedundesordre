@@ -2,7 +2,7 @@
 title: "Metaphor: ReFantazio débarque sur Switch 2"
 date: 2026-11-12
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-11-12]]"
 ---
 

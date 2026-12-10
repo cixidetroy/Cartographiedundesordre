@@ -2,7 +2,7 @@
 title: "Terraforming Mars (2016) : rendre une planète habitable, carte après carte"
 date: 2026-11-09
 tags:
-  - digest/jeux
+  - digest/jeux-societe
 numero: "[[Le Digest/2026-11-09]]"
 ---
 

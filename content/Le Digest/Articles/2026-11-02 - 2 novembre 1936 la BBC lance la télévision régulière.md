@@ -2,7 +2,9 @@
 title: "2 novembre 1936 : la BBC lance la télévision régulière"
 date: 2026-11-02
 tags:
-  - digest/histoire
+  - digest/ca-s-est-passe
+jour: "11-02"
+annee: "1936"
 numero: "[[Le Digest/2026-11-02]]"
 ---
 

@@ -2,7 +2,7 @@
 title: "No Man's Sky débarque sur iPhone, avec dix ans de mises à jour"
 date: 2026-10-28
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-10-28]]"
 ---
 

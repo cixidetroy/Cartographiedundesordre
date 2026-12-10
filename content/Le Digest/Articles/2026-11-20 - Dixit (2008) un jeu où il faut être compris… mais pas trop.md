@@ -2,7 +2,7 @@
 title: "Dixit (2008) : un jeu où il faut être compris… mais pas trop"
 date: 2026-11-20
 tags:
-  - digest/jeux
+  - digest/jeux-societe
 numero: "[[Le Digest/2026-11-20]]"
 ---
 

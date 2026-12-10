@@ -2,7 +2,7 @@
 title: "The Wolf Among Us revient, le grand méchant loup en détective"
 date: 2026-10-30
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-10-30]]"
 ---
 

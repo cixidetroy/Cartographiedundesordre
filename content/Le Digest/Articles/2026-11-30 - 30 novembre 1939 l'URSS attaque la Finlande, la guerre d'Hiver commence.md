@@ -2,7 +2,9 @@
 title: "30 novembre 1939 : l'URSS attaque la Finlande, la guerre d'Hiver commence"
 date: 2026-11-30
 tags:
-  - digest/histoire
+  - digest/ca-s-est-passe
+jour: "11-30"
+annee: "1939"
 numero: "[[Le Digest/2026-11-30]]"
 ---
 

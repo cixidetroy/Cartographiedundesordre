@@ -2,7 +2,8 @@
 title: "Épisode 44 · 1347-1356 : la peste noire arrive par la mer"
 date: 2026-12-05
 tags:
-  - digest/histoire
+  - digest/feuilleton-france
+episode: 44
 numero: "[[Le Digest/2026-12-05]]"
 ---
 
@@ -22,3 +23,5 @@ Un village de Bourgogne, Givry, nous montre l'ampleur du désastre, parce que so
 > La date d'arrivée à Marseille varie selon les sources (1er novembre 1347 pour plusieurs historiens, décembre ou janvier pour d'autres). Le chiffre de Givry varie aussi : Wikipédia parle de 28 à 29 enterrements par an d'ordinaire, d'autres sources d'une quarantaine ; et le nombre d'habitants du village n'est pas connu avec certitude. La mortalité est une estimation. Le rôle exact des rats et des puces reste discuté.
 
 **Sources :** Wikipédia (« Black Death in France », « Consequences of the Black Death », anglais), Hérodote.net (« 1er novembre 1347 »), Cambridge (*The Complete History of the Black Death*), Espace des sciences (entretien avec Florian Mazel, 2021)
+
+<nav class="cdd-prevnext"><span></span><a class="droite" href="/le-digest/articles/2026-12-06---%C3%A9pisode-45-%C2%B7-1356-1380-gagner-une-guerre-sans-livrer-de-grande-bataille"><small>Épisode 45 →</small>Gagner une guerre sans livrer de grande bataille</a></nav>

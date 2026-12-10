@@ -2,7 +2,9 @@
 title: "En plus, ce jour-là… 6 décembre 1917 : la Finlande déclare son indépendance"
 date: 2026-12-06
 tags:
-  - digest/histoire
+  - digest/ca-s-est-passe
+jour: "12-06"
+annee: "1917"
 numero: "[[Le Digest/2026-12-06]]"
 ---
 

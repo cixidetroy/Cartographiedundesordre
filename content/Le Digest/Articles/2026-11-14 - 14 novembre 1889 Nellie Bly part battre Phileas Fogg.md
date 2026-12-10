@@ -2,7 +2,9 @@
 title: "14 novembre 1889 : Nellie Bly part battre Phileas Fogg"
 date: 2026-11-14
 tags:
-  - digest/histoire
+  - digest/ca-s-est-passe
+jour: "11-14"
+annee: "1889"
 numero: "[[Le Digest/2026-11-14]]"
 ---
 

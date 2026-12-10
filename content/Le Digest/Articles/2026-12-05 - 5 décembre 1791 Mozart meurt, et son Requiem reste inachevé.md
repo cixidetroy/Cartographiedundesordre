@@ -3,6 +3,9 @@ title: "5 décembre 1791 : Mozart meurt, et son Requiem reste inachevé"
 date: 2026-12-05
 tags:
   - digest/culture
+  - digest/ca-s-est-passe
+jour: "12-05"
+annee: "1791"
 numero: "[[Le Digest/2026-12-05]]"
 ---
 

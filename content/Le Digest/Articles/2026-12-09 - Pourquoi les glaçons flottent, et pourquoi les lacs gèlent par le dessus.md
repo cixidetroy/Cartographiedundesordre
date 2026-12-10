@@ -2,7 +2,7 @@
 title: "Pourquoi les glaçons flottent, et pourquoi les lacs gèlent par le dessus"
 date: 2026-12-09
 tags:
-  - digest/sciences
+  - digest/physique
 numero: "[[Le Digest/2026-12-09]]"
 ---
 

@@ -2,7 +2,7 @@
 title: "Le billard, DART et la quantité de mouvement"
 date: 2026-11-25
 tags:
-  - digest/sciences
+  - digest/physique
 numero: "[[Le Digest/2026-11-25]]"
 ---
 

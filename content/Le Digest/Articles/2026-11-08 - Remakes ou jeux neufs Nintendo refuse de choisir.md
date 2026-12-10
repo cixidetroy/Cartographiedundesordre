@@ -2,7 +2,7 @@
 title: "Remakes ou jeux neufs ? Nintendo refuse de choisir"
 date: 2026-11-08
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-11-08]]"
 ---
 

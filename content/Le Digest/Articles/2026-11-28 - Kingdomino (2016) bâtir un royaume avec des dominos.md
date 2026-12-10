@@ -2,7 +2,7 @@
 title: "Kingdomino (2016) : bâtir un royaume avec des dominos"
 date: 2026-11-28
 tags:
-  - digest/jeux
+  - digest/jeux-societe
 numero: "[[Le Digest/2026-11-28]]"
 ---
 

@@ -2,7 +2,7 @@
 title: "Pourquoi le vent rend-il le froid plus « froid » ?"
 date: 2026-12-03
 tags:
-  - digest/sciences
+  - digest/physique
 numero: "[[Le Digest/2026-12-03]]"
 ---
 

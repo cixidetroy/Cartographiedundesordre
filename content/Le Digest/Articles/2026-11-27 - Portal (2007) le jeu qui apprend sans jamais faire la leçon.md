@@ -2,7 +2,7 @@
 title: "Portal (2007) : le jeu qui apprend sans jamais faire la leçon"
 date: 2026-11-27
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-11-27]]"
 ---
 

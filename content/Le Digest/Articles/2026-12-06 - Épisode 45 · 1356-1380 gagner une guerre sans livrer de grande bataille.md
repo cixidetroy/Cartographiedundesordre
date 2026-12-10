@@ -2,7 +2,8 @@
 title: "Épisode 45 · 1356-1380 : gagner une guerre sans livrer de grande bataille"
 date: 2026-12-06
 tags:
-  - digest/histoire
+  - digest/feuilleton-france
+episode: 45
 numero: "[[Le Digest/2026-12-06]]"
 ---
 
@@ -22,3 +23,5 @@ Charles V trouve l'homme qu'il lui faut : Bertrand Du Guesclin, un petit noble b
 > Les dates de 1360 (traité de Brétigny, ratifié à Calais), la rançon et l'évasion d'un fils du roi viennent de Wikipédia, qui parle de captivité « en Angleterre » ; les trois règles de la stratégie et la liste des ports anglais en 1380 sont un résumé tiré de mes connaissances générales, non revérifié. Le récit de la marche de nuit vers Pontvallain vient des chroniqueurs, qui embellissent souvent.
 
 **Sources :** Wikipédia (« Treaty of Brétigny », « Bertrand du Guesclin », anglais)
+
+<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-05---%C3%A9pisode-44-%C2%B7-1347-1356-la-peste-noire-arrive-par-la-mer"><small>← Épisode 44</small>La peste noire arrive par la mer</a><a class="droite" href="/le-digest/articles/2026-12-07---%C3%A9pisode-46-%C2%B7-1380-1415-un-roi-devient-fou,-et-le-royaume-se-d%C3%A9chire"><small>Épisode 46 →</small>Un roi devient fou, et le royaume se déchire</a></nav>

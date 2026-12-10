@@ -2,7 +2,7 @@
 title: "Les Loups-garous de Thiercelieux (2001) : la nuit tombe sur le village"
 date: 2026-11-15
 tags:
-  - digest/jeux
+  - digest/jeux-societe
 numero: "[[Le Digest/2026-11-15]]"
 ---
 

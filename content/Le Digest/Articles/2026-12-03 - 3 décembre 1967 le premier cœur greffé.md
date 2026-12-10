@@ -2,7 +2,9 @@
 title: "3 décembre 1967 : le premier cœur greffé"
 date: 2026-12-03
 tags:
-  - digest/histoire
+  - digest/ca-s-est-passe
+jour: "12-03"
+annee: "1967"
 numero: "[[Le Digest/2026-12-03]]"
 ---
 

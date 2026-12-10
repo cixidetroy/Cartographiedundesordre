@@ -2,7 +2,8 @@
 title: "Épisode 49 · 1461-1477 : Louis XI, l'araignée qui gagne sans combattre"
 date: 2026-12-10
 tags:
-  - digest/histoire
+  - digest/feuilleton-france
+episode: 49
 numero: "[[Le Digest/2026-12-10]]"
 ---
 
@@ -22,3 +23,5 @@ Charles, têtu, assiège Nancy en plein hiver. Son armée fond : le froid, la fa
 > L'effectif de l'armée de Charles varie selon les sources, de moins de 2 000 à 8 000 hommes. Le financement des mercenaires de René II par Louis XI vient de Wikipédia (« Bataille de Nancy »). La fille de Charles a épousé un prince de la famille des Habsbourg, ce qui a laissé à cette famille les terres du nord : la France n'a gardé « que » la Bourgogne et la Picardie (traité d'Arras, 1482). La tradition d'un corps à moitié dévoré par les loups est incertaine. Le « rêve de couronne » de Charles est de mes connaissances générales.
 
 **Sources :** Wikipédia (« Bataille de Nancy » et « Louis XI », français ; « Battle of Nancy », anglais)
+
+<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-09---%C3%A9pisode-48-%C2%B7-1431-1453-%C3%A0-castillon,-les-canons-mettent-fin-%C3%A0-la-guerre-de-cent-ans"><small>← Épisode 48</small>À Castillon, les canons mettent fin à la guerre de Cent Ans</a><a class="droite" href="/feuilletons/histoire-de-france"><small>Tous les épisodes</small>Histoire de France</a></nav>

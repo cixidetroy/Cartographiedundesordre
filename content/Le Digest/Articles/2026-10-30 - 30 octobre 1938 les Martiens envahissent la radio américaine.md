@@ -2,7 +2,9 @@
 title: "30 octobre 1938 : les Martiens envahissent la radio américaine"
 date: 2026-10-30
 tags:
-  - digest/histoire
+  - digest/ca-s-est-passe
+jour: "10-30"
+annee: "1938"
 numero: "[[Le Digest/2026-10-30]]"
 ---
 

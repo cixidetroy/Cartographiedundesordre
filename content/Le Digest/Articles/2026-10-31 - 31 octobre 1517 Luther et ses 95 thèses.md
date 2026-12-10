@@ -2,7 +2,9 @@
 title: "31 octobre 1517 : Luther et ses 95 thèses"
 date: 2026-10-31
 tags:
-  - digest/histoire
+  - digest/ca-s-est-passe
+jour: "10-31"
+annee: "1517"
 numero: "[[Le Digest/2026-10-31]]"
 ---
 

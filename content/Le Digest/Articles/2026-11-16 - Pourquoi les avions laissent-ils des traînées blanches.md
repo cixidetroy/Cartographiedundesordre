@@ -2,7 +2,7 @@
 title: "Pourquoi les avions laissent-ils des traînées blanches ?"
 date: 2026-11-16
 tags:
-  - digest/sciences
+  - digest/physique
 numero: "[[Le Digest/2026-11-16]]"
 ---
 

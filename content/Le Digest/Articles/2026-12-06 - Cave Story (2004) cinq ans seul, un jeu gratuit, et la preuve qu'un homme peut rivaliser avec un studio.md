@@ -2,7 +2,7 @@
 title: "Cave Story (2004) : cinq ans seul, un jeu gratuit, et la preuve qu'un homme peut rivaliser avec un studio"
 date: 2026-12-06
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-12-06]]"
 ---
 

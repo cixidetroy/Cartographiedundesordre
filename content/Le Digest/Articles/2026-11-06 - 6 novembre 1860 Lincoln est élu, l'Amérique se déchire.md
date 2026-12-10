@@ -2,7 +2,9 @@
 title: "6 novembre 1860 : Lincoln est élu, l'Amérique se déchire"
 date: 2026-11-06
 tags:
-  - digest/histoire
+  - digest/ca-s-est-passe
+jour: "11-06"
+annee: "1860"
 numero: "[[Le Digest/2026-11-06]]"
 ---
 

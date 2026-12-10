@@ -2,7 +2,7 @@
 title: "Loot boxes, monnaies virtuelles : l'Europe veut changer la façon dont les jeux font payer"
 date: 2026-11-25
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-11-25]]"
 ---
 

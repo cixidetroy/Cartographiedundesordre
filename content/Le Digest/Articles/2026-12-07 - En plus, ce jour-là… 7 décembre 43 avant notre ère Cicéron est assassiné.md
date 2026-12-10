@@ -2,7 +2,9 @@
 title: "En plus, ce jour-là… 7 décembre 43 avant notre ère : Cicéron est assassiné"
 date: 2026-12-07
 tags:
-  - digest/histoire
+  - digest/ca-s-est-passe
+jour: "12-07"
+annee: "-43"
 numero: "[[Le Digest/2026-12-07]]"
 ---
 

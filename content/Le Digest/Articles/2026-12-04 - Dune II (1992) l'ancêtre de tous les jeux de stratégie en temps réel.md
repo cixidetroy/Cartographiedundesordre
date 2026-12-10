@@ -2,7 +2,7 @@
 title: "Dune II (1992) : l'ancêtre de tous les jeux de stratégie en temps réel"
 date: 2026-12-04
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-12-04]]"
 ---
 

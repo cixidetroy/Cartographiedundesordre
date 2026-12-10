@@ -2,7 +2,9 @@
 title: "28 novembre 1520 : Magellan débouche dans un océan qu'il baptise « Pacifique »"
 date: 2026-11-28
 tags:
-  - digest/histoire
+  - digest/ca-s-est-passe
+jour: "11-28"
+annee: "1520"
 numero: "[[Le Digest/2026-11-28]]"
 ---
 

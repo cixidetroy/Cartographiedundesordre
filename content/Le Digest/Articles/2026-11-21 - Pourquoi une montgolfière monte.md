@@ -2,7 +2,7 @@
 title: "Pourquoi une montgolfière monte"
 date: 2026-11-21
 tags:
-  - digest/sciences
+  - digest/physique
 numero: "[[Le Digest/2026-11-21]]"
 ---
 

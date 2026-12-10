@@ -2,7 +2,7 @@
 title: "Just One (2018) : faire deviner un mot, sans dire la même chose que les autres"
 date: 2026-11-29
 tags:
-  - digest/jeux
+  - digest/jeux-societe
 numero: "[[Le Digest/2026-11-29]]"
 ---
 

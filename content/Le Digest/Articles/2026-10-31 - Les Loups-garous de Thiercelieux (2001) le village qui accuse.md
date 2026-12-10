@@ -2,7 +2,7 @@
 title: "Les Loups-garous de Thiercelieux (2001) : le village qui accuse"
 date: 2026-10-31
 tags:
-  - digest/jeux
+  - digest/jeux-societe
 numero: "[[Le Digest/2026-10-31]]"
 ---
 

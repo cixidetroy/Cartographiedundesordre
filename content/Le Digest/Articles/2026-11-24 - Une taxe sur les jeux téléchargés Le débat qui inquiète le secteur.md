@@ -2,7 +2,7 @@
 title: "Une taxe sur les jeux téléchargés ? Le débat qui inquiète le secteur"
 date: 2026-11-24
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-11-24]]"
 ---
 

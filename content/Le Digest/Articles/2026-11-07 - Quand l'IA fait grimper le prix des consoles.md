@@ -2,7 +2,7 @@
 title: "Quand l'IA fait grimper le prix des consoles"
 date: 2026-11-07
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-11-07]]"
 ---
 

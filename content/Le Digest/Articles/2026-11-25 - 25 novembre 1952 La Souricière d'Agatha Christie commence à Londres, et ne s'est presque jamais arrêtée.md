@@ -3,6 +3,9 @@ title: "25 novembre 1952 : La Souricière d'Agatha Christie commence à Londres,
 date: 2026-11-25
 tags:
   - digest/culture
+  - digest/ca-s-est-passe
+jour: "11-25"
+annee: "1952"
 numero: "[[Le Digest/2026-11-25]]"
 ---
 

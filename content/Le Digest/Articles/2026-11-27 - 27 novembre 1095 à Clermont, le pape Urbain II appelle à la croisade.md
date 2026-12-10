@@ -2,7 +2,9 @@
 title: "27 novembre 1095 : à Clermont, le pape Urbain II appelle à la croisade"
 date: 2026-11-27
 tags:
-  - digest/histoire
+  - digest/ca-s-est-passe
+jour: "11-27"
+annee: "1095"
 numero: "[[Le Digest/2026-11-27]]"
 ---
 

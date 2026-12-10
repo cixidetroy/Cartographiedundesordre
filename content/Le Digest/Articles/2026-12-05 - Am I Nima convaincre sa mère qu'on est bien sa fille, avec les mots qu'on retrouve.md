@@ -2,7 +2,7 @@
 title: "Am I Nima : convaincre sa mère qu'on est bien sa fille, avec les mots qu'on retrouve"
 date: 2026-12-05
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-12-05]]"
 ---
 

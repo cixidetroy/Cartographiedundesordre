@@ -2,7 +2,9 @@
 title: "4 novembre 1922 : une marche dans le sable, et Toutânkhamon"
 date: 2026-11-04
 tags:
-  - digest/histoire
+  - digest/ca-s-est-passe
+jour: "11-04"
+annee: "1922"
 numero: "[[Le Digest/2026-11-04]]"
 ---
 

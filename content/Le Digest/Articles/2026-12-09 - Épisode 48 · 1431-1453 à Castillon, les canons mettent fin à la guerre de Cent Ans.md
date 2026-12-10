@@ -2,7 +2,8 @@
 title: "Épisode 48 · 1431-1453 : à Castillon, les canons mettent fin à la guerre de Cent Ans"
 date: 2026-12-09
 tags:
-  - digest/histoire
+  - digest/feuilleton-france
+episode: 48
 numero: "[[Le Digest/2026-12-09]]"
 ---
 
@@ -22,3 +23,5 @@ Talbot attaque. Ses hommes arrivent devant le fossé et sont fauchés par les bo
 > La mort de Talbot est racontée ainsi par la tradition, mais les historiens en discutent les détails. Le nombre de canons (« jusqu'à 300 ») et les pertes sont des estimations. Les reprises de Paris (1436), de la Normandie (1450) et de Bordeaux (1451), le commerce du vin et le fait que Calais reste anglaise jusqu'en 1558 sont de mes connaissances générales. La distance Castillon-Bordeaux est une estimation.
 
 **Sources :** Wikipédia (« Battle of Castillon », anglais)
+
+<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-08---%C3%A9pisode-47-%C2%B7-1420-1431-la-course-au-sacre-de-reims"><small>← Épisode 47</small>La course au sacre de Reims</a><a class="droite" href="/le-digest/articles/2026-12-10---%C3%A9pisode-49-%C2%B7-1461-1477-louis-xi,-l'araign%C3%A9e-qui-gagne-sans-combattre"><small>Épisode 49 →</small>Louis XI, l&#x27;araignée qui gagne sans combattre</a></nav>

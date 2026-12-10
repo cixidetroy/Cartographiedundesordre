@@ -2,7 +2,7 @@
 title: "GTA VI : la semaine la plus attendue de l'histoire du jeu vidéo"
 date: 2026-11-16
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-11-16]]"
 ---
 

@@ -2,7 +2,7 @@
 title: "Dune: Imperium (2020) : cartes et ouvriers sur Arrakis"
 date: 2026-12-04
 tags:
-  - digest/jeux
+  - digest/jeux-societe
 numero: "[[Le Digest/2026-12-04]]"
 ---
 

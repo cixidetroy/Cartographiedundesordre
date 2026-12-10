@@ -3,6 +3,9 @@ title: "Né un 30 novembre : Mark Twain, l'homme du Mississippi"
 date: 2026-11-30
 tags:
   - digest/culture
+  - digest/ca-s-est-passe
+jour: "11-30"
+annee: "1835"
 numero: "[[Le Digest/2026-11-30]]"
 ---
 

@@ -2,7 +2,7 @@
 title: "GTA VI, premier week-end : un jeu qu'on ne lâche plus"
 date: 2026-11-22
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-11-22]]"
 ---
 

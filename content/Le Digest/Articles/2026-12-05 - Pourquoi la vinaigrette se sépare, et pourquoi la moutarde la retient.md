@@ -2,7 +2,7 @@
 title: "Pourquoi la vinaigrette se sépare, et pourquoi la moutarde la retient"
 date: 2026-12-05
 tags:
-  - digest/sciences
+  - digest/physique
 numero: "[[Le Digest/2026-12-05]]"
 ---
 

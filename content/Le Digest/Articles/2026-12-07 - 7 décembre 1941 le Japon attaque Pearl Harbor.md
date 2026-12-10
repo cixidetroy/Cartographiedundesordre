@@ -2,7 +2,9 @@
 title: "7 décembre 1941 : le Japon attaque Pearl Harbor"
 date: 2026-12-07
 tags:
-  - digest/histoire
+  - digest/ca-s-est-passe
+jour: "12-07"
+annee: "1941"
 numero: "[[Le Digest/2026-12-07]]"
 ---
 

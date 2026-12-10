@@ -2,7 +2,7 @@
 title: "Hollow Knight: Silksong : l'extension gratuite Sea of Sorrow arrive vendredi"
 date: 2026-12-09
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-12-09]]"
 ---
 

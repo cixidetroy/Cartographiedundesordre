@@ -2,7 +2,9 @@
 title: "9 novembre 1970 : « La France est veuve »"
 date: 2026-11-09
 tags:
-  - digest/histoire
+  - digest/ca-s-est-passe
+jour: "11-09"
+annee: "1970"
 numero: "[[Le Digest/2026-11-09]]"
 ---
 

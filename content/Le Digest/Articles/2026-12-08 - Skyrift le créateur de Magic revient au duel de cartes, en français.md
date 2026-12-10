@@ -2,7 +2,7 @@
 title: "Skyrift : le créateur de Magic revient au duel de cartes, en français"
 date: 2026-12-08
 tags:
-  - digest/jeux
+  - digest/jeux-societe
 numero: "[[Le Digest/2026-12-08]]"
 ---
 

@@ -2,7 +2,8 @@
 title: "Épisode 6 · 1501-1530 environ : un arbre couleur de braise donne son nom au pays"
 date: 2026-12-10
 tags:
-  - digest/histoire
+  - digest/feuilleton-bresil
+episode: 6
 numero: "[[Le Digest/2026-12-10]]"
 ---
 
@@ -22,3 +23,5 @@ Reste un problème : les Portugais sont une poignée, et les troncs, lourds, pou
 > Le contrat de 1502 est perdu, ses termes viennent d'une lettre de l'époque ; une autre source parle d'un bail de dix ans contre 4 000 ducats par an, peut-être à partir de 1505. Les outils de fer (haches, couteaux), souvent cités comme monnaie d'échange, ne figurent pas dans les sources. L'origine du nom (« braise ») est l'explication courante, que les sources ne détaillent pas.
 
 **Sources :** Wikipédia (« Brazilwood » et « Fernão de Loronha », anglais ; « Ciclo do pau-brasil », portugais)
+
+<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-09---%C3%A9pisode-5-%C2%B7-mars-mai-1500-une-flotte-partie-pour-l'inde-aper%C3%A7oit-une-montagne"><small>← Épisode 5</small>Une flotte partie pour l&#x27;Inde aperçoit une montagne</a><a class="droite" href="/feuilletons/histoire-du-br%C3%A9sil"><small>Tous les épisodes</small>Histoire du Brésil</a></nav>

@@ -3,6 +3,9 @@ title: "1er novembre 1512 : le plafond de la chapelle Sixtine se dévoile"
 date: 2026-11-01
 tags:
   - digest/culture
+  - digest/ca-s-est-passe
+jour: "11-01"
+annee: "1512"
 numero: "[[Le Digest/2026-11-01]]"
 ---
 

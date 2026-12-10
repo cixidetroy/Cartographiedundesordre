@@ -2,7 +2,9 @@
 title: "7 novembre 1917 : les bolcheviks prennent le pouvoir"
 date: 2026-11-07
 tags:
-  - digest/histoire
+  - digest/ca-s-est-passe
+jour: "11-07"
+annee: "1917"
 numero: "[[Le Digest/2026-11-07]]"
 ---
 

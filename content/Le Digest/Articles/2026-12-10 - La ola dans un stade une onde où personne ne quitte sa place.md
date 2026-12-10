@@ -2,7 +2,7 @@
 title: "La ola dans un stade : une onde où personne ne quitte sa place"
 date: 2026-12-10
 tags:
-  - digest/sciences
+  - digest/physique
 numero: "[[Le Digest/2026-12-10]]"
 ---
 

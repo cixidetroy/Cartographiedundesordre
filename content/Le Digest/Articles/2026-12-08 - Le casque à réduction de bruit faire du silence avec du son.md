@@ -2,7 +2,7 @@
 title: "Le casque à réduction de bruit : faire du silence avec du son"
 date: 2026-12-08
 tags:
-  - digest/sciences
+  - digest/physique
 numero: "[[Le Digest/2026-12-08]]"
 ---
 

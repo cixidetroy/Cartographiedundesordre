@@ -2,7 +2,7 @@
 title: "Comment une odeur voyage jusqu'à ton nez"
 date: 2026-11-27
 tags:
-  - digest/sciences
+  - digest/physique
 numero: "[[Le Digest/2026-11-27]]"
 ---
 

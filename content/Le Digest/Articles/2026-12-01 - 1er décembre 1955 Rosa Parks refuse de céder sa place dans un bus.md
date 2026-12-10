@@ -2,7 +2,9 @@
 title: "1er décembre 1955 : Rosa Parks refuse de céder sa place dans un bus"
 date: 2026-12-01
 tags:
-  - digest/histoire
+  - digest/ca-s-est-passe
+jour: "12-01"
+annee: "1955"
 numero: "[[Le Digest/2026-12-01]]"
 ---
 

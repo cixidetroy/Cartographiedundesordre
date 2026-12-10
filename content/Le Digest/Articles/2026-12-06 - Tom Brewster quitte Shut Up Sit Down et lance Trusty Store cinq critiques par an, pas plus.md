@@ -2,7 +2,7 @@
 title: "Tom Brewster quitte Shut Up & Sit Down et lance Trusty Store : cinq critiques par an, pas plus"
 date: 2026-12-06
 tags:
-  - digest/jeux
+  - digest/jeux-societe
 numero: "[[Le Digest/2026-12-06]]"
 ---
 

@@ -2,7 +2,7 @@
 title: "L'effet GTA VI : une semaine sans sorties"
 date: 2026-11-23
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-11-23]]"
 ---
 

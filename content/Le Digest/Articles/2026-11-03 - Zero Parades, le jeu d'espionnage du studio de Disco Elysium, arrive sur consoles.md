@@ -2,7 +2,7 @@
 title: "Zero Parades, le jeu d'espionnage du studio de Disco Elysium, arrive sur consoles"
 date: 2026-11-03
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-11-03]]"
 ---
 

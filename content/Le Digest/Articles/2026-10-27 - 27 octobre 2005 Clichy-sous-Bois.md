@@ -2,7 +2,9 @@
 title: "27 octobre 2005 : Clichy-sous-Bois"
 date: 2026-10-27
 tags:
-  - digest/histoire
+  - digest/ca-s-est-passe
+jour: "10-27"
+annee: "2005"
 numero: "[[Le Digest/2026-10-27]]"
 ---
 

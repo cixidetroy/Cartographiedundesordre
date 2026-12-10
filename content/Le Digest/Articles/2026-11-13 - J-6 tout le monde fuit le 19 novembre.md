@@ -2,7 +2,7 @@
 title: "J-6 : tout le monde fuit le 19 novembre"
 date: 2026-11-13
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-11-13]]"
 ---
 

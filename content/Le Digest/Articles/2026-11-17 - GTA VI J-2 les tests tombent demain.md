@@ -2,7 +2,7 @@
 title: "GTA VI J-2 : les tests tombent demain"
 date: 2026-11-17
 tags:
-  - digest/jeux
+  - digest/jeux-video
 numero: "[[Le Digest/2026-11-17]]"
 ---
 

@@ -2,7 +2,7 @@
 title: "Codenames (2015) : un mot pour en faire deviner plusieurs"
 date: 2026-11-06
 tags:
-  - digest/jeux
+  - digest/jeux-societe
 numero: "[[Le Digest/2026-11-06]]"
 ---
 

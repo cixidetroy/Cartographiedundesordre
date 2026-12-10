@@ -2,7 +2,7 @@
 title: "Mysterium (2015) : un fantôme qui ne parle qu'en images"
 date: 2026-12-01
 tags:
-  - digest/jeux
+  - digest/jeux-societe
 numero: "[[Le Digest/2026-12-01]]"
 ---
 

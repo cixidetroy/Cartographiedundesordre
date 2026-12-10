@@ -2,7 +2,8 @@
 title: "Épisode 46 · 1380-1415 : un roi devient fou, et le royaume se déchire"
 date: 2026-12-07
 tags:
-  - digest/histoire
+  - digest/feuilleton-france
+episode: 46
 numero: "[[Le Digest/2026-12-07]]"
 ---
 
@@ -22,3 +23,5 @@ De l'autre côté de la Manche, le roi d'Angleterre observe cette France divisé
 > L'âge du roi en 1380 varie selon les sources (11 ans selon Britannica, 12 selon Wikipédia) ; le récit de la forêt du Mans (le vieil homme, la lance, quatre morts) vient du chroniqueur Froissart, repris par Wikipédia ; le nombre de crises (des dizaines, 52 selon l'historien Bernard Guenée) aussi. Le récit d'Azincourt (terrain boueux, archers, date du 25 octobre) est de mes connaissances générales, non revérifié.
 
 **Sources :** Wikipédia (« Charles VI (roi de France) »), Encyclopædia Britannica (« Charles VI, king of France »)
+
+<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-06---%C3%A9pisode-45-%C2%B7-1356-1380-gagner-une-guerre-sans-livrer-de-grande-bataille"><small>← Épisode 45</small>Gagner une guerre sans livrer de grande bataille</a><a class="droite" href="/le-digest/articles/2026-12-08---%C3%A9pisode-47-%C2%B7-1420-1431-la-course-au-sacre-de-reims"><small>Épisode 47 →</small>La course au sacre de Reims</a></nav>

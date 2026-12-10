@@ -2,7 +2,7 @@
 title: "Pourquoi le soleil couchant est-il rouge ?"
 date: 2026-11-14
 tags:
-  - digest/sciences
+  - digest/physique
 numero: "[[Le Digest/2026-11-14]]"
 ---
 

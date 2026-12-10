@@ -2,7 +2,9 @@
 title: "11 novembre 1918 : la onzième heure du onzième jour"
 date: 2026-11-11
 tags:
-  - digest/histoire
+  - digest/ca-s-est-passe
+jour: "11-11"
+annee: "1918"
 numero: "[[Le Digest/2026-11-11]]"
 ---
 
