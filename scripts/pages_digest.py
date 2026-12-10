@@ -364,7 +364,6 @@ def page_digest(arts, numeros, url, par_jour, feuil, xs):
 
     # calendrier
     L.append('<h2 id="tous-les-numeros">Tous les numéros</h2>\n')
-    L.append('<p class="cdd-legende"><i class="orig"></i>texte d\'origine <i></i>numéro réécrit</p>\n')
     L.append('<div class="cdd-calendriers">')
     mois = sorted({d[:7] for d in dates})
     for ym in reversed(mois):
@@ -377,7 +376,7 @@ def page_digest(arts, numeros, url, par_jour, feuil, xs):
         for d in range(1, nb + 1):
             iso = f"{ym}-{d:02d}"
             if iso in dates:
-                cls = "orig" if iso in originaux else "num"
+                cls = "num"
                 L.append(f'<a class="{cls}" href="{url[DIGEST / (iso + ".md")]}" title="{date_longue(iso)}">{d}</a>')
             else:
                 L.append(f"<span>{d}</span>")

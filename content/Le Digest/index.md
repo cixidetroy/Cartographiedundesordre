@@ -44,8 +44,6 @@ description: Mon journal du matin, rangé par numéro, par rubrique et par date.
 
 <h2 id="tous-les-numeros">Tous les numéros</h2>
 
-<p class="cdd-legende"><i class="orig"></i>texte d'origine <i></i>numéro réécrit</p>
-
 <div class="cdd-calendriers">
 <div class="cdd-cal"><h3>Décembre 2026</h3><div class="grille"><b>L</b><b>M</b><b>M</b><b>J</b><b>V</b><b>S</b><b>D</b>
 <span></span>
@@ -53,12 +51,12 @@ description: Mon journal du matin, rangé par numéro, par rubrique et par date.
 <a class="num" href="/le-digest/2026-12-02" title="Mercredi 2 décembre 2026">2</a>
 <a class="num" href="/le-digest/2026-12-03" title="Jeudi 3 décembre 2026">3</a>
 <a class="num" href="/le-digest/2026-12-04" title="Vendredi 4 décembre 2026">4</a>
-<a class="orig" href="/le-digest/2026-12-05" title="Samedi 5 décembre 2026">5</a>
-<a class="orig" href="/le-digest/2026-12-06" title="Dimanche 6 décembre 2026">6</a>
-<a class="orig" href="/le-digest/2026-12-07" title="Lundi 7 décembre 2026">7</a>
-<a class="orig" href="/le-digest/2026-12-08" title="Mardi 8 décembre 2026">8</a>
-<a class="orig" href="/le-digest/2026-12-09" title="Mercredi 9 décembre 2026">9</a>
-<a class="orig" href="/le-digest/2026-12-10" title="Jeudi 10 décembre 2026">10</a>
+<a class="num" href="/le-digest/2026-12-05" title="Samedi 5 décembre 2026">5</a>
+<a class="num" href="/le-digest/2026-12-06" title="Dimanche 6 décembre 2026">6</a>
+<a class="num" href="/le-digest/2026-12-07" title="Lundi 7 décembre 2026">7</a>
+<a class="num" href="/le-digest/2026-12-08" title="Mardi 8 décembre 2026">8</a>
+<a class="num" href="/le-digest/2026-12-09" title="Mercredi 9 décembre 2026">9</a>
+<a class="num" href="/le-digest/2026-12-10" title="Jeudi 10 décembre 2026">10</a>
 <span>11</span>
 <span>12</span>
 <span>13</span>
