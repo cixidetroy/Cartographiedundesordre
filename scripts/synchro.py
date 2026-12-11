@@ -110,6 +110,7 @@ def main():
                             str(CONTENT / "Le Digest" / "Articles")], check=True, capture_output=True)
             digest.append(p)
     subprocess.run(["python3", "-I", str(ROOT / "scripts" / "pages_digest.py")], check=True, capture_output=True)
+    subprocess.run(["python3", "-I", str(ROOT / "scripts" / "page_nebula.py")], check=True, capture_output=True)
 
     MANIFESTE.write_text(json.dumps(sorted(publies), ensure_ascii=False, indent=0),
                          encoding="utf-8")

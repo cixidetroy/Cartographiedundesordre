@@ -199,3 +199,48 @@ body[data-slug="experiences/index"] .page-listing { display: none; }
 .cdd-cal a { padding: 0 !important; }
 .cdd-cal a.orig { background: #e8be6a !important; color: #1a1530 !important; }
 .cdd-cal a.num { border-color: rgba(232, 190, 106, 0.55); }
+
+// ===== Parcours Nebula =====
+body[data-slug="parcours-nebula/index"] .page-listing { display: none; }
+.cdd-neb-total { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.3rem 0.8rem; margin: 0 0 1rem;
+  .n { font-family: "Cinzel", serif; font-size: 2.6rem; font-weight: 700; color: #c99a3e; line-height: 1; }
+  .sur { color: var(--darkgray); font-size: 1.1rem; }
+  .barre { flex: 1 0 100%; }
+}
+.cdd-neb-total .barre, .cdd-neb-cats .barre { display: block; height: 6px; border-radius: 3px; background: var(--lightgray); overflow: hidden;
+  span { display: block; height: 100%; min-width: 2px; background: #e8be6a; border-radius: 3px; } }
+.cdd-neb-cats { list-style: none; margin: 0 0 2rem !important; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 0.8rem 1.4rem;
+  li { margin: 0; display: flex !important; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.3rem; text-align: left; }
+  .c { font-family: var(--codeFont); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gray); }
+  .v { font-family: var(--codeFont); font-size: 0.8rem; color: var(--darkgray); }
+  .c { flex: 1 1 auto; text-align: left !important; }
+  .barre { flex: 1 0 100%; }
+}
+.cdd-neb-liste { list-style: none; margin: 0.6rem 0 1.6rem !important; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 0.8rem;
+  li { margin: 0; display: flex; flex-direction: column; gap: 0.25rem; padding: 1rem 1.1rem; border-radius: 12px; border: 1px solid var(--lightgray); background: var(--highlight); }
+  li:first-child .k { color: #c99a3e; }
+  .k { font-family: var(--codeFont); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--tertiary); }
+  .t { font-size: 1.15rem; line-height: 1.3; color: var(--dark); }
+  .vo { font-style: italic; color: var(--gray); font-size: 0.92rem; }
+  .m { color: var(--gray); font-size: 0.9rem; }
+  a { background: none !important; padding: 0 !important; }
+}
+.cdd-neb-dec { margin: 0 0 0.6rem; border: 1px solid var(--lightgray); border-radius: 12px; padding: 0 1.1rem;
+  summary { cursor: pointer; min-height: 48px; display: flex; align-items: center; justify-content: space-between; font-family: "Cinzel", serif; font-size: 1.15rem; color: var(--dark); }
+  summary span { font-family: var(--codeFont); font-size: 0.8rem; color: var(--gray); }
+  h3 { margin: 1rem 0 0.3rem; font-family: "Cinzel", serif; }
+  h3 a { background: none !important; padding: 0 !important; }
+}
+.cdd-neb-table { width: 100%; border-collapse: collapse; margin: 0 0 0.8rem;
+  td { padding: 0.45rem 0.4rem; border-top: 1px solid var(--lightgray); vertical-align: baseline; }
+  .c { width: 8.5rem; font-family: var(--codeFont); font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--gray); }
+  .a { display: block; font-size: 0.85rem; color: var(--gray); }
+  .s { width: 7rem; font-size: 0.88rem; color: var(--gray); }
+  .n { width: 3.5rem; text-align: right; font-family: var(--codeFont); font-size: 0.85rem; }
+  tr.fait .s { color: #c99a3e; } tr.fait .t { color: var(--dark); }
+  tr.cours .s { color: var(--secondary); }
+  a { background: none !important; padding: 0 !important; }
+  .dg { display: block; font-size: 0.8rem; }
+}
+@media (max-width: 600px) { .cdd-neb-table .c { display: none; } }
+.cdd-neb-src { color: var(--gray); font-size: 0.9rem; margin-top: 1.5rem; }
