@@ -21,5 +21,5 @@ Statuts possibles : à lire / à voir / à jouer, envie, en cours, lu / vu / jou
 | Nouvelle longue | The Doors of His Face, the Lamps of His Mouth | Les Portes de son visage, les lampes de sa bouche | Roger Zelazny | lu | 6,5 |  |
 | Roman court | He Who Shapes | Le Façonneur | Roger Zelazny | lu | 7,5 |  |
 | Roman court | The Saliva Tree | L'Arbre à salive | Brian W. Aldiss | lu | 5,5 |  |
-| Roman | Dune | Dune | Frank Herbert | à lire |  |  |
+| Roman | Dune | Dune | Frank Herbert | lu |  |  |
 <!-- /parcours -->

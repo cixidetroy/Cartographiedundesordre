@@ -17,6 +17,7 @@ ENTREES = [
     ("Le Digest", "/le-digest/", "le-digest"),
     ("Feuilletons", "/feuilletons/", "feuilletons"),
     ("Expériences", "/experiences/", "experiences"),
+    ("Parcours Nebula", "/parcours-nebula/", "parcours-nebula"),
     ("L'entretien du jour", "/jardin/entretiens/", "jardin/entretiens"),
     ("Qui suis-je ?", "/jardin/qui-suis-je", "jardin/qui-suis-je"),
 ]

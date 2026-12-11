@@ -44,9 +44,9 @@
     **Note : 6,5 / 10**
 20. **[[The Saliva Tree]]** (_L’Arbre à salive_) — [[Brian W. Aldiss]]  
     **Note : 5,5 / 10**
-21. **[[Rabbit Test]]** — [[Gretchen Felker-Martin]]  
+21. **[[Rabbit Test]]** — [[Samantha Mills]]  
     **Note : 8 / 10**
-22. **[[If You Find Yourself Speaking to God, Address God with the Informal You]]** — [[Sam J. Miller]]  
+22. **[[If You Find Yourself Speaking to God, Address God with the Informal You]]** — [[John Chu]]  
     **Note : 8,5 / 10**
 
 ## 🍂 Automne 2025
