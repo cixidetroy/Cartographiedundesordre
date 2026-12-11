@@ -3,6 +3,7 @@ title: "Épisode 5 · mars-mai 1500 : une flotte partie pour l'Inde aperçoit un
 date: 2026-12-09
 tags:
   - digest/feuilleton-bresil
+  - histoire/bresil
 episode: 5
 numero: "[[Le Digest/2026-12-09]]"
 ---

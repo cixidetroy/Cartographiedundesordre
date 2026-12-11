@@ -3,6 +3,7 @@ title: "10 décembre 1948 : la Déclaration universelle des droits de l'homme"
 date: 2026-12-10
 tags:
   - digest/ca-s-est-passe
+  - histoire/xxe
 jour: "12-10"
 annee: "1948"
 numero: "[[Le Digest/2026-12-10]]"

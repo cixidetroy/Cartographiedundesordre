@@ -3,6 +3,8 @@ title: "Azul (2017) : la beauté d'un choix simple"
 date: 2026-11-23
 tags:
   - digest/jeux-societe
+  - jeu/draft
+  - jeu/tuiles
 numero: "[[Le Digest/2026-11-23]]"
 ---
 

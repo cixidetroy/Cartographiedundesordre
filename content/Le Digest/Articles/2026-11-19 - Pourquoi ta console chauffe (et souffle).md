@@ -3,6 +3,7 @@ title: "Pourquoi ta console chauffe (et souffle)"
 date: 2026-11-19
 tags:
   - digest/physique
+  - physique/thermo
 numero: "[[Le Digest/2026-11-19]]"
 ---
 

@@ -3,6 +3,8 @@ title: "Azul (2017) : quand prendre, c'est aussi donner"
 date: 2026-11-04
 tags:
   - digest/jeux-societe
+  - jeu/draft
+  - jeu/tuiles
 numero: "[[Le Digest/2026-11-04]]"
 ---
 

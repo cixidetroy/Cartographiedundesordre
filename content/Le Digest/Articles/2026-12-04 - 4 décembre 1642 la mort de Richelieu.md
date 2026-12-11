@@ -3,6 +3,7 @@ title: "4 décembre 1642 : la mort de Richelieu"
 date: 2026-12-04
 tags:
   - digest/ca-s-est-passe
+  - histoire/epoque-moderne
 jour: "12-04"
 annee: "1642"
 numero: "[[Le Digest/2026-12-04]]"

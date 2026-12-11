@@ -3,6 +3,7 @@ title: "18 novembre 1883 : le jour des deux midis"
 date: 2026-11-18
 tags:
   - digest/ca-s-est-passe
+  - histoire/xixe
 jour: "11-18"
 annee: "1883"
 numero: "[[Le Digest/2026-11-18]]"

@@ -3,6 +3,7 @@ title: "Dixit (2008) : raconter juste ce qu'il faut"
 date: 2026-11-01
 tags:
   - digest/jeux-societe
+  - jeu/narration
 numero: "[[Le Digest/2026-11-01]]"
 ---
 

@@ -3,6 +3,8 @@ title: "7 Wonders (2010) : choisir une carte, passer le reste"
 date: 2026-11-11
 tags:
   - digest/jeux-societe
+  - jeu/draft
+  - jeu/simultane
 numero: "[[Le Digest/2026-11-11]]"
 ---
 

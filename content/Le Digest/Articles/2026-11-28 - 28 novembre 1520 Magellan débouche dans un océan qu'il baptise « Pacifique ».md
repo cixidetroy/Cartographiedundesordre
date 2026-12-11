@@ -3,6 +3,7 @@ title: "28 novembre 1520 : Magellan débouche dans un océan qu'il baptise « Pa
 date: 2026-11-28
 tags:
   - digest/ca-s-est-passe
+  - histoire/renaissance
 jour: "11-28"
 annee: "1520"
 numero: "[[Le Digest/2026-11-28]]"

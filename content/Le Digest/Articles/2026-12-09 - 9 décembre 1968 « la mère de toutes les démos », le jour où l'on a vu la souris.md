@@ -4,6 +4,7 @@ date: 2026-12-09
 tags:
   - digest/culture
   - digest/ca-s-est-passe
+  - histoire/xxe
 jour: "12-09"
 annee: "1968"
 numero: "[[Le Digest/2026-12-09]]"

@@ -3,6 +3,7 @@ title: "Dominion (2008) : le jeu qui a inventé le « deck-building »"
 date: 2026-11-08
 tags:
   - digest/jeux-societe
+  - jeu/deckbuilding
 numero: "[[Le Digest/2026-11-08]]"
 ---
 

@@ -3,6 +3,7 @@ title: "Parcours Nebula n° 39 : « If the Stars Are Gods », de Gordon Eklund e
 date: 2026-12-10
 tags:
   - digest/sf
+  - sf/nebula
 numero: "[[Le Digest/2026-12-10]]"
 ---
 

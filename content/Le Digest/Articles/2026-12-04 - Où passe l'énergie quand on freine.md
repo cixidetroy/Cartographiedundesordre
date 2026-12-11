@@ -3,6 +3,7 @@ title: "Où passe l'énergie quand on freine ?"
 date: 2026-12-04
 tags:
   - digest/physique
+  - physique/mecanique
 numero: "[[Le Digest/2026-12-04]]"
 ---
 

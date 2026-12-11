@@ -3,6 +3,7 @@ title: "Les Aventuriers du Rail (2004) : relier deux villes, ou bloquer l'autre"
 date: 2026-11-02
 tags:
   - digest/jeux-societe
+  - jeu/collection
 numero: "[[Le Digest/2026-11-02]]"
 ---
 

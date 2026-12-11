@@ -3,6 +3,7 @@ title: "26 novembre 1965 : Astérix, le premier satellite français"
 date: 2026-11-26
 tags:
   - digest/ca-s-est-passe
+  - histoire/xxe
 jour: "11-26"
 annee: "1965"
 numero: "[[Le Digest/2026-11-26]]"

@@ -3,6 +3,8 @@ title: "Épisode 46 · 1380-1415 : un roi devient fou, et le royaume se déchire
 date: 2026-12-07
 tags:
   - digest/feuilleton-france
+  - histoire/france
+  - histoire/moyen-age
 episode: 46
 numero: "[[Le Digest/2026-12-07]]"
 ---

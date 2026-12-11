@@ -3,6 +3,8 @@ title: "Parcours Nebula n° 26 : « Bonnes nouvelles du Vatican », de Robert Si
 date: 2026-11-27
 tags:
   - digest/sf
+  - sf/nebula
+  - sf/ia-robots
 numero: "[[Le Digest/2026-11-27]]"
 ---
 

@@ -3,6 +3,7 @@ title: "Pourquoi les glaçons flottent, et pourquoi les lacs gèlent par le dess
 date: 2026-12-09
 tags:
   - digest/physique
+  - physique/thermo
 numero: "[[Le Digest/2026-12-09]]"
 ---
 

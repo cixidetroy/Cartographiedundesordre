@@ -3,6 +3,8 @@ title: "Épisode 48 · 1431-1453 : à Castillon, les canons mettent fin à la gu
 date: 2026-12-09
 tags:
   - digest/feuilleton-france
+  - histoire/france
+  - histoire/moyen-age
 episode: 48
 numero: "[[Le Digest/2026-12-09]]"
 ---

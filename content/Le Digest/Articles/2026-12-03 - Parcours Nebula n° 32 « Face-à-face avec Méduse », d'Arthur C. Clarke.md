@@ -3,6 +3,7 @@ title: "Parcours Nebula n° 32 : « Face-à-face avec Méduse », d'Arthur C. Cl
 date: 2026-12-03
 tags:
   - digest/sf
+  - sf/nebula
 numero: "[[Le Digest/2026-12-03]]"
 ---
 

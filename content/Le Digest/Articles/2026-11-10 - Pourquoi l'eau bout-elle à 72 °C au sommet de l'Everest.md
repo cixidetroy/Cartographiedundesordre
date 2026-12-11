@@ -3,6 +3,7 @@ title: "Pourquoi l'eau bout-elle à 72 °C au sommet de l'Everest ?"
 date: 2026-11-10
 tags:
   - digest/physique
+  - physique/thermo
 numero: "[[Le Digest/2026-11-10]]"
 ---
 

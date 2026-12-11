@@ -3,6 +3,7 @@ title: "Pourquoi fait-il froid en hiver, alors que la Terre est au plus près du
 date: 2026-11-15
 tags:
   - digest/physique
+  - physique/astronomie
 numero: "[[Le Digest/2026-11-15]]"
 ---
 

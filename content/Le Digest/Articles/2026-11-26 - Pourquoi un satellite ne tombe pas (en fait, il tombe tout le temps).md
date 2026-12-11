@@ -3,6 +3,8 @@ title: "Pourquoi un satellite ne tombe pas (en fait, il tombe tout le temps)"
 date: 2026-11-26
 tags:
   - digest/physique
+  - physique/mecanique
+  - physique/astronomie
 numero: "[[Le Digest/2026-11-26]]"
 ---
 

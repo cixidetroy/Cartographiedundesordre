@@ -3,6 +3,8 @@ title: "Binti, la science-fiction vue d'Afrique"
 date: 2026-11-16
 tags:
   - digest/sf
+  - sf/nebula
+  - sf/hugo
 numero: "[[Le Digest/2026-11-16]]"
 ---
 

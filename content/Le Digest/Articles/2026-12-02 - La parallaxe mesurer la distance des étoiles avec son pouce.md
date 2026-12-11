@@ -3,6 +3,8 @@ title: "La parallaxe : mesurer la distance des étoiles avec son pouce"
 date: 2026-12-02
 tags:
   - digest/physique
+  - physique/astronomie
+  - physique/optique
 numero: "[[Le Digest/2026-12-02]]"
 ---
 

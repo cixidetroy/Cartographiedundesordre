@@ -4,6 +4,7 @@ date: 2026-12-10
 tags:
   - digest/culture
   - digest/ca-s-est-passe
+  - histoire/xixe
 jour: "12-10"
 annee: "1815"
 numero: "[[Le Digest/2026-12-10]]"

@@ -3,6 +3,7 @@ title: "Parcours Nebula n° 38 : « The Day Before the Revolution », d'Ursula K
 date: 2026-12-09
 tags:
   - digest/sf
+  - sf/nebula
 numero: "[[Le Digest/2026-12-09]]"
 ---
 

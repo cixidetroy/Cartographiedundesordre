@@ -1,0 +1,291 @@
+{
+ "physique": {
+  "2026-11-08": [
+   "physique/optique"
+  ],
+  "2026-11-09": [
+   "physique/ondes",
+   "physique/electromagnetisme"
+  ],
+  "2026-11-10": [
+   "physique/thermo"
+  ],
+  "2026-11-11": [
+   "physique/thermo"
+  ],
+  "2026-11-12": [
+   "physique/thermo"
+  ],
+  "2026-11-13": [
+   "physique/mecanique",
+   "physique/fluides"
+  ],
+  "2026-11-14": [
+   "physique/optique"
+  ],
+  "2026-11-15": [
+   "physique/astronomie"
+  ],
+  "2026-11-16": [
+   "physique/thermo"
+  ],
+  "2026-11-17": [
+   "physique/astronomie",
+   "physique/thermo"
+  ],
+  "2026-11-18": [
+   "physique/astronomie"
+  ],
+  "2026-11-19": [
+   "physique/thermo"
+  ],
+  "2026-11-20": [
+   "physique/astronomie",
+   "physique/optique"
+  ],
+  "2026-11-21": [
+   "physique/thermo",
+   "physique/fluides"
+  ],
+  "2026-11-22": [
+   "physique/thermo"
+  ],
+  "2026-11-23": [
+   "physique/astronomie"
+  ],
+  "2026-11-24": [
+   "physique/thermo"
+  ],
+  "2026-11-25": [
+   "physique/mecanique"
+  ],
+  "2026-11-26": [
+   "physique/mecanique",
+   "physique/astronomie"
+  ],
+  "2026-11-27": [
+   "physique/thermo"
+  ],
+  "2026-11-28": [
+   "physique/thermo"
+  ],
+  "2026-11-29": [
+   "physique/mecanique"
+  ],
+  "2026-11-30": [
+   "physique/fluides"
+  ],
+  "2026-12-01": [
+   "chimie/acide-base"
+  ],
+  "2026-12-02": [
+   "physique/astronomie",
+   "physique/optique"
+  ],
+  "2026-12-03": [
+   "physique/thermo"
+  ],
+  "2026-12-04": [
+   "physique/mecanique"
+  ],
+  "2026-12-05": [
+   "chimie/materiaux"
+  ],
+  "2026-12-06": [
+   "physique/optique"
+  ],
+  "2026-12-07": [
+   "chimie/acide-base"
+  ],
+  "2026-12-08": [
+   "physique/ondes"
+  ],
+  "2026-12-09": [
+   "physique/thermo"
+  ],
+  "2026-12-10": [
+   "physique/ondes"
+  ]
+ },
+ "jeux-societe": {
+  "Azul": [
+   "jeu/draft",
+   "jeu/tuiles"
+  ],
+  "Carcassonne": [
+   "jeu/tuiles",
+   "jeu/controle-territoire"
+  ],
+  "Catan": [
+   "jeu/negociation"
+  ],
+  "Pandemic": [
+   "jeu/cooperatif"
+  ],
+  "Loups-garous": [
+   "jeu/bluff",
+   "jeu/deduction"
+  ],
+  "Dixit": [
+   "jeu/narration"
+  ],
+  "Aventuriers du Rail": [
+   "jeu/collection"
+  ],
+  "7 Wonders": [
+   "jeu/draft",
+   "jeu/simultane"
+  ],
+  "The Mind": [
+   "jeu/cooperatif"
+  ],
+  "Codenames": [
+   "jeu/mots"
+  ],
+  "Wingspan": [
+   "jeu/moteur"
+  ],
+  "Dominion": [
+   "jeu/deckbuilding"
+  ],
+  "Terraforming Mars": [
+   "jeu/moteur"
+  ],
+  "Splendor": [
+   "jeu/moteur",
+   "jeu/collection"
+  ],
+  "Hanabi": [
+   "jeu/cooperatif",
+   "jeu/deduction"
+  ],
+  "Evolution": [
+   "jeu/moteur"
+  ],
+  "Cluedo": [
+   "jeu/deduction"
+  ],
+  "Love Letter": [
+   "jeu/deduction",
+   "jeu/bluff"
+  ],
+  "Skull": [
+   "jeu/bluff"
+  ],
+  "Kingdomino": [
+   "jeu/tuiles",
+   "jeu/draft"
+  ],
+  "Just One": [
+   "jeu/cooperatif",
+   "jeu/mots"
+  ],
+  "Patchwork": [
+   "jeu/tuiles"
+  ],
+  "Mysterium": [
+   "jeu/cooperatif",
+   "jeu/deduction"
+  ],
+  "6 qui prend": [
+   "jeu/simultane"
+  ],
+  "Dune: Imperium": [
+   "jeu/deckbuilding",
+   "jeu/placement-ouvriers"
+  ],
+  "El Grande": [
+   "jeu/controle-territoire"
+  ],
+  "Harmonies": [
+   "jeu/tuiles"
+  ]
+ },
+ "sf": {
+  "2026-10-27": [
+   "sf/fantasy"
+  ],
+  "2026-11-06": [
+   "sf/nebula",
+   "sf/hugo"
+  ],
+  "2026-11-09": [
+   "sf/nebula",
+   "sf/hugo"
+  ],
+  "2026-11-16": [
+   "sf/nebula",
+   "sf/hugo"
+  ],
+  "2026-11-17": [
+   "sf/nebula",
+   "sf/hugo",
+   "sf/space-opera"
+  ],
+  "2026-11-19": [
+   "sf/hugo",
+   "sf/uchronie"
+  ],
+  "2026-11-23": [
+   "sf/hugo",
+   "sf/space-opera"
+  ],
+  "2026-11-25": [
+   "sf/nebula",
+   "sf/hugo",
+   "sf/fantasy"
+  ],
+  "2026-11-26": [
+   "sf/nebula",
+   "sf/hugo"
+  ],
+  "2026-11-27": [
+   "sf/nebula",
+   "sf/ia-robots"
+  ],
+  "2026-11-28": [
+   "sf/nebula",
+   "sf/hugo"
+  ],
+  "2026-11-29": [
+   "sf/nebula"
+  ],
+  "2026-11-30": [
+   "sf/nebula"
+  ],
+  "2026-12-01": [
+   "sf/nebula"
+  ],
+  "2026-12-02": [
+   "sf/nebula",
+   "sf/hugo",
+   "sf/ia-robots"
+  ],
+  "2026-12-03": [
+   "sf/nebula"
+  ],
+  "2026-12-04": [
+   "sf/nebula",
+   "sf/hugo"
+  ],
+  "2026-12-05": [
+   "sf/nebula"
+  ],
+  "2026-12-06": [
+   "sf/nebula"
+  ],
+  "2026-12-07": [
+   "sf/nebula"
+  ],
+  "2026-12-08": [
+   "sf/nebula",
+   "sf/hugo"
+  ],
+  "2026-12-09": [
+   "sf/nebula"
+  ],
+  "2026-12-10": [
+   "sf/nebula"
+  ]
+ }
+}

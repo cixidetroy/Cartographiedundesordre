@@ -4,6 +4,7 @@ date: 2026-11-29
 tags:
   - digest/culture
   - digest/ca-s-est-passe
+  - histoire/xixe
 jour: "11-29"
 annee: "1832"
 numero: "[[Le Digest/2026-11-29]]"

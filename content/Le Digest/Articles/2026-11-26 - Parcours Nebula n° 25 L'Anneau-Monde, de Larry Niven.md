@@ -3,6 +3,8 @@ title: "Parcours Nebula n° 25 : L'Anneau-Monde, de Larry Niven"
 date: 2026-11-26
 tags:
   - digest/sf
+  - sf/nebula
+  - sf/hugo
 numero: "[[Le Digest/2026-11-26]]"
 ---
 

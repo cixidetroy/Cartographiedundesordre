@@ -3,6 +3,7 @@ title: "Evolution (2014) : s'adapter ou disparaître"
 date: 2026-11-24
 tags:
   - digest/jeux-societe
+  - jeu/moteur
 numero: "[[Le Digest/2026-11-24]]"
 ---
 

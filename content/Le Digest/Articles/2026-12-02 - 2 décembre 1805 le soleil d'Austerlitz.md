@@ -3,6 +3,7 @@ title: "2 décembre 1805 : le soleil d'Austerlitz"
 date: 2026-12-02
 tags:
   - digest/ca-s-est-passe
+  - histoire/revolution-empire
 jour: "12-02"
 annee: "1805"
 numero: "[[Le Digest/2026-12-02]]"

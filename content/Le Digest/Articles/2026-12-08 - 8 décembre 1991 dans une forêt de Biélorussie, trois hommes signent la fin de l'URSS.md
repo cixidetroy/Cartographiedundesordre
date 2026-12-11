@@ -3,6 +3,7 @@ title: "8 décembre 1991 : dans une forêt de Biélorussie, trois hommes signent
 date: 2026-12-08
 tags:
   - digest/ca-s-est-passe
+  - histoire/xxe
 jour: "12-08"
 annee: "1991"
 numero: "[[Le Digest/2026-12-08]]"

@@ -3,6 +3,8 @@ title: "Épisode 47 · 1420-1431 : la course au sacre de Reims"
 date: 2026-12-08
 tags:
   - digest/feuilleton-france
+  - histoire/france
+  - histoire/moyen-age
 episode: 47
 numero: "[[Le Digest/2026-12-08]]"
 ---

@@ -3,6 +3,8 @@ title: "Pourquoi une étoile filante s'allume-t-elle ?"
 date: 2026-11-17
 tags:
   - digest/physique
+  - physique/astronomie
+  - physique/thermo
 numero: "[[Le Digest/2026-11-17]]"
 ---
 

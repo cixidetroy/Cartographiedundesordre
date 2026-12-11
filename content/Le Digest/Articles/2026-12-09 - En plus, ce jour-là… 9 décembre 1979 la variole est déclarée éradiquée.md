@@ -3,6 +3,7 @@ title: "En plus, ce jour-là… 9 décembre 1979 : la variole est déclarée ér
 date: 2026-12-09
 tags:
   - digest/ca-s-est-passe
+  - histoire/xxe
 jour: "12-09"
 annee: "1979"
 numero: "[[Le Digest/2026-12-09]]"

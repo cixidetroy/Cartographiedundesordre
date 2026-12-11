@@ -3,6 +3,7 @@ title: "Pourquoi la glace glisse-t-elle ?"
 date: 2026-11-11
 tags:
   - digest/physique
+  - physique/thermo
 numero: "[[Le Digest/2026-11-11]]"
 ---
 

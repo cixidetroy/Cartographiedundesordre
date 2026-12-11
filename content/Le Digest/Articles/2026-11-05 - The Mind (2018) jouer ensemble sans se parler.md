@@ -3,6 +3,7 @@ title: "The Mind (2018) : jouer ensemble sans se parler"
 date: 2026-11-05
 tags:
   - digest/jeux-societe
+  - jeu/cooperatif
 numero: "[[Le Digest/2026-11-05]]"
 ---
 

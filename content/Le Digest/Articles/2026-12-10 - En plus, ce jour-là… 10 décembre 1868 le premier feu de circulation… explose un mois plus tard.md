@@ -3,6 +3,7 @@ title: "En plus, ce jour-là… 10 décembre 1868 : le premier feu de circulatio
 date: 2026-12-10
 tags:
   - digest/ca-s-est-passe
+  - histoire/xixe
 jour: "12-10"
 annee: "1868"
 numero: "[[Le Digest/2026-12-10]]"

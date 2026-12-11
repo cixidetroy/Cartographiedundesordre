@@ -4,6 +4,7 @@ date: 2026-12-05
 tags:
   - digest/culture
   - digest/ca-s-est-passe
+  - histoire/revolution-empire
 jour: "12-05"
 annee: "1791"
 numero: "[[Le Digest/2026-12-05]]"

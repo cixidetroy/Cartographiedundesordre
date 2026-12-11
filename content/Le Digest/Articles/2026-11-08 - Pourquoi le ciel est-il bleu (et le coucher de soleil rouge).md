@@ -3,6 +3,7 @@ title: "Pourquoi le ciel est-il bleu (et le coucher de soleil rouge) ?"
 date: 2026-11-08
 tags:
   - digest/physique
+  - physique/optique
 numero: "[[Le Digest/2026-11-08]]"
 ---
 

@@ -3,6 +3,8 @@ title: "Épisode 44 · 1347-1356 : la peste noire arrive par la mer"
 date: 2026-12-05
 tags:
   - digest/feuilleton-france
+  - histoire/france
+  - histoire/moyen-age
 episode: 44
 numero: "[[Le Digest/2026-12-05]]"
 ---

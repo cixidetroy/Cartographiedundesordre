@@ -3,6 +3,7 @@ title: "En plus, ce jour-là… 6 décembre 1917 : la Finlande déclare son ind�
 date: 2026-12-06
 tags:
   - digest/ca-s-est-passe
+  - histoire/xxe
 jour: "12-06"
 annee: "1917"
 numero: "[[Le Digest/2026-12-06]]"

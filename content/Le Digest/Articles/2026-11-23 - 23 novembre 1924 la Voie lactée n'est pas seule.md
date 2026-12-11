@@ -3,6 +3,7 @@ title: "23 novembre 1924 : la Voie lactée n'est pas seule"
 date: 2026-11-23
 tags:
   - digest/ca-s-est-passe
+  - histoire/xxe
 jour: "11-23"
 annee: "1924"
 numero: "[[Le Digest/2026-11-23]]"

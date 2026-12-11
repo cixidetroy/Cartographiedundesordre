@@ -3,6 +3,7 @@ title: "Parcours Nebula n° 28 : « The Missing Man », de Katherine MacLean"
 date: 2026-11-29
 tags:
   - digest/sf
+  - sf/nebula
 numero: "[[Le Digest/2026-11-29]]"
 ---
 

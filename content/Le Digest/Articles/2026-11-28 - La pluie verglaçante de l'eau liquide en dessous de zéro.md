@@ -3,6 +3,7 @@ title: "La pluie verglaçante : de l'eau liquide en dessous de zéro"
 date: 2026-11-28
 tags:
   - digest/physique
+  - physique/thermo
 numero: "[[Le Digest/2026-11-28]]"
 ---
 

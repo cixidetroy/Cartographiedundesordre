@@ -3,6 +3,7 @@ title: "21 novembre 1783 : les premiers humains dans le ciel"
 date: 2026-11-21
 tags:
   - digest/ca-s-est-passe
+  - histoire/epoque-moderne
 jour: "11-21"
 annee: "1783"
 numero: "[[Le Digest/2026-11-21]]"

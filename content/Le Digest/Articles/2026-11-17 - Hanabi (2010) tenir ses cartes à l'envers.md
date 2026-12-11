@@ -3,6 +3,8 @@ title: "Hanabi (2010) : tenir ses cartes à l'envers"
 date: 2026-11-17
 tags:
   - digest/jeux-societe
+  - jeu/cooperatif
+  - jeu/deduction
 numero: "[[Le Digest/2026-11-17]]"
 ---
 

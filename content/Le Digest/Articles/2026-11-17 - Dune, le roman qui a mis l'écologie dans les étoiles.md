@@ -3,6 +3,9 @@ title: "Dune, le roman qui a mis l'écologie dans les étoiles"
 date: 2026-11-17
 tags:
   - digest/sf
+  - sf/nebula
+  - sf/hugo
+  - sf/space-opera
 numero: "[[Le Digest/2026-11-17]]"
 ---
 

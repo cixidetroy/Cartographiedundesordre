@@ -3,6 +3,8 @@ title: "Parcours Nebula n° 37 : Rendez-vous avec Rama, d'Arthur C. Clarke"
 date: 2026-12-08
 tags:
   - digest/sf
+  - sf/nebula
+  - sf/hugo
 numero: "[[Le Digest/2026-12-08]]"
 ---
 

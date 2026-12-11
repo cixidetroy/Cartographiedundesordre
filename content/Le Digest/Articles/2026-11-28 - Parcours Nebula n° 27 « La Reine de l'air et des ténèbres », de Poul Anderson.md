@@ -3,6 +3,8 @@ title: "Parcours Nebula n° 27 : « La Reine de l'air et des ténèbres », de P
 date: 2026-11-28
 tags:
   - digest/sf
+  - sf/nebula
+  - sf/hugo
 numero: "[[Le Digest/2026-11-28]]"
 ---
 

@@ -3,6 +3,7 @@ title: "12 novembre 2014 : Philae se pose (deux fois) sur une comète"
 date: 2026-11-12
 tags:
   - digest/ca-s-est-passe
+  - histoire/contemporain
 jour: "11-12"
 annee: "2014"
 numero: "[[Le Digest/2026-11-12]]"

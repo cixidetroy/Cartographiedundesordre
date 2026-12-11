@@ -3,6 +3,7 @@ title: "Pourquoi souffler sur sa soupe la refroidit-elle ?"
 date: 2026-11-12
 tags:
   - digest/physique
+  - physique/thermo
 numero: "[[Le Digest/2026-11-12]]"
 ---
 

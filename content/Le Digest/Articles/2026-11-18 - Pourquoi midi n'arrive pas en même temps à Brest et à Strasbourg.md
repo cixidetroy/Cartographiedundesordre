@@ -3,6 +3,7 @@ title: "Pourquoi midi n'arrive pas en même temps à Brest et à Strasbourg"
 date: 2026-11-18
 tags:
   - digest/physique
+  - physique/astronomie
 numero: "[[Le Digest/2026-11-18]]"
 ---
 

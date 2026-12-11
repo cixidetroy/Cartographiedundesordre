@@ -3,6 +3,7 @@ title: "8 novembre 1895 : Röntgen voit à travers la chair"
 date: 2026-11-08
 tags:
   - digest/ca-s-est-passe
+  - histoire/xixe
 jour: "11-08"
 annee: "1895"
 numero: "[[Le Digest/2026-11-08]]"

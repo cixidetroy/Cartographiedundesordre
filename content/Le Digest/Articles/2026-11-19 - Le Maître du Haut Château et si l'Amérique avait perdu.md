@@ -3,6 +3,8 @@ title: "Le Maître du Haut Château : et si l'Amérique avait perdu ?"
 date: 2026-11-19
 tags:
   - digest/sf
+  - sf/hugo
+  - sf/uchronie
 numero: "[[Le Digest/2026-11-19]]"
 ---
 

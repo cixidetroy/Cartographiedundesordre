@@ -3,6 +3,7 @@ title: "El Grande (1995) : le jeu qui a donnÃ© ses lettres de noblesse au contrÃ
 date: 2026-12-07
 tags:
   - digest/jeux-societe
+  - jeu/controle-territoire
 numero: "[[Le Digest/2026-12-07]]"
 ---
 

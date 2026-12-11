@@ -3,6 +3,7 @@ title: "Parcours Nebula n° 34 : « Love Is the Plan the Plan Is Death », de Ja
 date: 2026-12-05
 tags:
   - digest/sf
+  - sf/nebula
 numero: "[[Le Digest/2026-12-05]]"
 ---
 

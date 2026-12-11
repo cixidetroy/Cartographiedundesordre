@@ -3,6 +3,7 @@ title: "Parcours Nebula n° 36 : « The Death of Doctor Island », de Gene Wolfe
 date: 2026-12-07
 tags:
   - digest/sf
+  - sf/nebula
 numero: "[[Le Digest/2026-12-07]]"
 ---
 

@@ -3,6 +3,7 @@ title: "29 octobre 1929 : le « mardi noir » de Wall Street"
 date: 2026-10-29
 tags:
   - digest/ca-s-est-passe
+  - histoire/xxe
 jour: "10-29"
 annee: "1929"
 numero: "[[Le Digest/2026-10-29]]"

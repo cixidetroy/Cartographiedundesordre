@@ -3,6 +3,7 @@ title: "Cluedo (1949) : le jeu de déduction né sous les bombes"
 date: 2026-11-25
 tags:
   - digest/jeux-societe
+  - jeu/deduction
 numero: "[[Le Digest/2026-11-25]]"
 ---
 

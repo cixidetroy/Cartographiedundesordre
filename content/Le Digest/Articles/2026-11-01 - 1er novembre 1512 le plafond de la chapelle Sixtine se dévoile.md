@@ -4,6 +4,7 @@ date: 2026-11-01
 tags:
   - digest/culture
   - digest/ca-s-est-passe
+  - histoire/renaissance
 jour: "11-01"
 annee: "1512"
 numero: "[[Le Digest/2026-11-01]]"

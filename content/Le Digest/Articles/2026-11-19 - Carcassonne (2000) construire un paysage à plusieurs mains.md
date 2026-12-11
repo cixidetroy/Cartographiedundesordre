@@ -3,6 +3,8 @@ title: "Carcassonne (2000) : construire un paysage à plusieurs mains"
 date: 2026-11-19
 tags:
   - digest/jeux-societe
+  - jeu/tuiles
+  - jeu/controle-territoire
 numero: "[[Le Digest/2026-11-19]]"
 ---
 

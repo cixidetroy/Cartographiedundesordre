@@ -3,6 +3,8 @@ title: "Parcours Nebula n° 33 : Les Dieux eux-mêmes, d'Isaac Asimov"
 date: 2026-12-04
 tags:
   - digest/sf
+  - sf/nebula
+  - sf/hugo
 numero: "[[Le Digest/2026-12-04]]"
 ---
 

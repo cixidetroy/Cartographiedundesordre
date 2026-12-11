@@ -3,6 +3,7 @@ title: "Wingspan (2019) : un jeu sur les oiseaux, fait par une ornithologue amat
 date: 2026-11-07
 tags:
   - digest/jeux-societe
+  - jeu/moteur
 numero: "[[Le Digest/2026-11-07]]"
 ---
 

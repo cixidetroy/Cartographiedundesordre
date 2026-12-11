@@ -3,6 +3,7 @@ title: "En plus, ce jour-là… 7 décembre 43 avant notre ère : Cicéron est a
 date: 2026-12-07
 tags:
   - digest/ca-s-est-passe
+  - histoire/antiquite
 jour: "12-07"
 annee: "-43"
 numero: "[[Le Digest/2026-12-07]]"

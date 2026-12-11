@@ -3,6 +3,8 @@ title: "Les Dépossédés : « Il y avait un mur »"
 date: 2026-11-09
 tags:
   - digest/sf
+  - sf/nebula
+  - sf/hugo
 numero: "[[Le Digest/2026-11-09]]"
 ---
 

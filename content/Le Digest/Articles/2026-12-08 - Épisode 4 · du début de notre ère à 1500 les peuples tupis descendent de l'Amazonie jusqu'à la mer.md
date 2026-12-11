@@ -3,6 +3,7 @@ title: "Épisode 4 · du début de notre ère à 1500 : les peuples tupis descen
 date: 2026-12-08
 tags:
   - digest/feuilleton-bresil
+  - histoire/bresil
 episode: 4
 numero: "[[Le Digest/2026-12-08]]"
 ---

@@ -3,6 +3,7 @@ title: "Les Aventuriers du Rail (2004) : des règles qui tiennent sur un billet 
 date: 2026-11-13
 tags:
   - digest/jeux-societe
+  - jeu/collection
 numero: "[[Le Digest/2026-11-13]]"
 ---
 

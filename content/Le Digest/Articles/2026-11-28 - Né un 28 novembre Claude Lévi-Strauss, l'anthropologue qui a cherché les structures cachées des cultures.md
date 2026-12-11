@@ -4,6 +4,7 @@ date: 2026-11-28
 tags:
   - digest/culture
   - digest/ca-s-est-passe
+  - histoire/xixe
 jour: "11-28"
 annee: "1908"
 numero: "[[Le Digest/2026-11-28]]"

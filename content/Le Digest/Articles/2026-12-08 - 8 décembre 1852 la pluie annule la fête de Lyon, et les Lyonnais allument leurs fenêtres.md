@@ -4,6 +4,7 @@ date: 2026-12-08
 tags:
   - digest/culture
   - digest/ca-s-est-passe
+  - histoire/xixe
 jour: "12-08"
 annee: "1852"
 numero: "[[Le Digest/2026-12-08]]"

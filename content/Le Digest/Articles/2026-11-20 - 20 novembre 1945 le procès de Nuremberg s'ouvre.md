@@ -3,6 +3,7 @@ title: "20 novembre 1945 : le procès de Nuremberg s'ouvre"
 date: 2026-11-20
 tags:
   - digest/ca-s-est-passe
+  - histoire/xxe
 jour: "11-20"
 annee: "1945"
 numero: "[[Le Digest/2026-11-20]]"

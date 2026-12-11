@@ -3,6 +3,8 @@ title: "Épisode 45 · 1356-1380 : gagner une guerre sans livrer de grande batai
 date: 2026-12-06
 tags:
   - digest/feuilleton-france
+  - histoire/france
+  - histoire/moyen-age
 episode: 45
 numero: "[[Le Digest/2026-12-06]]"
 ---

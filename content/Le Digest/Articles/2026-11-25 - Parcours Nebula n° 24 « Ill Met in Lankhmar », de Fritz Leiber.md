@@ -3,6 +3,9 @@ title: "Parcours Nebula n° 24 : « Ill Met in Lankhmar », de Fritz Leiber"
 date: 2026-11-25
 tags:
   - digest/sf
+  - sf/nebula
+  - sf/hugo
+  - sf/fantasy
 numero: "[[Le Digest/2026-11-25]]"
 ---
 

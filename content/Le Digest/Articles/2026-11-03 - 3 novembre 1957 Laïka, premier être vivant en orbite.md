@@ -3,6 +3,7 @@ title: "3 novembre 1957 : Laïka, premier être vivant en orbite"
 date: 2026-11-03
 tags:
   - digest/ca-s-est-passe
+  - histoire/xxe
 jour: "11-03"
 annee: "1957"
 numero: "[[Le Digest/2026-11-03]]"

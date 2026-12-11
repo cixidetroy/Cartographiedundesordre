@@ -3,6 +3,8 @@ title: "Rendez-vous avec Rama : le visiteur qui ne fait que passer"
 date: 2026-11-06
 tags:
   - digest/sf
+  - sf/nebula
+  - sf/hugo
 numero: "[[Le Digest/2026-11-06]]"
 ---
 

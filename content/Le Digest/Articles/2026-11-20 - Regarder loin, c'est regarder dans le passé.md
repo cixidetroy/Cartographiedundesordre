@@ -3,6 +3,8 @@ title: "Regarder loin, c'est regarder dans le passé"
 date: 2026-11-20
 tags:
   - digest/physique
+  - physique/astronomie
+  - physique/optique
 numero: "[[Le Digest/2026-11-20]]"
 ---
 

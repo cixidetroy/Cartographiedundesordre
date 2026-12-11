@@ -3,6 +3,8 @@ title: "Hanabi (2010) : un jeu où l'on voit les cartes de tout le monde… sauf
 date: 2026-12-03
 tags:
   - digest/jeux-societe
+  - jeu/cooperatif
+  - jeu/deduction
 numero: "[[Le Digest/2026-12-03]]"
 ---
 

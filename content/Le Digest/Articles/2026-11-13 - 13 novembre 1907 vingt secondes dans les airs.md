@@ -3,6 +3,7 @@ title: "13 novembre 1907 : vingt secondes dans les airs"
 date: 2026-11-13
 tags:
   - digest/ca-s-est-passe
+  - histoire/xixe
 jour: "11-13"
 annee: "1907"
 numero: "[[Le Digest/2026-11-13]]"

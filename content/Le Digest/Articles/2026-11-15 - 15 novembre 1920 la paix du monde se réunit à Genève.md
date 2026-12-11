@@ -3,6 +3,7 @@ title: "15 novembre 1920 : la paix du monde se réunit à Genève"
 date: 2026-11-15
 tags:
   - digest/ca-s-est-passe
+  - histoire/xxe
 jour: "11-15"
 annee: "1920"
 numero: "[[Le Digest/2026-11-15]]"

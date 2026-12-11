@@ -4,6 +4,7 @@ date: 2026-10-27
 tags:
   - digest/culture
   - digest/ca-s-est-passe
+  - histoire/epoque-moderne
 jour: "10-27"
 annee: "1782"
 numero: "[[Le Digest/2026-10-27]]"

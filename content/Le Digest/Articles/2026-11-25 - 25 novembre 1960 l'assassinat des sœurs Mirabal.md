@@ -3,6 +3,7 @@ title: "25 novembre 1960 : l'assassinat des sœurs Mirabal"
 date: 2026-11-25
 tags:
   - digest/ca-s-est-passe
+  - histoire/xxe
 jour: "11-25"
 annee: "1960"
 numero: "[[Le Digest/2026-11-25]]"

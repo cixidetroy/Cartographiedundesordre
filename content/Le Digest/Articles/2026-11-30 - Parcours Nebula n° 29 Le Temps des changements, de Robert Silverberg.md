@@ -3,6 +3,7 @@ title: "Parcours Nebula n° 29 : Le Temps des changements, de Robert Silverberg"
 date: 2026-11-30
 tags:
   - digest/sf
+  - sf/nebula
 numero: "[[Le Digest/2026-11-30]]"
 ---
 

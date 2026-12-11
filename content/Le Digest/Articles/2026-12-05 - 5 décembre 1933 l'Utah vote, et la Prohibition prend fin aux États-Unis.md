@@ -3,6 +3,7 @@ title: "5 décembre 1933 : l'Utah vote, et la Prohibition prend fin aux États-U
 date: 2026-12-05
 tags:
   - digest/ca-s-est-passe
+  - histoire/xxe
 jour: "12-05"
 annee: "1933"
 numero: "[[Le Digest/2026-12-05]]"

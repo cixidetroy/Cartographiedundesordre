@@ -3,6 +3,8 @@ title: "Fondation (1951) : peut-on prédire l'avenir d'une galaxie ?"
 date: 2026-11-23
 tags:
   - digest/sf
+  - sf/hugo
+  - sf/space-opera
 numero: "[[Le Digest/2026-11-23]]"
 ---
 

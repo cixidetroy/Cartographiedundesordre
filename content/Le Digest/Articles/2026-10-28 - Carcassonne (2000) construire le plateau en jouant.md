@@ -3,6 +3,8 @@ title: "Carcassonne (2000) : construire le plateau en jouant"
 date: 2026-10-28
 tags:
   - digest/jeux-societe
+  - jeu/tuiles
+  - jeu/controle-territoire
 numero: "[[Le Digest/2026-10-28]]"
 ---
 

@@ -3,6 +3,7 @@ title: "En plus, ce jour-là… 8 décembre 1980 : John Lennon est assassiné de
 date: 2026-12-08
 tags:
   - digest/ca-s-est-passe
+  - histoire/xxe
 jour: "12-08"
 annee: "1980"
 numero: "[[Le Digest/2026-12-08]]"

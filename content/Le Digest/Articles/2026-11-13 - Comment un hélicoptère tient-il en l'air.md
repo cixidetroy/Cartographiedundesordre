@@ -3,6 +3,8 @@ title: "Comment un hélicoptère tient-il en l'air ?"
 date: 2026-11-13
 tags:
   - digest/physique
+  - physique/mecanique
+  - physique/fluides
 numero: "[[Le Digest/2026-11-13]]"
 ---
 

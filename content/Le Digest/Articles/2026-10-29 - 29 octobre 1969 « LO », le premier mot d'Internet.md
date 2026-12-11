@@ -4,6 +4,7 @@ date: 2026-10-29
 tags:
   - digest/culture
   - digest/ca-s-est-passe
+  - histoire/xxe
 jour: "10-29"
 annee: "1969"
 numero: "[[Le Digest/2026-10-29]]"

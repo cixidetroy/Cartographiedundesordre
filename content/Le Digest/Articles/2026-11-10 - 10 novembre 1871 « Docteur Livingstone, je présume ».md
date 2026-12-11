@@ -3,6 +3,7 @@ title: "10 novembre 1871 : « Docteur Livingstone, je présume ? »"
 date: 2026-11-10
 tags:
   - digest/ca-s-est-passe
+  - histoire/xixe
 jour: "11-10"
 annee: "1871"
 numero: "[[Le Digest/2026-11-10]]"

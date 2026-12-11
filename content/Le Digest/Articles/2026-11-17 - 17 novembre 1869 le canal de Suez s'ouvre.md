@@ -3,6 +3,7 @@ title: "17 novembre 1869 : le canal de Suez s'ouvre"
 date: 2026-11-17
 tags:
   - digest/ca-s-est-passe
+  - histoire/xixe
 jour: "11-17"
 annee: "1869"
 numero: "[[Le Digest/2026-11-17]]"

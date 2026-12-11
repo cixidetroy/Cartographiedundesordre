@@ -4,6 +4,7 @@ date: 2026-11-03
 tags:
   - digest/culture
   - digest/ca-s-est-passe
+  - histoire/xxe
 jour: "11-03"
 annee: "1954"
 numero: "[[Le Digest/2026-11-03]]"

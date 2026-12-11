@@ -3,6 +3,8 @@ title: "Épisode 6 · 1501-1530 environ : un arbre couleur de braise donne son n
 date: 2026-12-10
 tags:
   - digest/feuilleton-bresil
+  - histoire/bresil
+  - histoire/renaissance
 episode: 6
 numero: "[[Le Digest/2026-12-10]]"
 ---

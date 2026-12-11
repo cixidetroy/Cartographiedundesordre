@@ -3,6 +3,8 @@ title: "Épisode 49 · 1461-1477 : Louis XI, l'araignée qui gagne sans combattr
 date: 2026-12-10
 tags:
   - digest/feuilleton-france
+  - histoire/france
+  - histoire/renaissance
 episode: 49
 numero: "[[Le Digest/2026-12-10]]"
 ---

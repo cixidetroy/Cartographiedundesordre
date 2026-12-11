@@ -3,6 +3,9 @@ title: "Parcours Nebula n° 31 : « Le Chant du barde », de Poul Anderson"
 date: 2026-12-02
 tags:
   - digest/sf
+  - sf/nebula
+  - sf/hugo
+  - sf/ia-robots
 numero: "[[Le Digest/2026-12-02]]"
 ---
 

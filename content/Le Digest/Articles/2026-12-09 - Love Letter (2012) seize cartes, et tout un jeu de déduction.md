@@ -3,6 +3,8 @@ title: "Love Letter (2012) : seize cartes, et tout un jeu de déduction"
 date: 2026-12-09
 tags:
   - digest/jeux-societe
+  - jeu/deduction
+  - jeu/bluff
 numero: "[[Le Digest/2026-12-09]]"
 ---
 

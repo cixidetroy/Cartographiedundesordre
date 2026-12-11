@@ -4,6 +4,7 @@ date: 2026-11-27
 tags:
   - digest/culture
   - digest/ca-s-est-passe
+  - histoire/xxe
 jour: "11-27"
 annee: "1942"
 numero: "[[Le Digest/2026-11-27]]"

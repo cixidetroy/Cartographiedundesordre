@@ -3,6 +3,7 @@ title: "Terraforming Mars (2016) : rendre une planète habitable, carte après c
 date: 2026-11-09
 tags:
   - digest/jeux-societe
+  - jeu/moteur
 numero: "[[Le Digest/2026-11-09]]"
 ---
 
