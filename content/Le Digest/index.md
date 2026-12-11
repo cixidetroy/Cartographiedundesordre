@@ -26,7 +26,7 @@ description: Mon journal du matin, rangé par numéro, par rubrique et par date.
 <li><span class="rub">Dossier</span><a class="internal" href="/le-digest/articles/2026-12-10---l'imprimerie-des-caract%C3%A8res-d'argile-chinois-%C3%A0-la-presse-de-gutenberg">L&#x27;imprimerie : des caractères d&#x27;argile chinois à la presse de Gutenberg</a></li>
 </ul><p><a class="internal" href="/le-digest/2026-12-10">Lire le numéro en entier →</a></p></section>
 <aside class="cdd-rubriques"><h3>Par rubrique</h3><ul>
-<li><a class="internal" href="/tags/digest/actualite"><span>Actualité</span><b>78</b></a></li>
+<li><a class="internal" href="/tags/digest/actualite"><span>Actualité</span><b>79</b></a></li>
 <li><a class="internal" href="/tags/digest/sciences"><span>Sciences</span><b>44</b></a></li>
 <li><a class="internal" href="/tags/digest/physique"><span>Physique du quotidien</span><b>33</b></a></li>
 <li><a class="internal" href="/tags/digest/tech-ia"><span>Tech &amp; IA</span><b>44</b></a></li>

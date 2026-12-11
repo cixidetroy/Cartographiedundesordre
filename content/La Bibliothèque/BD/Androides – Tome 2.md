@@ -1,3 +1,8 @@
+---
+tags:
+  - sf
+  - sf/ia-robots
+---
 # [[Androides – Tome 2]]
 
 — auteur : collectif  

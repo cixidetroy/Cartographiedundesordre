@@ -1,3 +1,7 @@
+---
+tags:
+  - creation/valise-2100
+---
 # Valise 2100 — Spec technique (Unity)
 
 *Version 2 du 10 novembre 2026 · Sophie. Intègre les retours de Megumin : rotation à la molette, couches assombries au lieu d'onglets, écran 2/3 – 1/3, to-do réduite aux prioritaires, chambre vue à la première personne, pliage retiré.*

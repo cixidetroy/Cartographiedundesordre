@@ -1,3 +1,9 @@
+---
+tags:
+  - sf/fantasy
+  - sf/nebula
+  - histoire/xixe
+---
 # R. F. Kuang - Babel
 Auteur : **R. F. Kuang**  
 Éditeur : **Harper Voyager** (VO) / **De Saxus** (VF)  

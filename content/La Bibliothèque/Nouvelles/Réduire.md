@@ -1,3 +1,7 @@
+---
+tags:
+  - sf
+---
 # [[Réduire]]
 
 — auteur : [[Laurent Genefort]]  

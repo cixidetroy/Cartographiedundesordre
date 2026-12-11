@@ -1,3 +1,7 @@
+---
+tags:
+  - histoire/xxe
+---
 # [[Trois Mexiques]]
 
 — auteur : [[J. M. G. Le Clézio]]  

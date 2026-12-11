@@ -1,3 +1,7 @@
+---
+tags:
+  - sf/fantastique
+---
 # [[Friday – Tome 1]]
 
 — scénario : [[Ed Brubaker]]  

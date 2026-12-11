@@ -1,3 +1,8 @@
+---
+tags:
+  - sf
+  - sf/hugo
+---
 # [[Le Nexus du Docteur Erdmann]]
 
 — autrice : [[Nancy Kress]]  

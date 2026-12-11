@@ -1,3 +1,7 @@
+---
+tags:
+  - sf/fantasy
+---
 # [[Le Royaume sans nom – Tome 1]]
 
 — auteur : (à confirmer)  

@@ -1,3 +1,8 @@
+---
+tags:
+  - sf/uchronie
+  - sf/fantastique
+---
 # [[L’Histoire secrète – Tome 5]]
 
 — scénario : [[Jean-Pierre Pécau]]  

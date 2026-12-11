@@ -1,3 +1,7 @@
+---
+tags:
+  - sf
+---
 # Manga : 2025-09-06 - [[Darwin's Incident]]
 
 ## Lecture

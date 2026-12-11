@@ -1,3 +1,8 @@
+---
+tags:
+  - sf
+  - histoire/xxe
+---
 # [[L’Homme qui mit fin à l’histoire]]
 
 — auteur : [[Ken Liu]]  

@@ -14,9 +14,9 @@ Quand on secoue, on casse l'huile en gouttelettes dispersées dans le vinaigre :
 La moutarde change la donne. L'enveloppe de la graine de moutarde contient du mucilage, un mélange de protéines et de sucres complexes. Une partie de ces molécules a un côté qui aime l'eau et un côté qui aime l'huile : elles se placent à la surface des gouttelettes. Elles forment une couche protectrice qui empêche les gouttes de fusionner, et le liquide autour devient plus visqueux, ce qui ralentit la remontée. Dans un test de cuisine, une vinaigrette à la moutarde de Dijon a tenu deux heures sans se séparer. Le jaune d'œuf joue le même rôle dans la mayonnaise, avec la lécithine.
 
 > [!example] À tester
-> Trois bocaux avec la même quantité d'eau colorée et d'huile. Rien dans le premier, une cuillère de moutarde dans le deuxième, une goutte de liquide vaisselle dans le troisième. On agite les trois en même temps et on chronomètre la séparation.
+> Trois tubes avec la même quantité d'eau colorée et d'huile. Rien dans le premier, une cuillère de moutarde dans le deuxième, une goutte de liquide vaisselle dans le troisième. On agite les trois en même temps et on chronomètre la séparation.
 
 > [!warning] Prudence
 > La composition exacte du mucilage et le rôle relatif de ses protéines et de ses polysaccharides sont décrits de façon un peu différente selon les sources. La durée de deux heures vient d'un seul test de cuisine (America's Test Kitchen), pas d'une mesure de laboratoire.
 
-**Sources :** America's Test Kitchen (Cook's Illustrated), Discover Magazine, The Conversation via Medical Xpress (décembre 2023)
+**Sources :** America's Test Kitchen (Cook's Illustrated), Discover Magazine, The Conversation via Medical Xpress (déc. 2023)

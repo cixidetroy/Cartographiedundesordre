@@ -1,3 +1,9 @@
+---
+tags:
+  - sf/fantasy
+  - sf/nebula
+  - sf/hugo
+---
 # [[Un Pont sur la brume de Kij Johnson]]
 
 — autrice : [[Kij Johnson]]  

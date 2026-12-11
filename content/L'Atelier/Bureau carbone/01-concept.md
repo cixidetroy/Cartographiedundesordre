@@ -1,3 +1,7 @@
+---
+tags:
+  - creation/valise-2100
+---
 # Valise 2100 — Récap concept
 
 *Version 1 du 9 novembre 2026 · Sophie · Idée originale : Megumin. Pour les règles du jeu, la spec Unity (02-spec-unity.md, version 2) fait foi : elle a remplacé plusieurs points de ce récap (voir l'encadré à la fin).*

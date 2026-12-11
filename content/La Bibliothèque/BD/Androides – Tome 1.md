@@ -1,3 +1,8 @@
+---
+tags:
+  - sf
+  - sf/ia-robots
+---
 
 ---
 titre: Androïdes – Tome 1

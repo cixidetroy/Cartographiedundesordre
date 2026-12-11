@@ -1,3 +1,7 @@
+---
+tags:
+  - sf/nebula
+---
 [[Prix Nebula]] 
 
 - Roman : [[Babel]] par [R. F. Kuang](https://fr.wikipedia.org/wiki/R._F._Kuang "R. F. Kuang")
@@ -7,3 +11,4 @@
 - Scénario pour un jeu : _[Elden Ring](https://fr.wikipedia.org/wiki/Elden_Ring "Elden Ring")_ par [Hidetaka Miyazaki](https://fr.wikipedia.org/wiki/Hidetaka_Miyazaki "Hidetaka Miyazaki") et [George R. R. Martin](https://fr.wikipedia.org/wiki/George_R._R._Martin "George R. R. Martin")
 - Prix Andre-Norton : _Ruby Finley vs. the Interstellar Invasion_ par [K. Tempest Bradford](https://fr.wikipedia.org/w/index.php?title=K._Tempest_Bradford&action=edit&redlink=1 "K. Tempest Bradford (page inexistante)") [(en)](https://en.wikipedia.org/wiki/K._Tempest_Bradford "en:K. Tempest Bradford")
 - Prix Ray-Bradbury : _[Everything Everywhere All at Once](https://fr.wikipedia.org/wiki/Everything_Everywhere_All_at_Once "Everything Everywhere All at Once")_ par [Daniel Kwan et Daniel Scheinert](https://fr.wikipedia.org/wiki/Daniels_\(r%C3%A9alisateurs\) "Daniels (réalisateurs)") (metteurs en scène et scénaristes)
+![[Pasted image 20250727155224.png]]

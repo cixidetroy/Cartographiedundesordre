@@ -1,3 +1,8 @@
+---
+tags:
+  - sf/fantasy
+  - sf/nebula
+---
 ##  [[Carpe Glitter]] 
 
 ### 📚 Référence

@@ -1,3 +1,8 @@
+---
+tags:
+  - sf/uchronie
+  - sf/fantastique
+---
 # [[L’Histoire secrète – Tome 2]]
 
 — scénario : [[Jean-Pierre Pécau]]  

@@ -13,6 +13,6 @@ Comment date-t-on un tel objet ? Par son décalage vers le rouge. L'Univers est 
 Reste à savoir ce que c'est. Une hypothèse : un trou noir qui grossit très vite, caché dans un épais cocon de gaz ou de poussière. Une autre, très débattue : une « étoile à trou noir », un objet qui brille comme une étoile géante mais dont l'énergie vient d'un trou noir en son centre. Une troisième : une galaxie extraordinairement compacte. Si c'est bien un trou noir, il faudra expliquer comment il a pu grossir si tôt. Pour l'instant, c'est un candidat, et sa nature reste inconnue.
 
 > [!warning] Prudence
-> L'article scientifique n'a pas été lu ; les deux sites consultés (The Daily Galaxy, BozokMedia) sont des relais de vulgarisation, et l'un comporte une erreur sur l'âge de l'Univers. L'objet aurait été repéré dès décembre 2025 ; on ne sait pas si son décalage vers le rouge est confirmé par spectroscopie. L'explication du décalage vers le rouge est de mes connaissances générales. Calculs : 1 + z = 11,4 ; 450 millions d'années sur 13,8 milliards ≈ 3,3 %.
+> L'article scientifique n'a pas été lu ; les deux sites consultés (The Daily Galaxy, BozokMedia) sont des relais de vulgarisation, et l'un comporte une erreur sur l'âge de l'Univers. L'objet aurait été repéré dès décembre 2025 ; on ne sait pas si son décalage vers le rouge est confirmé par spectroscopie. L'explication du décalage vers le rouge est de mes connaissances générales.
 
 **Sources :** The Daily Galaxy (décembre 2026, d'après le communiqué EurekAlert et l'article des *ApJ Letters*), BozokMedia (5 décembre)

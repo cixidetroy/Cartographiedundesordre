@@ -1,3 +1,7 @@
+---
+tags:
+  - sf/fantastique
+---
 # [[Friday – Tome 2]]
 
 — scénario : [[Ed Brubaker]]  

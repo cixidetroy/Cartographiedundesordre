@@ -1,3 +1,7 @@
+---
+tags:
+  - sf/fantasy
+---
 
 ---
 titre: "Harry Potter"

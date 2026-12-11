@@ -1,3 +1,8 @@
+---
+tags:
+  - sf
+  - sf/ia-robots
+---
 # [[Androides – Tome 3]]
 
 — auteur : collectif  

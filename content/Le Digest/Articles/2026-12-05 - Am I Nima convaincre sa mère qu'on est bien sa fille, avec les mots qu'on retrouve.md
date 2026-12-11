@@ -18,4 +18,4 @@ La critique salue un récit très dérangeant et riche ; le site d'horreur Blood
 > [!warning] Prudence
 > Les notes de la critique (Metacritic, Steam) bougent encore et n'ont pas été revérifiées. Le chiffre des listes de souhaits vient du studio, rapporté par un seul site (Fix Gaming Channel). Le lien entre Outersloth et les auteurs d'*Among Us* (le studio Innersloth) est de mes connaissances générales.
 
-**Sources :** communiqué de HO! Games (Gamespress, 27 novembre), Noobfeed (25 novembre), Bloody Disgusting, 80.lv, Fix Gaming Channel (29 novembre)
+**Sources :** communiqué de HO! Games (Gamespress, 27 nov.), Noobfeed (25 nov.), Bloody Disgusting, 80.lv, Fix Gaming Channel (29 nov.)

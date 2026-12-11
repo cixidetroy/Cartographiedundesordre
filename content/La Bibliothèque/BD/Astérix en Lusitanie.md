@@ -1,4 +1,8 @@
-— scénario : [[Fabcaro]]  
+---
+tags:
+  - histoire/antiquite
+---
+![[Pasted image 20260105094752.png]]— scénario : [[Fabcaro]]  
 — dessin : [[Didier Conrad]]  
 — série : Astérix  
 — type : bande dessinée  

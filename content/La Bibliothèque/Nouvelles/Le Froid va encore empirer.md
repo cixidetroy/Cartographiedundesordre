@@ -1,3 +1,7 @@
+---
+tags:
+  - sf
+---
 # [[Le Froid va encore empirer]]
 
 — auteur : [[Rich Larson]]  

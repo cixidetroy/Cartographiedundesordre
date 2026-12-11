@@ -1,3 +1,9 @@
+---
+tags:
+  - sf
+  - sf/nebula
+  - sf/hugo
+---
 
 ## Lire : 
 https://www.uncannymagazine.com/article/rabbit-test/

@@ -1,3 +1,9 @@
+---
+tags:
+  - sf
+  - sf/hugo
+  - sf/ia-robots
+---
 # [[Cookie Monster]]
 
 — auteur : [[Vernor Vinge]]  

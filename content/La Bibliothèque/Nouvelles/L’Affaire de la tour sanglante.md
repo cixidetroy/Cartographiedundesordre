@@ -1,3 +1,7 @@
+---
+tags:
+  - sf
+---
 # [[L’Affaire de la tour sanglante]]
 
 — auteur : [[Ray Nayler]]  

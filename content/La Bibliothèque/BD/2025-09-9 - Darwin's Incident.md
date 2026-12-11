@@ -1,3 +1,7 @@
+---
+tags:
+  - sf
+---
 # Manga : [[2025-09-9 - Darwin's Incident]]
 Auteur : 
 Éditeur : 

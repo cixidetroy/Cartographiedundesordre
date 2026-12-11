@@ -1,3 +1,8 @@
+---
+tags:
+  - sf
+  - sf/ia-robots
+---
 # [[Animé]] : 2025-10-21 - [[Vivy: Fluorite Eye’s Song]]
 
 ## Visionnage

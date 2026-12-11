@@ -1,3 +1,7 @@
+---
+tags:
+  - sf
+---
 # [[Le Choix]]
 
 — auteur : [[Paul J. McAuley]]  

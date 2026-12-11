@@ -1,3 +1,9 @@
+---
+tags:
+  - sf
+  - sf/nebula
+  - sf/hugo
+---
 # [[Les Oiseaux du temps]]
 (*This Is How You Lose the Time War*)
 

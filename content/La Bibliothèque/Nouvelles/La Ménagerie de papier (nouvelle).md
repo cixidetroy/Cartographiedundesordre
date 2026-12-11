@@ -1,3 +1,9 @@
+---
+tags:
+  - sf/fantastique
+  - sf/nebula
+  - sf/hugo
+---
 # [[La Ménagerie de papier (nouvelle)]]
 
 — auteur : [[Ken Liu]]  

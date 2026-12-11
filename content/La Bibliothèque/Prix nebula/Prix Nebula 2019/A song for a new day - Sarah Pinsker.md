@@ -1,3 +1,8 @@
+---
+tags:
+  - sf
+  - sf/nebula
+---
 
 ---
 titre: "A song for a new day"

@@ -1,3 +1,7 @@
+---
+tags:
+  - creation/valise-2100
+---
 # Valise 2100 — lisez-moi
 
 *Projet de groupe pour la game jam « Voyage ». Idée originale : Megumin. Game design : Sophie. Développement (Unity) : Megumin. Mis à jour le 23 novembre 2026.*

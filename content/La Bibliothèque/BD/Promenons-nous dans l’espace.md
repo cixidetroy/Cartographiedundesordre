@@ -1,3 +1,7 @@
+---
+tags:
+  - sf
+---
 # [[Promenons-nous dans l’espace]]
 
 — auteur : [[Inuhiko Doronoda]]  

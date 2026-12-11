@@ -1,7 +1,7 @@
 - **Studio** : A-1 Pictures
 - **Année de diffusion** : 2015 (automne)
 - **Saison / Épisodes** : 1 saison — 11 épisodes
-
+![[Pasted image 20250902224329.png]]
 
 _The Perfect Insider_ est une série singulière, qui oscille entre enquête policière, drame psychologique et réflexion philosophique. Son intrigue repose sur le mystère de Shiki Magata, scientifique de génie recluse dans son laboratoire, dont l’aura hante l’ensemble du récit.
 

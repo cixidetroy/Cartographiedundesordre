@@ -1,3 +1,7 @@
+---
+tags:
+  - sf/nebula
+---
 - Roman : _A Song for a New Day_ par [Sarah Pinsker](https://fr.wikipedia.org/wiki/Sarah_Pinsker "Sarah Pinsker")
 - Roman court : [[Les Oiseaux du temps]] (_This Is How You Lose the Time War_) par [Amal El-Mohtar](https://fr.wikipedia.org/wiki/Amal_El-Mohtar "Amal El-Mohtar") et [Max Gladstone](https://fr.wikipedia.org/wiki/Max_Gladstone "Max Gladstone")
 - Nouvelle longue : [[Carpe Glitter]] par [Cat Rambo](https://fr.wikipedia.org/w/index.php?title=Cat_Rambo&action=edit&redlink=1 "Cat Rambo (page inexistante)") [(en)](https://en.wikipedia.org/wiki/Cat_Rambo "en:Cat Rambo")

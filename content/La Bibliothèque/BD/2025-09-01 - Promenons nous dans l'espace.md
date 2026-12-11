@@ -1,6 +1,10 @@
+---
+tags:
+  - sf
+---
 # [[Manga]] : 2025-09-01 -[[Promenons nous dans l'espace]]
 
-
+![[Pasted image 20250902221902.png]]
 - **Auteur** : Inuhiko Doronoda [Cultura+9manga-news.com+9ActuaBD+9](https://www.manga-news.com/index.php/serie/Promenons-nous-dans-lespace?utm_source=chatgpt.com)
 - **Éditeur (VF)** : Glénat (collection Glénat Manga) [Wikipédia+6manga-news.com+6Google Livres+6](https://www.manga-news.com/index.php/serie/Promenons-nous-dans-lespace?utm_source=chatgpt.com)
 - **Année de publication** : 2025 (publication du tome 1 prévue le 17 septembre 2025, VO créée en 2023)

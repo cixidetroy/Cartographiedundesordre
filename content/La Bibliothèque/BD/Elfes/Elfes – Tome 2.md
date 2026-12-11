@@ -1,3 +1,7 @@
+---
+tags:
+  - sf/fantasy
+---
 # [[Elfes – Tome 2]]
 
 — auteur : collectif  

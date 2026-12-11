@@ -13,9 +13,9 @@ Sans rien dévoiler de la fin : le narrateur, Moggadeet, est un être extraterre
 
 Ce qui la rend remarquable : tout est dit de l'intérieur d'un esprit qui n'est pas humain, dans une langue étrange et poétique. Et sous l'histoire extraterrestre, Tiptree pose une question qui traverse toute son œuvre : que peut l'amour, ou la raison, contre la biologie ? Une revue universitaire de science-fiction la tient pour le sommet de son travail sur les pulsions.
 
-**Où le lire :** gratuitement et légalement en anglais, sur le site du magazine *Lightspeed* (n° 49, juin 2014). En recueil : *Warm Worlds and Otherwise* (1975), *Her Smoke Rose Up Forever* (1990). En français : « Le Plan est l'amour, le Plan est la mort », dans l'anthologie *La Frontière avenir* (Seghers). Prochain dans le parcours : la novelette du Nebula 1974, « Of Mist, and Grass, and Sand », de Vonda N. McIntyre.
+**Où la lire :** gratuitement et légalement en anglais, sur le site du magazine *Lightspeed* (n° 49, juin 2014). En recueil : *Warm Worlds and Otherwise* (1975), *Her Smoke Rose Up Forever* (1990). En français : « Le Plan est l'amour, le Plan est la mort », dans l'anthologie *La Frontière avenir* (Seghers). Prochain dans le parcours : la novelette du Nebula 1974, « Of Mist, and Grass, and Sand », de Vonda N. McIntyre.
 
 > [!warning] Prudence
-> La nouvelle n'a pas été lue ; le résumé vient de Wikipédia, de Britannica et de *Science Fiction Studies*. La traduction française n'est donnée que par un seul site (Authorwars), sans traducteur ni date sûre (1975 ?). La date de la révélation de l'identité de Tiptree (fin 1976 - 1977) est de mes connaissances générales. Selon les sites, ce prix est daté 1973 (année de l'œuvre) ou 1974 (année de la remise).
+> La nouvelle n'a pas été lue ; le résumé vient de Wikipédia, de Britannica et de *Science Fiction Studies*. La traduction française n'est donnée que par un seul site (Authorwars), sans traducteur ni date sûre (1975 ?). La date de la révélation de l'identité de Tiptree (fin 1976 - 1977) est de mes connaissances générales. Attention : selon les sites, ce prix est daté 1973 (année de l'œuvre) ou 1974 (année de la remise).
 
 **Sources :** Wikipédia (« Love Is the Plan the Plan Is Death », anglais), SFADB (Nebula Awards 1974), Encyclopædia Britannica, *Science Fiction Studies*, Lightspeed

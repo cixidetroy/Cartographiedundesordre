@@ -1,3 +1,7 @@
+---
+tags:
+  - creation/valise-2100
+---
 # Valise 2100 — Liste des assets
 
 *12 novembre 2026 · Sophie. Les schémas (écran, formes des objets, poses du chat) sont dans le doc en ligne : https://claude.ai/artifact/JJnPnvmpyYQ52cFcSppvQ1. Le suivi (responsable, statut) se fait dans le Google Sheet : https://docs.google.com/spreadsheets/d/1AzK5JsHFVLCd2-9Ksb5NnwnZpUhBLNdHBAj8P7d3Kbs/edit*

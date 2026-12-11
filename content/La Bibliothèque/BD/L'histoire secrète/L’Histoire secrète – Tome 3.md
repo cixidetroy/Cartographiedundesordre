@@ -1,3 +1,8 @@
+---
+tags:
+  - sf/uchronie
+  - sf/fantastique
+---
 # [[L’Histoire secrète – Tome 3]]
 
 — scénario : [[Jean-Pierre Pécau]]  

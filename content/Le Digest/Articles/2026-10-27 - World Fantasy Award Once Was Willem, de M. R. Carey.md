@@ -1,5 +1,5 @@
 ---
-title: "World Fantasy Award : *Once Was Willem*, de M. R. Carey"
+title: "World Fantasy Award : Once Was Willem, de M. R. Carey"
 date: 2026-10-27
 tags:
   - digest/sf

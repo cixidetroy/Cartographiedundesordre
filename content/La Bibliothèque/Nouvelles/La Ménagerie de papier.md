@@ -1,3 +1,7 @@
+---
+tags:
+  - sf
+---
 # [[La Ménagerie de papier]]
 
 — auteur : [[Ken Liu]]  

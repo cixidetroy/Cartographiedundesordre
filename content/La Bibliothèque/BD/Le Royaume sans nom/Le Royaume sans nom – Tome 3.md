@@ -1,3 +1,7 @@
+---
+tags:
+  - sf/fantasy
+---
 # [[Le Royaume sans nom – Tome 3]]
 
 — scénario : [[Herik Hanna]]  

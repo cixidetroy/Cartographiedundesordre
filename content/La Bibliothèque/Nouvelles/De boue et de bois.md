@@ -1,3 +1,7 @@
+---
+tags:
+  - sf
+---
 # [[De boue et de bois]]
 
 — auteur : [[Olivier Caruso]]  

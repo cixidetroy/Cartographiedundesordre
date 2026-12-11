@@ -1,3 +1,8 @@
+---
+tags:
+  - sf
+  - sf/nebula
+---
 # [[Laser Eyes Ain't Everything]]
 
 — autrice : [[Effie Seiberg]]  

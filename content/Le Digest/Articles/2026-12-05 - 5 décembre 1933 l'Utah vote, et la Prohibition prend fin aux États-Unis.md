@@ -16,6 +16,6 @@ Pour l'adopter, il faut l'accord de trois quarts des États, soit 36 sur 48. Fai
 C'est la seule fois qu'un amendement de la Constitution américaine en a abrogé un autre. Mais la fin n'est pas totale : le texte laisse chaque État libre de régler l'alcool chez lui, et certains restent « secs » pendant des décennies. La première année, l'État fédéral récolte plus de 258 millions de dollars de taxes sur l'alcool.
 
 > [!warning] Prudence
-> L'heure exacte du vote de l'Utah diffère selon les sources (3 h 32 ou 3 h 33 de l'après-midi, heure locale). Le chiffre des taxes vient de l'historien Daniel Okrent, cité par History.com. Le choix des conventions pour contourner les parlements est l'explication la plus courante, mais simplifiée. Calcul : trois quarts de 48 États = 36.
+> L'heure exacte du vote de l'Utah diffère selon les sources (3 h 32 ou 3 h 33 de l'après-midi, heure locale). Le chiffre des taxes vient de l'historien Daniel Okrent, cité par History.com. Le choix des conventions pour contourner les parlements est l'explication la plus courante, mais simplifiée.
 
-**Sources :** History.com, Deseret News (5 décembre 2024), National Constitution Center, Bibliothèque Reagan
+**Sources :** History.com, Deseret News (5 déc. 2024), National Constitution Center, Bibliothèque Reagan

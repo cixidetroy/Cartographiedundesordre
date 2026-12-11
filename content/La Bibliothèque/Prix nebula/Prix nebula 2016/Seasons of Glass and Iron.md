@@ -1,3 +1,9 @@
+---
+tags:
+  - sf/fantasy
+  - sf/nebula
+  - sf/hugo
+---
 ## 
 
 

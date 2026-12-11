@@ -27,7 +27,7 @@ Sur Internet, Mansa Moussa est souvent présenté comme « l'homme le plus riche
 Ce qui est certain, c'est l'effet de ce voyage sur la réputation du Mali. Tombouctou devient sous son règne un grand centre d'études musulmanes, et la ville reste célèbre pendant des siècles. En Europe, les cartographes de Majorque placent désormais un roi couvert d'or au cœur de l'Afrique. Les marchands européens rêvent de ces mines, et ce rêve compte parmi les raisons qui poussent les Portugais, un siècle plus tard, à longer les côtes africaines.
 
 > [!abstract] Frise
-> **Vers 1312** : Moussa devient mansa du Mali · **1324** : pèlerinage, arrivée au Caire en juillet, environ trois mois sur place · **1325** : retour au Mali, avec des savants et des architectes venus d'Égypte et d'Andalousie · **Vers 1337** : al-Omari, à Damas, écrit le récit le plus détaillé de son passage · **1339** : une carte d'Angelino Dulcert, à Majorque, montre un riche roi d'Afrique de l'Ouest · **1375** : l'Atlas catalan représente Moussa sur son trône, une pépite d'or à la main
+> **v. 1312** : Moussa devient mansa du Mali · **1324** : pèlerinage, il arrive au Caire en juillet et y reste environ trois mois · **1325** : retour au Mali, avec des savants et des architectes venus d'Égypte et d'Andalousie · **v. 1337** : al-Omari, à Damas, écrit le récit le plus détaillé de son passage · **1339** : une carte d'Angelino Dulcert, à Majorque, montre un riche roi d'Afrique de l'Ouest · **1375** : l'Atlas catalan représente Moussa sur son trône, une pépite d'or à la main
 
 > [!success] Verdict
 > On ne saura jamais combien Mansa Moussa possédait, et la légende a grossi les chiffres. Mais son pèlerinage montre une chose sûre : au XIVe siècle, l'Afrique de l'Ouest est au centre du commerce mondial de l'or, et le monde méditerranéen le sait.
@@ -35,4 +35,4 @@ Ce qui est certain, c'est l'effet de ce voyage sur la réputation du Mali. Tombo
 > [!warning] Prudence
 > La conversion du mithqal (environ 4,25 g) et le lien entre l'or du Mali et les voyages portugais sont de mes connaissances générales, non revérifiés. L'épisode de la prosternation vient d'al-Omari, qui le tenait d'un témoin. Les dates du règne sont approximatives.
 
-**Sources :** Wikipédia (« Mansa Musa », anglais), al-Omari dans Levtzion et Hopkins, *Corpus of Early Arabic Sources for West African History* (université de Boston), Ancient Origins (vérification des affirmations sur sa fortune)
+**Sources :** Wikipédia (« Mansa Musa », anglais), al-Omari, dans Levtzion et Hopkins, *Corpus of Early Arabic Sources for West African History* (traduction publiée par l'université de Boston), Ancient Origins (vérification des affirmations sur sa fortune)

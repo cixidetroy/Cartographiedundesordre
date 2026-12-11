@@ -6,4 +6,4 @@
     - VF : 2013 – 2017
 - **Genre** : Shōnen — action, comédie, école, science-fiction
 - **Nombre de tomes** : 21 (série terminée)
-
+![[Pasted image 20250902222339.png]]

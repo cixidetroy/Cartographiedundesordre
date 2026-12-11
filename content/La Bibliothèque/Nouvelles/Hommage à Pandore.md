@@ -1,3 +1,7 @@
+---
+tags:
+  - sf
+---
 # [[Hommage à Pandore]]
 
 — auteur : [[Robert Charles Wilson]]  

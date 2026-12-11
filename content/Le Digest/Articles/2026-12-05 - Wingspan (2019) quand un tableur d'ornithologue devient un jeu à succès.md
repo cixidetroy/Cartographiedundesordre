@@ -19,4 +19,4 @@ Le principe : chaque joueuse accueille des oiseaux dans sa réserve, qui a trois
 > [!warning] Prudence
 > Les chiffres de ventes après 2020 (plusieurs millions d'exemplaires avec les extensions) viennent de l'éditeur et n'ont pas été revérifiés. La critique sur la ponte en fin de partie est une opinion répandue chez les joueurs, pas un fait mesuré.
 
-**Sources :** Wikipédia (« Wingspan (board game) », « Elizabeth Hargrave », anglais), NPR (février 2020), Smithsonian Magazine
+**Sources :** Wikipédia (« Wingspan (board game) », « Elizabeth Hargrave », anglais), NPR (fév. 2020), Smithsonian Magazine

@@ -1,3 +1,7 @@
+---
+tags:
+  - sf/nebula
+---
 [[Prix Nebula]]1965
 
 - Roman : _[Dune](https://fr.wikipedia.org/wiki/Dune_\(roman\) "Dune (roman)")_ (_Dune_) par [Frank Herbert](https://fr.wikipedia.org/wiki/Frank_Herbert "Frank Herbert")

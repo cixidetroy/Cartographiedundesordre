@@ -1,3 +1,7 @@
+---
+tags:
+  - sf/fantastique
+---
 # [[Friday – Tome 3]]
 
 — scénario : [[Ed Brubaker]]  

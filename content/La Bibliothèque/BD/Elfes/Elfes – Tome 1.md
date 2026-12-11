@@ -1,3 +1,7 @@
+---
+tags:
+  - sf/fantasy
+---
 # [[Elfes – Tome 1]]
 
 — auteur : collectif  
