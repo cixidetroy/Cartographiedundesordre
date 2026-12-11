@@ -24,7 +24,7 @@ MANIFESTE = ROOT / "scripts" / "synchro-manifeste.json"
 
 # Du plus précis au plus général : le premier qui correspond gagne.
 CORRESPONDANCES = [
-    ("Explorations/Jeux vidéos/Claude outputs", "L'Atelier/Bureau carbone"),
+    ("Explorations/Jeux vidéos/Claude outputs", None),  # notes de travail : jamais publiées
     ("Explorations/Jeux vidéos", "L'Atelier/Jeux vidéo"),
     ("Explorations/Livres", "La Bibliothèque"),
     ("Explorations/Animé", "La Salle obscure"),
@@ -43,7 +43,7 @@ def privee(texte):
 def cible(rel):
     for src, dst in CORRESPONDANCES:
         if rel == src or rel.startswith(src + "/"):
-            return dst + rel[len(src):]
+            return dst + rel[len(src):] if dst else None
     return None
 
 
