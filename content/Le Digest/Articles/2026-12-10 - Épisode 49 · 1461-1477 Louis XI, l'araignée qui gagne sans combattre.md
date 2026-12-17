@@ -26,4 +26,4 @@ Charles, têtu, assiège Nancy en plein hiver. Son armée fond : le froid, la fa
 
 **Sources :** Wikipédia (« Bataille de Nancy » et « Louis XI », français ; « Battle of Nancy », anglais)
 
-<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-09---%C3%A9pisode-48-%C2%B7-1431-1453-%C3%A0-castillon,-les-canons-mettent-fin-%C3%A0-la-guerre-de-cent-ans"><small>← Épisode 48</small>À Castillon, les canons mettent fin à la guerre de Cent Ans</a><a class="droite" href="/feuilletons/histoire-de-france"><small>Tous les épisodes</small>Histoire de France</a></nav>
+<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-09---%C3%A9pisode-48-%C2%B7-1431-1453-%C3%A0-castillon,-les-canons-mettent-fin-%C3%A0-la-guerre-de-cent-ans"><small>← Épisode 48</small>À Castillon, les canons mettent fin à la guerre de Cent Ans</a><a class="droite" href="/le-digest/articles/2026-12-11---%C3%A9pisode-50-%C2%B7-1494-1516-1515-marignan,-deux-jours-contre-les-meilleurs-soldats-d'europe"><small>Épisode 50 →</small>1515 : Marignan, deux jours contre les meilleurs soldats d&#x27;Europe</a></nav>

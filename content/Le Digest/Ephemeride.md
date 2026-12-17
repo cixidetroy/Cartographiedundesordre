@@ -7,7 +7,7 @@ description: Les « Histoire, ce jour-là » et les anniversaires du Digest, ran
 
 <div class="cdd-orn cdd-orn-japon cdd-orn-short"></div>
 
-Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, rangés par jour de l'année, quelle que soit l'année : 67 événements sur 45 jours pour l'instant. Le calendrier se remplit au fil des numéros.
+Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, rangés par jour de l'année, quelle que soit l'année : 87 événements sur 52 jours pour l'instant. Le calendrier se remplit au fil des numéros.
 
 ## Octobre
 
@@ -217,4 +217,45 @@ Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, ran
 <li><span class="an">1815</span><a class="internal" href="/le-digest/articles/2026-12-10---n%C3%A9e-un-10-d%C3%A9cembre-ada-lovelace,-qui-a-%C3%A9crit-un-programme-avant-les-ordinateurs">Naissance d&#x27;Ada Lovelace, qui a écrit un programme avant les ordinateurs</a></li>
 <li><span class="an">1868</span><a class="internal" href="/le-digest/articles/2026-12-10---en-plus,-ce-jour-l%C3%A0%E2%80%A6-10-d%C3%A9cembre-1868-le-premier-feu-de-circulation%E2%80%A6-explose-un-mois-plus-tard">Le premier feu de circulation… explose un mois plus tard</a></li>
 <li><span class="an">1948</span><a class="internal" href="/le-digest/articles/2026-12-10---10-d%C3%A9cembre-1948-la-d%C3%A9claration-universelle-des-droits-de-l'homme">La Déclaration universelle des droits de l&#x27;homme</a></li>
+</ul></section>
+
+<section class="cdd-jour" id="j-12-11"><h3>11 décembre</h3><ul class="cdd-eph">
+<li><span class="an">1803</span><a class="internal" href="/le-digest/articles/2026-12-11---n%C3%A9-un-11-d%C3%A9cembre-hector-berlioz,-qui-a-fait-de-l'orchestre-un-personnage">Naissance d&#x27;Hector Berlioz, qui a fait de l&#x27;orchestre un personnage</a></li>
+<li><span class="an">1936</span><a class="internal" href="/le-digest/articles/2026-12-11---en-plus,-ce-jour-l%C3%A0%E2%80%A6-11-d%C3%A9cembre-1936-%C3%A9douard-viii-renonce-au-tr%C3%B4ne-pour-%C2%AB-la-femme-que-j'aime-%C2%BB">Édouard VIII renonce au trône pour « la femme que j&#x27;aime »</a></li>
+<li><span class="an">1972</span><a class="internal" href="/le-digest/articles/2026-12-11---11-d%C3%A9cembre-1972-apollo-17,-les-derniers-humains-%C3%A0-se-poser-sur-la-lune">Apollo 17, les derniers humains à se poser sur la Lune</a></li>
+</ul></section>
+
+<section class="cdd-jour" id="j-12-12"><h3>12 décembre</h3><ul class="cdd-eph">
+<li><span class="an">1821</span><a class="internal" href="/le-digest/articles/2026-12-12---n%C3%A9-un-12-d%C3%A9cembre-gustave-flaubert,-l'%C3%A9crivain-qui-cherchait-le-mot-juste">Naissance de Gustave Flaubert, l&#x27;écrivain qui cherchait le mot juste</a></li>
+<li><span class="an">1901</span><a class="internal" href="/le-digest/articles/2026-12-12---12-d%C3%A9cembre-1901-marconi-capte-un-signal-radio-%C3%A0-travers-l'atlantique">Marconi capte un signal radio à travers l&#x27;Atlantique</a></li>
+</ul></section>
+
+<section class="cdd-jour" id="j-12-13"><h3>13 décembre</h3><ul class="cdd-eph">
+<li><span class="an">1577</span><a class="internal" href="/le-digest/articles/2026-12-13---en-plus,-ce-jour-l%C3%A0%E2%80%A6-13-d%C3%A9cembre-1577-francis-drake-quitte-plymouth-pour-faire-le-tour-du-monde">Francis Drake quitte Plymouth pour faire le tour du monde</a></li>
+<li><span class="an">1642</span><a class="internal" href="/le-digest/articles/2026-12-13---13-d%C3%A9cembre-1642-abel-tasman-aper%C3%A7oit-la-nouvelle-z%C3%A9lande">Abel Tasman aperçoit la Nouvelle-Zélande</a></li>
+<li><span class="an">1797</span><a class="internal" href="/le-digest/articles/2026-12-13---n%C3%A9-un-13-d%C3%A9cembre-heinrich-heine,-le-po%C3%A8te-romantique-qui-se-moquait-du-romantisme">Naissance d&#x27;Heinrich Heine, le poète romantique qui se moquait du romantisme</a></li>
+</ul></section>
+
+<section class="cdd-jour" id="j-12-14"><h3>14 décembre</h3><ul class="cdd-eph">
+<li><span class="an">1900</span><a class="internal" href="/le-digest/articles/2026-12-14---14-d%C3%A9cembre-1900-max-planck-d%C3%A9coupe-l'%C3%A9nergie-en-petits-paquets,-%C2%AB-par-d%C3%A9sespoir-%C2%BB">Max Planck découpe l&#x27;énergie en petits paquets, « par désespoir »</a></li>
+<li><span class="an">1903</span><a class="internal" href="/le-digest/articles/2026-12-14---en-plus,-ce-jour-l%C3%A0%E2%80%A6-14-d%C3%A9cembre-1903-le-premier-vol-des-fr%C3%A8res-wright%E2%80%A6-rat%C3%A9">Le premier vol des frères Wright… raté</a></li>
+<li><span class="an">1911</span><a class="internal" href="/le-digest/articles/2026-12-14---14-d%C3%A9cembre-1911-amundsen-atteint-le-p%C3%B4le-sud,-avec-un-mois-d'avance-sur-scott">Amundsen atteint le pôle Sud, avec un mois d&#x27;avance sur Scott</a></li>
+</ul></section>
+
+<section class="cdd-jour" id="j-12-15"><h3>15 décembre</h3><ul class="cdd-eph">
+<li><span class="an">1840</span><a class="internal" href="/le-digest/articles/2026-12-15---15-d%C3%A9cembre-1840-napol%C3%A9on-revient-%C3%A0-paris,-par-%E2%88%9210-%C2%B0c">Napoléon revient à Paris, par −10 °C</a></li>
+<li><span class="an">1859</span><a class="internal" href="/le-digest/articles/2026-12-15---15-d%C3%A9cembre-1859-na%C3%AEt-zamenhof,-le-m%C3%A9decin-qui-inventa-l'esp%C3%A9ranto">Naît Zamenhof, le médecin qui inventa l&#x27;espéranto</a></li>
+<li><span class="an">2001</span><a class="internal" href="/le-digest/articles/2026-12-15---en-plus,-ce-jour-l%C3%A0%E2%80%A6-15-d%C3%A9cembre-2001-la-tour-de-pise-rouvre,-redress%C3%A9e%E2%80%A6-d'un-tout-petit-peu">La tour de Pise rouvre, redressée… d&#x27;un tout petit peu</a></li>
+</ul></section>
+
+<section class="cdd-jour" id="j-12-16"><h3>16 décembre</h3><ul class="cdd-eph">
+<li><span class="an">1770</span><a class="internal" href="/le-digest/articles/2026-12-16---16-d%C3%A9cembre-1770-beethoven-na%C3%AEt-sans-doute-aujourd'hui,-mais-personne-ne-l'a-not%C3%A9">Beethoven naît sans doute aujourd&#x27;hui, mais personne ne l&#x27;a noté</a></li>
+<li><span class="an">1773</span><a class="internal" href="/le-digest/articles/2026-12-16---16-d%C3%A9cembre-1773-%C3%A0-boston,-42-tonnes-de-th%C3%A9-finissent-dans-le-port">À Boston, 42 tonnes de thé finissent dans le port</a></li>
+<li><span class="an">1997</span><a class="internal" href="/le-digest/articles/2026-12-16---en-plus,-ce-jour-l%C3%A0%E2%80%A6-16-d%C3%A9cembre-1997-l'%C3%A9pisode-de-pok%C3%A9mon-qui-envoya-685-enfants-%C3%A0-l'h%C3%B4pital">L&#x27;épisode de Pokémon qui envoya 685 enfants à l&#x27;hôpital</a></li>
+</ul></section>
+
+<section class="cdd-jour" id="j-12-17"><h3>17 décembre</h3><ul class="cdd-eph">
+<li><span class="an">1790</span><a class="internal" href="/le-digest/articles/2026-12-17---en-plus,-ce-jour-l%C3%A0%E2%80%A6-17-d%C3%A9cembre-1790-%C3%A0-mexico,-des-ouvriers-d%C3%A9terrent-la-pierre-du-soleil">À Mexico, des ouvriers déterrent la Pierre du Soleil</a></li>
+<li><span class="an">1830</span><a class="internal" href="/le-digest/articles/2026-12-17---17-d%C3%A9cembre-1830-sim%C3%B3n-bol%C3%ADvar-meurt-%C3%A0-santa-marta,-avec-son-r%C3%AAve-bris%C3%A9">Simón Bolívar meurt à Santa Marta, avec son rêve brisé</a></li>
+<li><span class="an">1989</span><a class="internal" href="/le-digest/articles/2026-12-17---17-d%C3%A9cembre-1989-les-simpson-entrent-%C3%A0-la-t%C3%A9l%C3%A9vision%E2%80%A6-par-un-%C3%A9pisode-de-no%C3%ABl">Les Simpson entrent à la télévision… par un épisode de Noël</a></li>
 </ul></section>

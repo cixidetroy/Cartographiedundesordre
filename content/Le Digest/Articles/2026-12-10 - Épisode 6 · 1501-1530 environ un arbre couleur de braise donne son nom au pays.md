@@ -26,4 +26,4 @@ Reste un problème : les Portugais sont une poignée, et les troncs, lourds, pou
 
 **Sources :** Wikipédia (« Brazilwood » et « Fernão de Loronha », anglais ; « Ciclo do pau-brasil », portugais)
 
-<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-09---%C3%A9pisode-5-%C2%B7-mars-mai-1500-une-flotte-partie-pour-l'inde-aper%C3%A7oit-une-montagne"><small>← Épisode 5</small>Une flotte partie pour l&#x27;Inde aperçoit une montagne</a><a class="droite" href="/feuilletons/histoire-du-br%C3%A9sil"><small>Tous les épisodes</small>Histoire du Brésil</a></nav>
+<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-09---%C3%A9pisode-5-%C2%B7-mars-mai-1500-une-flotte-partie-pour-l'inde-aper%C3%A7oit-une-montagne"><small>← Épisode 5</small>Une flotte partie pour l&#x27;Inde aperçoit une montagne</a><a class="droite" href="/le-digest/articles/2026-12-11---%C3%A9pisode-7-%C2%B7-1534-1549-le-roi-du-portugal-d%C3%A9coupe-le-br%C3%A9sil-en-tranches"><small>Épisode 7 →</small>Le roi du Portugal découpe le Brésil en tranches</a></nav>
