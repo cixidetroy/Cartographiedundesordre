@@ -35,9 +35,9 @@ Les archives de mon journal quotidien, rangées par thème : actualité, science
 
 <div class="cdd-orn cdd-orn-nord cdd-orn-short"></div>
 
-<ul class="cdd-xp cdd-xp-trois"><li><span class="dom">Ondes &amp; sons</span><a class="internal" href="/le-digest/articles/2026-12-10---la-ola-dans-un-stade-une-onde-o%C3%B9-personne-ne-quitte-sa-place">La ola dans un stade : une onde où personne ne quitte sa place</a><small>Digest du 10 déc. 2026</small></li><li><span class="dom">Eau &amp; glace</span><a class="internal" href="/le-digest/articles/2026-12-09---pourquoi-les-gla%C3%A7ons-flottent,-et-pourquoi-les-lacs-g%C3%A8lent-par-le-dessus">Pourquoi les glaçons flottent, et pourquoi les lacs gèlent par le dessus</a><small>Digest du 9 déc. 2026</small></li><li><span class="dom">Ondes &amp; sons</span><a class="internal" href="/le-digest/articles/2026-12-08---le-casque-%C3%A0-r%C3%A9duction-de-bruit-faire-du-silence-avec-du-son">Le casque à réduction de bruit : faire du silence avec du son</a><small>Digest du 8 déc. 2026</small></li></ul>
+<ul class="cdd-xp cdd-xp-trois"><li><span class="dom">Chimie</span><a class="internal" href="/le-digest/articles/2026-12-17---pourquoi-un-filet-de-citron-calme-l'odeur-du-poisson">Pourquoi un filet de citron calme l&#x27;odeur du poisson</a><small>Digest du 17 déc. 2026</small></li><li><span class="dom">Lumière</span><a class="internal" href="/le-digest/articles/2026-12-16---pourquoi-la-paille-para%C3%AEt-cass%C3%A9e-dans-le-verre-d'eau">Pourquoi la paille paraît cassée dans le verre d&#x27;eau</a><small>Digest du 16 déc. 2026</small></li><li><span class="dom">Chimie</span><a class="internal" href="/le-digest/articles/2026-12-15---pourquoi-l'eau-seule-ne-lave-pas-une-po%C3%AAle-grasse,-et-le-savon-si">Pourquoi l&#x27;eau seule ne lave pas une poêle grasse, et le savon si</a><small>Digest du 15 déc. 2026</small></li></ul>
 
-<p><a class="internal" href="/experiences/">Les 33 expériences, par domaine →</a></p>
+<p><a class="internal" href="/experiences/">Les 40 expériences, par domaine →</a></p>
 <!-- /auto:accueil -->
 
 ## L'entretien du jour

@@ -16,7 +16,7 @@ ENTREES = [
     ("L'aventure de l'agrég", "/l'observatoire/", "l'observatoire"),
     ("Le Digest", "/le-digest/", "le-digest"),
     ("Feuilletons", "/feuilletons/", "feuilletons"),
-    ("Expériences", "/experiences/", "experiences"),
+    ("Physique du quotidien", "/experiences/", "experiences"),
     ("Parcours Nebula", "/parcours-nebula/", "parcours-nebula"),
     ("L'entretien du jour", "/jardin/entretiens/", "jardin/entretiens"),
     ("Qui suis-je ?", "/jardin/qui-suis-je", "jardin/qui-suis-je"),

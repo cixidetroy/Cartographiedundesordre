@@ -244,3 +244,9 @@ body[data-slug="parcours-nebula/index"] .page-listing { display: none; }
 }
 @media (max-width: 600px) { .cdd-neb-table .c { display: none; } }
 .cdd-neb-src { color: var(--gray); font-size: 0.9rem; margin-top: 1.5rem; }
+.cdd-xp .cours { display: block; margin-top: 0.25rem; font-family: var(--codeFont); font-size: 0.72rem; letter-spacing: 0.04em; color: #c99a3e; }
+.cdd-chap { list-style: none; margin: 0.6rem 0 2rem !important; padding: 0;
+  li { margin: 0 0 0.8rem; line-height: 1.5; }
+  .c { display: block; font-family: var(--codeFont); font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--gray); }
+  a { background: none !important; padding: 0 !important; }
+}

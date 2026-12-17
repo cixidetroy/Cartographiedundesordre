@@ -137,12 +137,40 @@ def sans_date(t):
 
 
 def a_tester(body):
+    """Texte de l'expérience : encadré « À tester » (anciens numéros) ou « Pour l'oral » (depuis le 11/12/2026)."""
     m = re.search(r"> \[!example\][^\n]*\n((?:>[^\n]*\n?)+)", body)
+    if m:
+        txt = " ".join(l.lstrip("> ").strip() for l in m.group(1).splitlines())
+    else:
+        m = re.search(r"\*\*Pour l'oral :\*\*\s*(.+)", body)
+        if not m:
+            return ""
+        txt = m.group(1)
+        x = re.search(r"Expérience\s*:\s*(.+)", txt)
+        txt = x.group(1) if x else re.sub(r"^accroche\s*:\s*«[^»]*»\s*", "", txt)
+    txt = re.sub(r"\*\*|\*|\[\[|\]\]", "", txt).strip()
+    return txt[:1].upper() + txt[1:]
+
+
+def cote_cours(body):
+    m = re.search(r"> \[!info\] Côté cours\n> ([^\n]+)", body)
     if not m:
         return ""
-    txt = " ".join(l.lstrip("> ").strip() for l in m.group(1).splitlines())
-    txt = re.sub(r"\*\*|\*|\[\[|\]\]", "", txt).strip()
-    return txt
+    return re.split(r"\. Parties|, Cours |\. Cours ", m.group(1))[0].strip().rstrip(".")
+
+
+DOM_COURS = [("Chim.", "Chimie"), ("ptique", "Lumière"), ("umière", "Lumière"), ("onde", "Ondes & sons"),
+             ("Onde", "Ondes & sons"), ("sinusoïdal", "Ondes & sons"), ("ésonance", "Ondes & sons"),
+             ("coustique", "Ondes & sons"), ("hermo", "Chaleur & froid"), ("iffusion", "Chaleur & froid"),
+             ("écanique", "Mouvement & forces"), ("inématique", "Mouvement & forces"),
+             ("ynamique", "Mouvement & forces"), ("luide", "Mouvement & forces"), ("ravitation", "Ciel & espace")]
+
+
+def domaine_de(cours):
+    for k, d in DOM_COURS:
+        if k in cours:
+            return d
+    return "Autres"
 
 
 # ---------- articles ----------
@@ -247,20 +275,33 @@ def experiences(arts):
         if "physique" in a["tags"]:
             t = a_tester(a["body"])
             if t:
-                xs.append(dict(a, domaine=dom.get(a["date"], "Autres"), tester=t))
+                c = cote_cours(a["body"])
+                xs.append(dict(a, domaine=dom.get(a["date"]) or domaine_de(c), tester=t, cours=c))
     xs.sort(key=lambda x: x["date"], reverse=True)
-    lignes = ["---\ntitle: Expériences à tester\ndescription: Les petites expériences de physique du Digest, à faire chez soi, rangées par domaine.\n---\n",
+    lignes = ["---\ntitle: Physique du quotidien\ndescription: Les phénomènes du quotidien expliqués par le Digest, avec une expérience à faire et le chapitre d'agrég concerné.\n---\n",
               AUTO, '<div class="cdd-orn cdd-orn-nord cdd-orn-short"></div>\n',
-              f"Les encadrés « À tester » de la rubrique Physique du quotidien : {len(xs)} petites expériences à faire chez soi. "
-              "Chacune renvoie à l'article du Digest qui l'explique.\n"]
+              f"Les {len(xs)} phénomènes de la rubrique Physique du quotidien, chacun avec une expérience à faire "
+              "et, depuis décembre, le chapitre d'agrég qui l'explique. Chaque carte renvoie à l'article du Digest.\n"]
     presents = [d for d in DOMAINES if any(x["domaine"] == d for x in xs)]
     lignes.append('<p class="cdd-chips">' + "".join(
-        f'<a href="#{ancre(d)}">{e(d)} ({sum(x["domaine"] == d for x in xs)})</a>' for d in presents) + "</p>\n")
+        f'<a href="#{ancre(d)}">{e(d)} ({sum(x["domaine"] == d for x in xs)})</a>' for d in presents)
+        + ('<a href="#par-chapitre">Par chapitre d\'agrég</a>' if any(x["cours"] for x in xs) else "") + "</p>\n")
     for d in presents:
         lignes.append(f'<h2 id="{ancre(d)}">{e(d)}</h2>\n<ul class="cdd-xp">')
         for x in (x for x in xs if x["domaine"] == d):
-            lignes.append(f'<li><a class="internal" href="{x["url"]}">{e(x["title"])}</a>'
+            cours = f'<span class="cours">{e(x["cours"])}</span>' if x["cours"] else ""
+            lignes.append(f'<li><a class="internal" href="{x["url"]}">{e(x["title"])}</a>{cours}'
                           f'<p>{e(x["tester"])}</p><small>Digest du {date_courte(x["date"])}</small></li>')
+        lignes.append("</ul>\n")
+    chap = {}
+    for x in xs:
+        if x["cours"]:
+            chap.setdefault(x["cours"], []).append(x)
+    if chap:
+        lignes.append('<h2 id="par-chapitre">Par chapitre d\'agrég</h2>\n<ul class="cdd-chap">')
+        for c in sorted(chap, key=lambda c: (not c.startswith("Phys"), [int(n) if n.isdigit() else n for n in re.split(r"(\d+)", c)])):
+            liens = " · ".join(f'<a class="internal" href="{x["url"]}">{e(x["title"])}</a>' for x in chap[c])
+            lignes.append(f'<li><span class="c">{e(c)}</span>{liens}</li>')
         lignes.append("</ul>\n")
     (CONTENT / "Experiences").mkdir(exist_ok=True)
     (CONTENT / "Experiences" / "index.md").write_text("\n".join(lignes), encoding="utf-8")
