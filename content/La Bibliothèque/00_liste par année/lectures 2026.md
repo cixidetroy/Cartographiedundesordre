@@ -418,6 +418,16 @@
     — lecture : 3 juin 2026  
     **Note : 5,5 / 10**
 
+### Juillet
+
+66. **[[The Will of the Many]]**  
+    — auteur : [[James Islington]]  
+    — type : roman / fantasy  
+    — série : Hiérarchie, tome 1  
+    — lecture : juillet 2026  
+    -- 768 pages  
+    **Note : 9,5 / 10**
+
 ### Octobre
 
 65. **[[Laser Eyes Ain't Everything]]**  
