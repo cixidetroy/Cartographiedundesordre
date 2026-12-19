@@ -7,7 +7,7 @@ description: Les « Histoire, ce jour-là » et les anniversaires du Digest, ran
 
 <div class="cdd-orn cdd-orn-japon cdd-orn-short"></div>
 
-Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, rangés par jour de l'année, quelle que soit l'année : 87 événements sur 52 jours pour l'instant. Le calendrier se remplit au fil des numéros.
+Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, rangés par jour de l'année, quelle que soit l'année : 93 événements sur 54 jours pour l'instant. Le calendrier se remplit au fil des numéros.
 
 ## Octobre
 
@@ -258,4 +258,16 @@ Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, ran
 <li><span class="an">1790</span><a class="internal" href="/le-digest/articles/2026-12-17---en-plus,-ce-jour-l%C3%A0%E2%80%A6-17-d%C3%A9cembre-1790-%C3%A0-mexico,-des-ouvriers-d%C3%A9terrent-la-pierre-du-soleil">À Mexico, des ouvriers déterrent la Pierre du Soleil</a></li>
 <li><span class="an">1830</span><a class="internal" href="/le-digest/articles/2026-12-17---17-d%C3%A9cembre-1830-sim%C3%B3n-bol%C3%ADvar-meurt-%C3%A0-santa-marta,-avec-son-r%C3%AAve-bris%C3%A9">Simón Bolívar meurt à Santa Marta, avec son rêve brisé</a></li>
 <li><span class="an">1989</span><a class="internal" href="/le-digest/articles/2026-12-17---17-d%C3%A9cembre-1989-les-simpson-entrent-%C3%A0-la-t%C3%A9l%C3%A9vision%E2%80%A6-par-un-%C3%A9pisode-de-no%C3%ABl">Les Simpson entrent à la télévision… par un épisode de Noël</a></li>
+</ul></section>
+
+<section class="cdd-jour" id="j-12-18"><h3>18 décembre</h3><ul class="cdd-eph">
+<li><span class="an">1865</span><a class="internal" href="/le-digest/articles/2026-12-18---18-d%C3%A9cembre-1865-l'esclavage-est-aboli-dans-toute-la-constitution-am%C3%A9ricaine">L&#x27;esclavage est aboli dans toute la Constitution américaine</a></li>
+<li><span class="an">1898</span><a class="internal" href="/le-digest/articles/2026-12-18---18-d%C3%A9cembre-1898-le-premier-record-de-vitesse-automobile-est-battu%E2%80%A6-en-voiture-%C3%A9lectrique">Le premier record de vitesse automobile est battu… en voiture électrique</a></li>
+<li><span class="an">1912</span><a class="internal" href="/le-digest/articles/2026-12-18---en-plus,-ce-jour-l%C3%A0%E2%80%A6-18-d%C3%A9cembre-1912-l'%C2%AB-homme-de-piltdown-%C2%BB,-la-plus-c%C3%A9l%C3%A8bre-fraude-de-la-science">L&#x27;« homme de Piltdown », la plus célèbre fraude de la science</a></li>
+</ul></section>
+
+<section class="cdd-jour" id="j-12-19"><h3>19 décembre</h3><ul class="cdd-eph">
+<li><span class="an">1843</span><a class="internal" href="/le-digest/articles/2026-12-19---19-d%C3%A9cembre-1843-dickens-publie-un-chant-de-no%C3%ABl,-%C3%A0-ses-frais">Dickens publie Un chant de Noël, à ses frais</a></li>
+<li><span class="an">1972</span><a class="internal" href="/le-digest/articles/2026-12-19---19-d%C3%A9cembre-1972-retour-sur-terre-des-derniers-marcheurs-lunaires">Retour sur Terre des derniers marcheurs lunaires</a></li>
+<li><span class="an">1984</span><a class="internal" href="/le-digest/articles/2026-12-19---en-plus,-ce-jour-l%C3%A0%E2%80%A6-19-d%C3%A9cembre-1984-londres-promet-de-rendre-hong-kong-%C3%A0-la-chine">Londres promet de rendre Hong Kong à la Chine</a></li>
 </ul></section>

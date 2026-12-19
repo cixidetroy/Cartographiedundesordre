@@ -26,4 +26,4 @@ Les juges veulent savoir qui l'a envoyé. On le torture plusieurs fois ; il rép
 
 **Sources :** Wikipédia (« François Ravaillac », français)
 
-<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-16---%C3%A9pisode-55-%C2%B7-1589-1598-un-roi-protestant-%C3%A0-la-porte-de-paris"><small>← Épisode 55</small>Un roi protestant à la porte de Paris</a><a class="droite" href="/feuilletons/histoire-de-france"><small>Tous les épisodes</small>Histoire de France</a></nav>
+<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-16---%C3%A9pisode-55-%C2%B7-1589-1598-un-roi-protestant-%C3%A0-la-porte-de-paris"><small>← Épisode 55</small>Un roi protestant à la porte de Paris</a><a class="droite" href="/le-digest/articles/2026-12-18---%C3%A9pisode-57-%C2%B7-1617-1631-1630-la-journ%C3%A9e-des-dupes"><small>Épisode 57 →</small>1630 : la journée des Dupes</a></nav>

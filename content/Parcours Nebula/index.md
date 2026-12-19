@@ -100,8 +100,8 @@ description: Lire, regarder et jouer tous les lauréats du prix Nebula, depuis 1
 </tbody></table>
 <h3><a class="internal" href="/la-biblioth%C3%A8que/prix-nebula/ann%C3%A9es/prix-nebula-1976">1976</a></h3><table class="cdd-neb-table"><tbody>
 <tr class="afaire"><td class="c">Nouvelle courte</td><td class="t">A Crowd of Shadows<span class="a">Charles L. Grant</span></td><td class="s">à lire <a class="internal dg" href="/le-digest/articles/2026-12-17---parcours-nebula-n%C2%B0-46-%C2%AB-a-crowd-of-shadows-%C2%BB,-de-charles-l.-grant">Digest</a></td><td class="n"></td></tr>
-<tr class="afaire"><td class="c">Nouvelle longue</td><td class="t">L&#x27;Homme bicentenaire<span class="a">Isaac Asimov</span></td><td class="s">à lire</td><td class="n"></td></tr>
-<tr class="afaire"><td class="c">Roman court</td><td class="t">Houston, Houston, Do You Read?<span class="a">James Tiptree Jr.</span></td><td class="s">à lire</td><td class="n"></td></tr>
+<tr class="afaire"><td class="c">Nouvelle longue</td><td class="t">L&#x27;Homme bicentenaire<span class="a">Isaac Asimov</span></td><td class="s">à lire <a class="internal dg" href="/le-digest/articles/2026-12-18---parcours-nebula-n%C2%B0-47-%C2%AB-the-bicentennial-man-%C2%BB,-d'isaac-asimov">Digest</a></td><td class="n"></td></tr>
+<tr class="afaire"><td class="c">Roman court</td><td class="t">Houston, Houston, Do You Read?<span class="a">James Tiptree Jr.</span></td><td class="s">à lire <a class="internal dg" href="/le-digest/articles/2026-12-19---parcours-nebula-n%C2%B0-48-%C2%AB-houston,-houston,-do-you-read-%C2%BB,-de-james-tiptree-jr.">Digest</a></td><td class="n"></td></tr>
 <tr class="afaire"><td class="c">Roman</td><td class="t">Homme-plus<span class="a">Frederik Pohl</span></td><td class="s">à lire</td><td class="n"></td></tr>
 </tbody></table>
 <h3><a class="internal" href="/la-biblioth%C3%A8que/prix-nebula/ann%C3%A9es/prix-nebula-1977">1977</a></h3><table class="cdd-neb-table"><tbody>

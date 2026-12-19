@@ -26,4 +26,4 @@ Le gouverneur fait alors appel à des chasseurs d'hommes venus de São Paulo, le
 
 **Sources :** Wikipédia (« Quilombo dos Palmares », anglais)
 
-<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-16---%C3%A9pisode-12-%C2%B7-1624-1654-quand-le-pays-du-sucre-devint-hollandais"><small>← Épisode 12</small>Quand le pays du sucre devint hollandais</a><a class="droite" href="/feuilletons/histoire-du-br%C3%A9sil"><small>Tous les épisodes</small>Histoire du Brésil</a></nav>
+<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-16---%C3%A9pisode-12-%C2%B7-1624-1654-quand-le-pays-du-sucre-devint-hollandais"><small>← Épisode 12</small>Quand le pays du sucre devint hollandais</a><a class="droite" href="/le-digest/articles/2026-12-18---%C3%A9pisode-14-%C2%B7-vers-1695-1709-l'or-du-minas-gerais-et-la-guerre-des-%C2%AB-intrus-%C2%BB"><small>Épisode 14 →</small>L&#x27;or du Minas Gerais et la guerre des « intrus »</a></nav>
