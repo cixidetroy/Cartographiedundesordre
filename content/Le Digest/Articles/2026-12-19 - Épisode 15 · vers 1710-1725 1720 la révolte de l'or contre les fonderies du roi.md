@@ -26,4 +26,4 @@ Il veut faire un exemple. L'un des meneurs, Filipe dos Santos, un orateur qui ha
 
 **Sources :** Wikipédia (« Vila Rica Revolt », anglais), InfoEscola (« Revolta de Filipe dos Santos »)
 
-<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-18---%C3%A9pisode-14-%C2%B7-vers-1695-1709-l'or-du-minas-gerais-et-la-guerre-des-%C2%AB-intrus-%C2%BB"><small>← Épisode 14</small>L&#x27;or du Minas Gerais et la guerre des « intrus »</a><a class="droite" href="/feuilletons/histoire-du-br%C3%A9sil"><small>Tous les épisodes</small>Histoire du Brésil</a></nav>
+<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-18---%C3%A9pisode-14-%C2%B7-vers-1695-1709-l'or-du-minas-gerais-et-la-guerre-des-%C2%AB-intrus-%C2%BB"><small>← Épisode 14</small>L&#x27;or du Minas Gerais et la guerre des « intrus »</a><a class="droite" href="/le-digest/articles/2026-12-20---%C3%A9pisode-16-%C2%B7-vers-1725-1750-vers-1730-des-diamants,-et-le-roi-ferme-toute-une-r%C3%A9gion"><small>Épisode 16 →</small>Vers 1730 : des diamants, et le roi ferme toute une région</a></nav>

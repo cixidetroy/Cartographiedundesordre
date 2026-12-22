@@ -7,7 +7,7 @@ description: Les « Histoire, ce jour-là » et les anniversaires du Digest, ran
 
 <div class="cdd-orn cdd-orn-japon cdd-orn-short"></div>
 
-Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, rangés par jour de l'année, quelle que soit l'année : 93 événements sur 54 jours pour l'instant. Le calendrier se remplit au fil des numéros.
+Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, rangés par jour de l'année, quelle que soit l'année : 99 événements sur 56 jours pour l'instant. Le calendrier se remplit au fil des numéros.
 
 ## Octobre
 
@@ -270,4 +270,16 @@ Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, ran
 <li><span class="an">1843</span><a class="internal" href="/le-digest/articles/2026-12-19---19-d%C3%A9cembre-1843-dickens-publie-un-chant-de-no%C3%ABl,-%C3%A0-ses-frais">Dickens publie Un chant de Noël, à ses frais</a></li>
 <li><span class="an">1972</span><a class="internal" href="/le-digest/articles/2026-12-19---19-d%C3%A9cembre-1972-retour-sur-terre-des-derniers-marcheurs-lunaires">Retour sur Terre des derniers marcheurs lunaires</a></li>
 <li><span class="an">1984</span><a class="internal" href="/le-digest/articles/2026-12-19---en-plus,-ce-jour-l%C3%A0%E2%80%A6-19-d%C3%A9cembre-1984-londres-promet-de-rendre-hong-kong-%C3%A0-la-chine">Londres promet de rendre Hong Kong à la Chine</a></li>
+</ul></section>
+
+<section class="cdd-jour" id="j-12-20"><h3>20 décembre</h3><ul class="cdd-eph">
+<li><span class="an">1803</span><a class="internal" href="/le-digest/articles/2026-12-20---20-d%C3%A9cembre-1803-%C3%A0-la-nouvelle-orl%C3%A9ans,-la-louisiane-devient-am%C3%A9ricaine">À La Nouvelle-Orléans, la Louisiane devient américaine</a></li>
+<li><span class="an">1951</span><a class="internal" href="/le-digest/articles/2026-12-20---20-d%C3%A9cembre-1951-quatre-ampoules-et-la-premi%C3%A8re-%C3%A9lectricit%C3%A9-nucl%C3%A9aire">Quatre ampoules et la première électricité nucléaire</a></li>
+<li><span class="an">1989</span><a class="internal" href="/le-digest/articles/2026-12-20---en-plus,-ce-jour-l%C3%A0%E2%80%A6-20-d%C3%A9cembre-1989-les-%C3%A9tats-unis-envahissent-le-panama">Les États-Unis envahissent le Panama</a></li>
+</ul></section>
+
+<section class="cdd-jour" id="j-12-22"><h3>22 décembre</h3><ul class="cdd-eph">
+<li><span class="an">1808</span><a class="internal" href="/le-digest/articles/2026-12-22---22-d%C3%A9cembre-1808-quatre-heures-de-beethoven-dans-une-salle-glaciale">Quatre heures de Beethoven dans une salle glaciale</a></li>
+<li><span class="an">1894</span><a class="internal" href="/le-digest/articles/2026-12-22---22-d%C3%A9cembre-1894-dreyfus-condamn%C3%A9,-sur-un-dossier-que-sa-d%C3%A9fense-n'a-jamais-vu">Dreyfus condamné, sur un dossier que sa défense n&#x27;a jamais vu</a></li>
+<li><span class="an">1989</span><a class="internal" href="/le-digest/articles/2026-12-22---en-plus,-ce-jour-l%C3%A0%E2%80%A6-22-d%C3%A9cembre-1989-la-porte-de-brandebourg-rouvre">La porte de Brandebourg rouvre</a></li>
 </ul></section>

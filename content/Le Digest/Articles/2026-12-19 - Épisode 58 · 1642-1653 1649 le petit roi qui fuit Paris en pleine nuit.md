@@ -26,4 +26,4 @@ L'armée royale, menée par le prince de Condé, encercle alors Paris. Le pain q
 
 **Sources :** Wikipédia (« Fronde (histoire) », français), Hérodote.net (« 13 mai 1648 - 11 mars 1649 »)
 
-<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-18---%C3%A9pisode-57-%C2%B7-1617-1631-1630-la-journ%C3%A9e-des-dupes"><small>← Épisode 57</small>1630 : la journée des Dupes</a><a class="droite" href="/feuilletons/histoire-de-france"><small>Tous les épisodes</small>Histoire de France</a></nav>
+<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-18---%C3%A9pisode-57-%C2%B7-1617-1631-1630-la-journ%C3%A9e-des-dupes"><small>← Épisode 57</small>1630 : la journée des Dupes</a><a class="droite" href="/le-digest/articles/2026-12-20---%C3%A9pisode-59-%C2%B7-1661-le-jour-o%C3%B9-le-roi-fit-arr%C3%AAter-l'homme-le-plus-riche-du-royaume"><small>Épisode 59 →</small>Le jour où le roi fit arrêter l&#x27;homme le plus riche du royaume</a></nav>
