@@ -7,7 +7,7 @@ description: Les « Histoire, ce jour-là » et les anniversaires du Digest, ran
 
 <div class="cdd-orn cdd-orn-japon cdd-orn-short"></div>
 
-Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, rangés par jour de l'année, quelle que soit l'année : 99 événements sur 56 jours pour l'instant. Le calendrier se remplit au fil des numéros.
+Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, rangés par jour de l'année, quelle que soit l'année : 102 événements sur 57 jours pour l'instant. Le calendrier se remplit au fil des numéros.
 
 ## Octobre
 
@@ -282,4 +282,10 @@ Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, ran
 <li><span class="an">1808</span><a class="internal" href="/le-digest/articles/2026-12-22---22-d%C3%A9cembre-1808-quatre-heures-de-beethoven-dans-une-salle-glaciale">Quatre heures de Beethoven dans une salle glaciale</a></li>
 <li><span class="an">1894</span><a class="internal" href="/le-digest/articles/2026-12-22---22-d%C3%A9cembre-1894-dreyfus-condamn%C3%A9,-sur-un-dossier-que-sa-d%C3%A9fense-n'a-jamais-vu">Dreyfus condamné, sur un dossier que sa défense n&#x27;a jamais vu</a></li>
 <li><span class="an">1989</span><a class="internal" href="/le-digest/articles/2026-12-22---en-plus,-ce-jour-l%C3%A0%E2%80%A6-22-d%C3%A9cembre-1989-la-porte-de-brandebourg-rouvre">La porte de Brandebourg rouvre</a></li>
+</ul></section>
+
+<section class="cdd-jour" id="j-12-23"><h3>23 décembre</h3><ul class="cdd-eph">
+<li><span class="an">1823</span><a class="internal" href="/le-digest/articles/2026-12-23---23-d%C3%A9cembre-1823-le-po%C3%A8me-qui-a-dessin%C3%A9-le-p%C3%A8re-no%C3%ABl">Le poème qui a dessiné le père Noël</a></li>
+<li><span class="an">1947</span><a class="internal" href="/le-digest/articles/2026-12-23---23-d%C3%A9cembre-1947-deux-fils-d'or-sur-du-germanium,-et-le-transistor-est-n%C3%A9">Deux fils d&#x27;or sur du germanium, et le transistor est né</a></li>
+<li><span class="an">1986</span><a class="internal" href="/le-digest/articles/2026-12-23---en-plus,-ce-jour-l%C3%A0%E2%80%A6-23-d%C3%A9cembre-1986-le-tour-du-monde-en-avion,-sans-escale-et-sans-ravitaillement">Le tour du monde en avion, sans escale et sans ravitaillement</a></li>
 </ul></section>

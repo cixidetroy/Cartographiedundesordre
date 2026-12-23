@@ -14,7 +14,7 @@ Statuts possibles : à lire / à voir / à jouer, envie, en cours, lu / vu / jou
 <!-- parcours -->
 | Catégorie | Œuvre | Titre français | Auteur·ice | Statut | Note | Fiche |
 |---|---|---|---|---|---|---|
-| Nouvelle courte | Jeffty Is Five |  | Harlan Ellison | à lire |  |  |
+| Nouvelle courte | Jeffty Is Five |  | Harlan Ellison | lu | 7 | [[Jeffty Is Five]] |
 | Nouvelle longue | The Screwfly Solution |  | Raccoona Sheldon (Alice Sheldon) | à lire |  |  |
 | Roman court | Stardance |  | Spider et Jeanne Robinson | à lire |  |  |
 | Roman | Gateway | La Grande Porte | Frederik Pohl | à lire |  |  |

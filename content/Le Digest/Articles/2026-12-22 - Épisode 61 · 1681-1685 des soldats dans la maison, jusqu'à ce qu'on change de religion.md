@@ -26,4 +26,4 @@ La méthode s'étend à d'autres provinces. Le roi conclut que l'édit de Nantes
 
 **Sources :** Hérodote.net (« 18 octobre 1685 »), Wikipédia (« Dragonnades », anglais)
 
-<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-20---%C3%A9pisode-59-%C2%B7-1661-le-jour-o%C3%B9-le-roi-fit-arr%C3%AAter-l'homme-le-plus-riche-du-royaume"><small>← Épisode 59</small>Le jour où le roi fit arrêter l&#x27;homme le plus riche du royaume</a><a class="droite" href="/feuilletons/histoire-de-france"><small>Tous les épisodes</small>Histoire de France</a></nav>
+<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-20---%C3%A9pisode-59-%C2%B7-1661-le-jour-o%C3%B9-le-roi-fit-arr%C3%AAter-l'homme-le-plus-riche-du-royaume"><small>← Épisode 59</small>Le jour où le roi fit arrêter l&#x27;homme le plus riche du royaume</a><a class="droite" href="/le-digest/articles/2026-12-23---%C3%A9pisode-62-%C2%B7-1715-%C2%AB-m'avez-vous-cru-immortel-%C2%BB-louis-xiv-meurt,-et-son-testament-ne-lui-survit-pas"><small>Épisode 62 →</small>« M&#x27;avez-vous cru immortel ? » Louis XIV meurt, et son testament ne lui survit pas</a></nav>
