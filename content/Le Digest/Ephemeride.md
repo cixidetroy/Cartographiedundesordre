@@ -7,7 +7,7 @@ description: Les « Histoire, ce jour-là » et les anniversaires du Digest, ran
 
 <div class="cdd-orn cdd-orn-japon cdd-orn-short"></div>
 
-Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, rangés par jour de l'année, quelle que soit l'année : 102 événements sur 57 jours pour l'instant. Le calendrier se remplit au fil des numéros.
+Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, rangés par jour de l'année, quelle que soit l'année : 104 événements sur 58 jours pour l'instant. Le calendrier se remplit au fil des numéros.
 
 ## Octobre
 
@@ -288,4 +288,9 @@ Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, ran
 <li><span class="an">1823</span><a class="internal" href="/le-digest/articles/2026-12-23---23-d%C3%A9cembre-1823-le-po%C3%A8me-qui-a-dessin%C3%A9-le-p%C3%A8re-no%C3%ABl">Le poème qui a dessiné le père Noël</a></li>
 <li><span class="an">1947</span><a class="internal" href="/le-digest/articles/2026-12-23---23-d%C3%A9cembre-1947-deux-fils-d'or-sur-du-germanium,-et-le-transistor-est-n%C3%A9">Deux fils d&#x27;or sur du germanium, et le transistor est né</a></li>
 <li><span class="an">1986</span><a class="internal" href="/le-digest/articles/2026-12-23---en-plus,-ce-jour-l%C3%A0%E2%80%A6-23-d%C3%A9cembre-1986-le-tour-du-monde-en-avion,-sans-escale-et-sans-ravitaillement">Le tour du monde en avion, sans escale et sans ravitaillement</a></li>
+</ul></section>
+
+<section class="cdd-jour" id="j-12-24"><h3>24 décembre</h3><ul class="cdd-eph">
+<li><span class="an">1818</span><a class="internal" href="/le-digest/articles/2026-12-24---en-plus,-ce-jour-l%C3%A0%E2%80%A6-24-d%C3%A9cembre-1818-la-premi%C3%A8re-de-%C2%AB-douce-nuit-%C2%BB,-avec-une-guitare">La première de « Douce nuit », avec une guitare</a></li>
+<li><span class="an">1914</span><a class="internal" href="/le-digest/articles/2026-12-24---24-d%C3%A9cembre-1914-la-tr%C3%AAve-de-no%C3%ABl-dans-les-tranch%C3%A9es">La trêve de Noël dans les tranchées</a></li>
 </ul></section>

@@ -5,41 +5,41 @@ description: Mon journal du matin, rangé par numéro, par rubrique et par date.
 
 <!-- Page construite par scripts/pages_digest.py : ne pas la modifier à la main. -->
 
-<div class="cdd-digest-tete"><p class="cdd-kicker">Chaque matin, un numéro</p><span class="cdd-orn cdd-orn-nord cdd-orn-short"></span><p>Mon journal du matin : l'actualité, les sciences, un peu de physique à tester, l'histoire, des jeux, de la science-fiction et un dossier. 57 numéros depuis le 27 octobre 2026.</p><button type="button" class="cdd-cherche" onclick="document.querySelector('.search-button')?.click()">Chercher dans le Digest…</button></div>
+<div class="cdd-digest-tete"><p class="cdd-kicker">Chaque matin, un numéro</p><span class="cdd-orn cdd-orn-nord cdd-orn-short"></span><p>Mon journal du matin : l'actualité, les sciences, un peu de physique à tester, l'histoire, des jeux, de la science-fiction et un dossier. 58 numéros depuis le 27 octobre 2026.</p><button type="button" class="cdd-cherche" onclick="document.querySelector('.search-button')?.click()">Chercher dans le Digest…</button></div>
 
 <div class="cdd-deux">
-<section class="cdd-dernier"><p class="cdd-kicker">Le dernier numéro</p><h2 id="dernier-numero">Mercredi 23 décembre 2026</h2><ul class="cdd-liste">
-<li><span class="rub">Actualité</span><a class="internal" href="/le-digest/articles/2026-12-23---spacex-rattrape-les-deux-%C3%A9tages-de-starship-au-vol,-une-premi%C3%A8re">SpaceX rattrape les deux étages de Starship au vol, une première</a></li>
-<li><span class="rub">Actualité</span><a class="internal" href="/le-digest/articles/2026-12-23---pour-aller-plus-loin%E2%80%A6-el-ni%C3%B1o-coul%C3%A9es-de-boue-meurtri%C3%A8res-en-%C3%A9quateur-et-au-p%C3%A9rou">Pour aller plus loin… El Niño : coulées de boue meurtrières en Équateur et au Pérou</a></li>
-<li><span class="rub">Sciences</span><a class="internal" href="/le-digest/articles/2026-12-23---un-ver-qui-jette-61--percent-de-son-adn-en-grandissant">Un ver qui jette 61 % de son ADN en grandissant</a></li>
-<li><span class="rub">Physique</span><a class="internal" href="/le-digest/articles/2026-12-23---menthe-ou-carvi-la-m%C3%AAme-mol%C3%A9cule,-vue-dans-un-miroir">Menthe ou carvi : la même molécule, vue dans un miroir</a></li>
-<li><span class="rub">Tech &amp; IA</span><a class="internal" href="/le-digest/articles/2026-12-23---kimi-k3.2-flash-un-mod%C3%A8le-chinois-pens%C3%A9-pour-tourner-sans-puces-am%C3%A9ricaines">Kimi K3.2 Flash : un modèle chinois pensé pour tourner sans puces américaines</a></li>
-<li><span class="rub">Ça s&#x27;est passé</span><a class="internal" href="/le-digest/articles/2026-12-23---23-d%C3%A9cembre-1947-deux-fils-d'or-sur-du-germanium,-et-le-transistor-est-n%C3%A9">23 décembre 1947 : deux fils d&#x27;or sur du germanium, et le transistor est né</a></li>
-<li><span class="rub">Ça s&#x27;est passé</span><a class="internal" href="/le-digest/articles/2026-12-23---en-plus,-ce-jour-l%C3%A0%E2%80%A6-23-d%C3%A9cembre-1986-le-tour-du-monde-en-avion,-sans-escale-et-sans-ravitaillement">En plus, ce jour-là… 23 décembre 1986 : le tour du monde en avion, sans escale et sans ravitaillement</a></li>
-<li><span class="rub">Feuilleton France</span><a class="internal" href="/le-digest/articles/2026-12-23---%C3%A9pisode-62-%C2%B7-1715-%C2%AB-m'avez-vous-cru-immortel-%C2%BB-louis-xiv-meurt,-et-son-testament-ne-lui-survit-pas">Épisode 62 · 1715 : « M&#x27;avez-vous cru immortel ? » Louis XIV meurt, et son testament ne lui survit pas</a></li>
-<li><span class="rub">Feuilleton Brésil</span><a class="internal" href="/le-digest/articles/2026-12-23---%C3%A9pisode-19-%C2%B7-1762-1763-la-guerre-dans-le-sud,-et-rio-de-janeiro-devient-la-capitale">Épisode 19 · 1762-1763 : la guerre dans le Sud, et Rio de Janeiro devient la capitale</a></li>
-<li><span class="rub">Culture</span><a class="internal" href="/le-digest/articles/2026-12-23---23-d%C3%A9cembre-1823-le-po%C3%A8me-qui-a-dessin%C3%A9-le-p%C3%A8re-no%C3%ABl">23 décembre 1823 : le poème qui a dessiné le père Noël</a></li>
-<li><span class="rub">Jeu de société</span><a class="internal" href="/le-digest/articles/2026-12-23---root-(2018)-quatre-camps,-quatre-jeux-diff%C3%A9rents-sur-le-m%C3%AAme-plateau">Root (2018) : quatre camps, quatre jeux différents sur le même plateau</a></li>
-<li><span class="rub">Jeu vidéo</span><a class="internal" href="/le-digest/articles/2026-12-23---kim-swift,-la-designeuse-de-portal,-lance-son-propre-studio-ind%C3%A9pendant">Kim Swift, la designeuse de Portal, lance son propre studio indépendant</a></li>
-<li><span class="rub">SF</span><a class="internal" href="/le-digest/articles/2026-12-23---parcours-nebula-n%C2%B0-52-%C2%AB-stardance-%C2%BB,-de-spider-et-jeanne-robinson">Parcours Nebula n° 52 : « Stardance », de Spider et Jeanne Robinson</a></li>
-<li><span class="rub">Dossier</span><a class="internal" href="/le-digest/articles/2026-12-23---le-jeu-de-r%C3%B4le-sur-table-cinquante-ans-%C3%A0-inventer-des-histoires-autour-d'une-table">Le jeu de rôle sur table : cinquante ans à inventer des histoires autour d&#x27;une table</a></li>
-</ul><p><a class="internal" href="/le-digest/2026-12-23">Lire le numéro en entier →</a></p></section>
+<section class="cdd-dernier"><p class="cdd-kicker">Le dernier numéro</p><h2 id="dernier-numero">Jeudi 24 décembre 2026</h2><ul class="cdd-liste">
+<li><span class="rub">Actualité</span><a class="internal" href="/le-digest/articles/2026-12-24---pr%C3%A9sidentielle-2027-on-votera-une-semaine-plus-t%C3%B4t,-les-11-et-25-avril">Présidentielle 2027 : on votera une semaine plus tôt, les 11 et 25 avril</a></li>
+<li><span class="rub">Actualité</span><a class="internal" href="/le-digest/articles/2026-12-24---pour-aller-plus-loin%E2%80%A6-la-suisse-manque-de-diesel,-et-pr%C3%A9pare-le-80-kmh-sur-autoroute">Pour aller plus loin… La Suisse manque de diesel, et prépare le 80 km/h sur autoroute</a></li>
+<li><span class="rub">Sciences</span><a class="internal" href="/le-digest/articles/2026-12-24---des-mat%C3%A9riaux-qui-brillent-dans-le-noir,-sans-terres-rares">Des matériaux qui brillent dans le noir, sans terres rares</a></li>
+<li><span class="rub">Physique</span><a class="internal" href="/le-digest/articles/2026-12-24---tirer-la-nappe-sans-casser-la-vaisselle-un-tour-de-newton">Tirer la nappe sans casser la vaisselle : un tour de Newton</a></li>
+<li><span class="rub">Tech &amp; IA</span><a class="internal" href="/le-digest/articles/2026-12-24---un-utilisateur-attaque-meta-son-assistant-ia-aurait-lu-ses-messages-signal">Un utilisateur attaque Meta : son assistant IA aurait lu ses messages Signal</a></li>
+<li><span class="rub">Ça s&#x27;est passé</span><a class="internal" href="/le-digest/articles/2026-12-24---24-d%C3%A9cembre-1914-la-tr%C3%AAve-de-no%C3%ABl-dans-les-tranch%C3%A9es">24 décembre 1914 : la trêve de Noël dans les tranchées</a></li>
+<li><span class="rub">Ça s&#x27;est passé</span><a class="internal" href="/le-digest/articles/2026-12-24---en-plus,-ce-jour-l%C3%A0%E2%80%A6-24-d%C3%A9cembre-1818-la-premi%C3%A8re-de-%C2%AB-douce-nuit-%C2%BB,-avec-une-guitare">En plus, ce jour-là… 24 décembre 1818 : la première de « Douce nuit », avec une guitare</a></li>
+<li><span class="rub">Feuilleton France</span><a class="internal" href="/le-digest/articles/2026-12-24---%C3%A9pisode-63-%C2%B7-1716-1720-john-law-et-le-papier-monnaie,-la-grande-illusion">Épisode 63 · 1716-1720 : John Law et le papier-monnaie, la grande illusion</a></li>
+<li><span class="rub">Feuilleton Brésil</span><a class="internal" href="/le-digest/articles/2026-12-24---%C3%A9pisode-20-%C2%B7-1767-1777-1776-1777-le-sud-du-br%C3%A9sil-se-joue-entre-deux-flottes">Épisode 20 · 1767-1777 : 1776-1777 : le Sud du Brésil se joue entre deux flottes</a></li>
+<li><span class="rub">Culture</span><a class="internal" href="/le-digest/articles/2026-12-24---clint-eastwood-est-mort-de-cow-boy-sans-nom-%C3%A0-cin%C3%A9aste-oscaris%C3%A9">Clint Eastwood est mort : de cow-boy sans nom à cinéaste oscarisé</a></li>
+<li><span class="rub">Jeu de société</span><a class="internal" href="/le-digest/articles/2026-12-24---fin-d'ann%C3%A9e-queen-alice-en-t%C3%AAte-des-listes-des-meilleurs-jeux-de-2026">Fin d&#x27;année : Queen Alice en tête des listes des meilleurs jeux de 2026</a></li>
+<li><span class="rub">Jeu vidéo</span><a class="internal" href="/le-digest/articles/2026-12-24---world-of-goo-(2008)-deux-anciens-d'ea,-10-000-dollars-et-des-boules-de-colle">World of Goo (2008) : deux anciens d&#x27;EA, 10 000 dollars et des boules de colle</a></li>
+<li><span class="rub">SF</span><a class="internal" href="/le-digest/articles/2026-12-24---la-grande-porte-(frederik-pohl)-des-vaisseaux-extraterrestres-dont-on-ignore-la-destination">La Grande Porte (Frederik Pohl) : des vaisseaux extraterrestres dont on ignore la destination</a></li>
+<li><span class="rub">Dossier</span><a class="internal" href="/le-digest/articles/2026-12-24---les-psych%C3%A9d%C3%A9liques-reviennent-%C3%A0-l'h%C3%B4pital-la-psilocybine-aux-portes-du-m%C3%A9dicament">Les psychédéliques reviennent à l&#x27;hôpital : la psilocybine aux portes du médicament</a></li>
+</ul><p><a class="internal" href="/le-digest/2026-12-24">Lire le numéro en entier →</a></p></section>
 <aside class="cdd-rubriques"><h3>Par rubrique</h3><ul>
-<li><a class="internal" href="/tags/digest/actualite"><span>Actualité</span><b>105</b></a></li>
-<li><a class="internal" href="/tags/digest/sciences"><span>Sciences</span><b>56</b></a></li>
-<li><a class="internal" href="/tags/digest/physique"><span>Physique du quotidien</span><b>45</b></a></li>
-<li><a class="internal" href="/tags/digest/tech-ia"><span>Tech &amp; IA</span><b>56</b></a></li>
-<li><a class="internal" href="/le-digest/ephemeride"><span>Ça s&#x27;est passé…</span><b>102</b></a></li>
-<li><a class="internal" href="/feuilletons/"><span>Feuilletons</span><b>33</b></a></li>
-<li><a class="internal" href="/tags/digest/culture"><span>Culture</span><b>57</b></a></li>
-<li><a class="internal" href="/tags/digest/jeux-societe"><span>Jeux de société</span><b>57</b></a></li>
-<li><a class="internal" href="/tags/digest/jeux-video"><span>Jeux vidéo</span><b>57</b></a></li>
-<li><a class="internal" href="/tags/digest/sf"><span>Science-fiction</span><b>57</b></a></li>
-<li><a class="internal" href="/tags/digest/dossier"><span>Dossiers</span><b>57</b></a></li>
-<li><a class="internal" href="/experiences/"><span>Expériences à tester</span><b>45</b></a></li>
+<li><a class="internal" href="/tags/digest/actualite"><span>Actualité</span><b>107</b></a></li>
+<li><a class="internal" href="/tags/digest/sciences"><span>Sciences</span><b>57</b></a></li>
+<li><a class="internal" href="/tags/digest/physique"><span>Physique du quotidien</span><b>46</b></a></li>
+<li><a class="internal" href="/tags/digest/tech-ia"><span>Tech &amp; IA</span><b>57</b></a></li>
+<li><a class="internal" href="/le-digest/ephemeride"><span>Ça s&#x27;est passé…</span><b>104</b></a></li>
+<li><a class="internal" href="/feuilletons/"><span>Feuilletons</span><b>35</b></a></li>
+<li><a class="internal" href="/tags/digest/culture"><span>Culture</span><b>58</b></a></li>
+<li><a class="internal" href="/tags/digest/jeux-societe"><span>Jeux de société</span><b>58</b></a></li>
+<li><a class="internal" href="/tags/digest/jeux-video"><span>Jeux vidéo</span><b>58</b></a></li>
+<li><a class="internal" href="/tags/digest/sf"><span>Science-fiction</span><b>58</b></a></li>
+<li><a class="internal" href="/tags/digest/dossier"><span>Dossiers</span><b>58</b></a></li>
+<li><a class="internal" href="/experiences/"><span>Expériences à tester</span><b>46</b></a></li>
 </ul></aside></div>
 
-<section class="cdd-creme"><p class="cdd-kicker">Éphéméride</p><h2 id="ca-s-est-passe">Ça s'est passé un 23 décembre</h2><p>Les « Histoire, ce jour-là » et les anniversaires, rangés par jour de l'année, quelle que soit l'année.</p><ul class="cdd-eph"><li><span class="an">1823</span><a class="internal" href="/le-digest/articles/2026-12-23---23-d%C3%A9cembre-1823-le-po%C3%A8me-qui-a-dessin%C3%A9-le-p%C3%A8re-no%C3%ABl">Le poème qui a dessiné le père Noël</a></li><li><span class="an">1947</span><a class="internal" href="/le-digest/articles/2026-12-23---23-d%C3%A9cembre-1947-deux-fils-d'or-sur-du-germanium,-et-le-transistor-est-n%C3%A9">Deux fils d&#x27;or sur du germanium, et le transistor est né</a></li><li><span class="an">1986</span><a class="internal" href="/le-digest/articles/2026-12-23---en-plus,-ce-jour-l%C3%A0%E2%80%A6-23-d%C3%A9cembre-1986-le-tour-du-monde-en-avion,-sans-escale-et-sans-ravitaillement">Le tour du monde en avion, sans escale et sans ravitaillement</a></li></ul><p class="cdd-liens"><a class="internal" href="/le-digest/ephemeride#j-12-22">← 22 décembre</a><a class="internal" href="/le-digest/ephemeride">Tous les jours de l'année →</a></p></section>
+<section class="cdd-creme"><p class="cdd-kicker">Éphéméride</p><h2 id="ca-s-est-passe">Ça s'est passé un 24 décembre</h2><p>Les « Histoire, ce jour-là » et les anniversaires, rangés par jour de l'année, quelle que soit l'année.</p><ul class="cdd-eph"><li><span class="an">1818</span><a class="internal" href="/le-digest/articles/2026-12-24---en-plus,-ce-jour-l%C3%A0%E2%80%A6-24-d%C3%A9cembre-1818-la-premi%C3%A8re-de-%C2%AB-douce-nuit-%C2%BB,-avec-une-guitare">La première de « Douce nuit », avec une guitare</a></li><li><span class="an">1914</span><a class="internal" href="/le-digest/articles/2026-12-24---24-d%C3%A9cembre-1914-la-tr%C3%AAve-de-no%C3%ABl-dans-les-tranch%C3%A9es">La trêve de Noël dans les tranchées</a></li></ul><p class="cdd-liens"><a class="internal" href="/le-digest/ephemeride#j-12-23">← 23 décembre</a><a class="internal" href="/le-digest/ephemeride">Tous les jours de l'année →</a></p></section>
 
 <h2 id="tous-les-numeros">Tous les numéros</h2>
 
@@ -69,7 +69,7 @@ description: Mon journal du matin, rangé par numéro, par rubrique et par date.
 <span>21</span>
 <a class="num" href="/le-digest/2026-12-22" title="Mardi 22 décembre 2026">22</a>
 <a class="num" href="/le-digest/2026-12-23" title="Mercredi 23 décembre 2026">23</a>
-<span>24</span>
+<a class="num" href="/le-digest/2026-12-24" title="Jeudi 24 décembre 2026">24</a>
 <span>25</span>
 <span>26</span>
 <span>27</span>

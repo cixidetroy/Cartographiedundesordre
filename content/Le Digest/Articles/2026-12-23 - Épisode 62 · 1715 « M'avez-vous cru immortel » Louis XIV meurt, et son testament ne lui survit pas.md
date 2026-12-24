@@ -26,4 +26,4 @@ Reste à gouverner à la place d'un enfant. Le roi s'en méfiait : par testament
 
 **Sources :** Hérodote.net (« 1er septembre 1715 »), Château de Versailles (« The death of Louis XIV, 1715 »)
 
-<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-22---%C3%A9pisode-61-%C2%B7-1681-1685-des-soldats-dans-la-maison,-jusqu'%C3%A0-ce-qu'on-change-de-religion"><small>← Épisode 61</small>Des soldats dans la maison, jusqu&#x27;à ce qu&#x27;on change de religion</a><a class="droite" href="/feuilletons/histoire-de-france"><small>Tous les épisodes</small>Histoire de France</a></nav>
+<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-22---%C3%A9pisode-61-%C2%B7-1681-1685-des-soldats-dans-la-maison,-jusqu'%C3%A0-ce-qu'on-change-de-religion"><small>← Épisode 61</small>Des soldats dans la maison, jusqu&#x27;à ce qu&#x27;on change de religion</a><a class="droite" href="/le-digest/articles/2026-12-24---%C3%A9pisode-63-%C2%B7-1716-1720-john-law-et-le-papier-monnaie,-la-grande-illusion"><small>Épisode 63 →</small>John Law et le papier-monnaie, la grande illusion</a></nav>

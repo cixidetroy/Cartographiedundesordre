@@ -26,4 +26,4 @@ La paix signée à Paris en 1763 rend Colônia aux Portugais, mais pas Rio Grand
 
 **Sources :** Hérodote.net (« 31 août 1763 »), Wikipédia (« First Cevallos expedition », « Viceroyalty of Brazil », « History of Rio de Janeiro », anglais)
 
-<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-22---%C3%A9pisode-18-%C2%B7-1758-1760-un-coup-de-feu-pr%C3%A8s-de-lisbonne,-et-les-j%C3%A9suites-quittent-le-br%C3%A9sil"><small>← Épisode 18</small>Un coup de feu près de Lisbonne, et les jésuites quittent le Brésil</a><a class="droite" href="/feuilletons/histoire-du-br%C3%A9sil"><small>Tous les épisodes</small>Histoire du Brésil</a></nav>
+<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-22---%C3%A9pisode-18-%C2%B7-1758-1760-un-coup-de-feu-pr%C3%A8s-de-lisbonne,-et-les-j%C3%A9suites-quittent-le-br%C3%A9sil"><small>← Épisode 18</small>Un coup de feu près de Lisbonne, et les jésuites quittent le Brésil</a><a class="droite" href="/le-digest/articles/2026-12-24---%C3%A9pisode-20-%C2%B7-1767-1777-1776-1777-le-sud-du-br%C3%A9sil-se-joue-entre-deux-flottes"><small>Épisode 20 →</small>1776-1777 : le Sud du Brésil se joue entre deux flottes</a></nav>
