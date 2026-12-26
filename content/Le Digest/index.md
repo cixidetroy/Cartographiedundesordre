@@ -5,41 +5,41 @@ description: Mon journal du matin, rangé par numéro, par rubrique et par date.
 
 <!-- Page construite par scripts/pages_digest.py : ne pas la modifier à la main. -->
 
-<div class="cdd-digest-tete"><p class="cdd-kicker">Chaque matin, un numéro</p><span class="cdd-orn cdd-orn-nord cdd-orn-short"></span><p>Mon journal du matin : l'actualité, les sciences, un peu de physique à tester, l'histoire, des jeux, de la science-fiction et un dossier. 58 numéros depuis le 27 octobre 2026.</p><button type="button" class="cdd-cherche" onclick="document.querySelector('.search-button')?.click()">Chercher dans le Digest…</button></div>
+<div class="cdd-digest-tete"><p class="cdd-kicker">Chaque matin, un numéro</p><span class="cdd-orn cdd-orn-nord cdd-orn-short"></span><p>Mon journal du matin : l'actualité, les sciences, un peu de physique à tester, l'histoire, des jeux, de la science-fiction et un dossier. 59 numéros depuis le 27 octobre 2026.</p><button type="button" class="cdd-cherche" onclick="document.querySelector('.search-button')?.click()">Chercher dans le Digest…</button></div>
 
 <div class="cdd-deux">
-<section class="cdd-dernier"><p class="cdd-kicker">Le dernier numéro</p><h2 id="dernier-numero">Jeudi 24 décembre 2026</h2><ul class="cdd-liste">
-<li><span class="rub">Actualité</span><a class="internal" href="/le-digest/articles/2026-12-24---pr%C3%A9sidentielle-2027-on-votera-une-semaine-plus-t%C3%B4t,-les-11-et-25-avril">Présidentielle 2027 : on votera une semaine plus tôt, les 11 et 25 avril</a></li>
-<li><span class="rub">Actualité</span><a class="internal" href="/le-digest/articles/2026-12-24---pour-aller-plus-loin%E2%80%A6-la-suisse-manque-de-diesel,-et-pr%C3%A9pare-le-80-kmh-sur-autoroute">Pour aller plus loin… La Suisse manque de diesel, et prépare le 80 km/h sur autoroute</a></li>
-<li><span class="rub">Sciences</span><a class="internal" href="/le-digest/articles/2026-12-24---des-mat%C3%A9riaux-qui-brillent-dans-le-noir,-sans-terres-rares">Des matériaux qui brillent dans le noir, sans terres rares</a></li>
-<li><span class="rub">Physique</span><a class="internal" href="/le-digest/articles/2026-12-24---tirer-la-nappe-sans-casser-la-vaisselle-un-tour-de-newton">Tirer la nappe sans casser la vaisselle : un tour de Newton</a></li>
-<li><span class="rub">Tech &amp; IA</span><a class="internal" href="/le-digest/articles/2026-12-24---un-utilisateur-attaque-meta-son-assistant-ia-aurait-lu-ses-messages-signal">Un utilisateur attaque Meta : son assistant IA aurait lu ses messages Signal</a></li>
-<li><span class="rub">Ça s&#x27;est passé</span><a class="internal" href="/le-digest/articles/2026-12-24---24-d%C3%A9cembre-1914-la-tr%C3%AAve-de-no%C3%ABl-dans-les-tranch%C3%A9es">24 décembre 1914 : la trêve de Noël dans les tranchées</a></li>
-<li><span class="rub">Ça s&#x27;est passé</span><a class="internal" href="/le-digest/articles/2026-12-24---en-plus,-ce-jour-l%C3%A0%E2%80%A6-24-d%C3%A9cembre-1818-la-premi%C3%A8re-de-%C2%AB-douce-nuit-%C2%BB,-avec-une-guitare">En plus, ce jour-là… 24 décembre 1818 : la première de « Douce nuit », avec une guitare</a></li>
-<li><span class="rub">Feuilleton France</span><a class="internal" href="/le-digest/articles/2026-12-24---%C3%A9pisode-63-%C2%B7-1716-1720-john-law-et-le-papier-monnaie,-la-grande-illusion">Épisode 63 · 1716-1720 : John Law et le papier-monnaie, la grande illusion</a></li>
-<li><span class="rub">Feuilleton Brésil</span><a class="internal" href="/le-digest/articles/2026-12-24---%C3%A9pisode-20-%C2%B7-1767-1777-1776-1777-le-sud-du-br%C3%A9sil-se-joue-entre-deux-flottes">Épisode 20 · 1767-1777 : 1776-1777 : le Sud du Brésil se joue entre deux flottes</a></li>
-<li><span class="rub">Culture</span><a class="internal" href="/le-digest/articles/2026-12-24---clint-eastwood-est-mort-de-cow-boy-sans-nom-%C3%A0-cin%C3%A9aste-oscaris%C3%A9">Clint Eastwood est mort : de cow-boy sans nom à cinéaste oscarisé</a></li>
-<li><span class="rub">Jeu de société</span><a class="internal" href="/le-digest/articles/2026-12-24---fin-d'ann%C3%A9e-queen-alice-en-t%C3%AAte-des-listes-des-meilleurs-jeux-de-2026">Fin d&#x27;année : Queen Alice en tête des listes des meilleurs jeux de 2026</a></li>
-<li><span class="rub">Jeu vidéo</span><a class="internal" href="/le-digest/articles/2026-12-24---world-of-goo-(2008)-deux-anciens-d'ea,-10-000-dollars-et-des-boules-de-colle">World of Goo (2008) : deux anciens d&#x27;EA, 10 000 dollars et des boules de colle</a></li>
-<li><span class="rub">SF</span><a class="internal" href="/le-digest/articles/2026-12-24---la-grande-porte-(frederik-pohl)-des-vaisseaux-extraterrestres-dont-on-ignore-la-destination">La Grande Porte (Frederik Pohl) : des vaisseaux extraterrestres dont on ignore la destination</a></li>
-<li><span class="rub">Dossier</span><a class="internal" href="/le-digest/articles/2026-12-24---les-psych%C3%A9d%C3%A9liques-reviennent-%C3%A0-l'h%C3%B4pital-la-psilocybine-aux-portes-du-m%C3%A9dicament">Les psychédéliques reviennent à l&#x27;hôpital : la psilocybine aux portes du médicament</a></li>
-</ul><p><a class="internal" href="/le-digest/2026-12-24">Lire le numéro en entier →</a></p></section>
+<section class="cdd-dernier"><p class="cdd-kicker">Le dernier numéro</p><h2 id="dernier-numero">Vendredi 25 décembre 2026</h2><ul class="cdd-liste">
+<li><span class="rub">Actualité</span><a class="internal" href="/le-digest/articles/2026-12-25---l'onu-n'a-pas-trouv%C3%A9-de-successeur-%C3%A0-guterres-une-int%C3%A9rim,-du-jamais-vu-depuis-1961">L&#x27;ONU n&#x27;a pas trouvé de successeur à Guterres : une intérim, du jamais vu depuis 1961</a></li>
+<li><span class="rub">Actualité</span><a class="internal" href="/le-digest/articles/2026-12-25---pour-aller-plus-loin%E2%80%A6-%C3%A9tats-unis-et-chine-prolongent-leur-tr%C3%AAve-commerciale-jusqu'en-juillet">Pour aller plus loin… États-Unis et Chine prolongent leur trêve commerciale jusqu&#x27;en juillet</a></li>
+<li><span class="rub">Sciences</span><a class="internal" href="/le-digest/articles/2026-12-25---deux-babouins-pr%C3%A9f%C3%A8rent-l'exercice-difficile-%C3%A0-la-r%C3%A9compense-facile">Deux babouins préfèrent l&#x27;exercice difficile à la récompense facile</a></li>
+<li><span class="rub">Physique</span><a class="internal" href="/le-digest/articles/2026-12-25---pourquoi-le-plastique-blanc-jaunit-le-pvc-qui-perd-son-chlore">Pourquoi le plastique blanc jaunit : le PVC qui perd son chlore</a></li>
+<li><span class="rub">Tech &amp; IA</span><a class="internal" href="/le-digest/articles/2026-12-25---google-deepmind-place-un-%C2%AB-vigile-%C2%BB-devant-chaque-action-de-ses-agents-d'ia">Google DeepMind place un « vigile » devant chaque action de ses agents d&#x27;IA</a></li>
+<li><span class="rub">Ça s&#x27;est passé</span><a class="internal" href="/le-digest/articles/2026-12-25---25-d%C3%A9cembre-1776-washington-traverse-le-delaware-dans-la-temp%C3%AAte">25 décembre 1776 : Washington traverse le Delaware dans la tempête</a></li>
+<li><span class="rub">Ça s&#x27;est passé</span><a class="internal" href="/le-digest/articles/2026-12-25---en-plus,-ce-jour-l%C3%A0%E2%80%A6-25-d%C3%A9cembre-1977-charlie-chaplin-meurt,-et-son-cercueil-dispara%C3%AEt">En plus, ce jour-là… 25 décembre 1977 : Charlie Chaplin meurt, et son cercueil disparaît</a></li>
+<li><span class="rub">Feuilleton France</span><a class="internal" href="/le-digest/articles/2026-12-25---%C3%A9pisode-64-%C2%B7-1756-1763-1759-1763-une-nuit-sur-le-saint-laurent,-et-la-france-perd-le-canada">Épisode 64 · 1756-1763 : 1759-1763 : une nuit sur le Saint-Laurent, et la France perd le Canada</a></li>
+<li><span class="rub">Feuilleton Brésil</span><a class="internal" href="/le-digest/articles/2026-12-25---%C3%A9pisode-21-%C2%B7-1788-1792-1789-1792-la-conjuration-du-minas-gerais,-et-un-seul-pendu">Épisode 21 · 1788-1792 : 1789-1792 : la conjuration du Minas Gerais, et un seul pendu</a></li>
+<li><span class="rub">Culture</span><a class="internal" href="/le-digest/articles/2026-12-25---newton,-n%C3%A9-un-25-d%C3%A9cembre%E2%80%A6-ou-un-4-janvier">Newton, né un 25 décembre… ou un 4 janvier</a></li>
+<li><span class="rub">Jeu de société</span><a class="internal" href="/le-digest/articles/2026-12-25---cluedo-(1949)-un-jeu-invent%C3%A9-pendant-les-bombardements">Cluedo (1949) : un jeu inventé pendant les bombardements</a></li>
+<li><span class="rub">Jeu vidéo</span><a class="internal" href="/le-digest/articles/2026-12-25---silksong-team-cherry-annonce-steelslayer,-une-deuxi%C3%A8me-extension-gratuite">Silksong : Team Cherry annonce Steelslayer, une deuxième extension gratuite</a></li>
+<li><span class="rub">SF</span><a class="internal" href="/le-digest/articles/2026-12-25---%C2%AB-stone-%C2%BB-(edward-bryant)-une-rock-star-branch%C3%A9e-sur-les-%C3%A9motions-de-son-public">« Stone » (Edward Bryant) : une rock star branchée sur les émotions de son public</a></li>
+<li><span class="rub">Dossier</span><a class="internal" href="/le-digest/articles/2026-12-25---25-d%C3%A9cembre-1991-le-soir-o%C3%B9-l'union-sovi%C3%A9tique-a-cess%C3%A9-d'exister">25 décembre 1991 : le soir où l&#x27;Union soviétique a cessé d&#x27;exister</a></li>
+</ul><p><a class="internal" href="/le-digest/2026-12-25">Lire le numéro en entier →</a></p></section>
 <aside class="cdd-rubriques"><h3>Par rubrique</h3><ul>
-<li><a class="internal" href="/tags/digest/actualite"><span>Actualité</span><b>107</b></a></li>
-<li><a class="internal" href="/tags/digest/sciences"><span>Sciences</span><b>57</b></a></li>
-<li><a class="internal" href="/tags/digest/physique"><span>Physique du quotidien</span><b>46</b></a></li>
-<li><a class="internal" href="/tags/digest/tech-ia"><span>Tech &amp; IA</span><b>57</b></a></li>
-<li><a class="internal" href="/le-digest/ephemeride"><span>Ça s&#x27;est passé…</span><b>104</b></a></li>
-<li><a class="internal" href="/feuilletons/"><span>Feuilletons</span><b>35</b></a></li>
-<li><a class="internal" href="/tags/digest/culture"><span>Culture</span><b>58</b></a></li>
-<li><a class="internal" href="/tags/digest/jeux-societe"><span>Jeux de société</span><b>58</b></a></li>
-<li><a class="internal" href="/tags/digest/jeux-video"><span>Jeux vidéo</span><b>58</b></a></li>
-<li><a class="internal" href="/tags/digest/sf"><span>Science-fiction</span><b>58</b></a></li>
-<li><a class="internal" href="/tags/digest/dossier"><span>Dossiers</span><b>58</b></a></li>
-<li><a class="internal" href="/experiences/"><span>Expériences à tester</span><b>46</b></a></li>
+<li><a class="internal" href="/tags/digest/actualite"><span>Actualité</span><b>109</b></a></li>
+<li><a class="internal" href="/tags/digest/sciences"><span>Sciences</span><b>58</b></a></li>
+<li><a class="internal" href="/tags/digest/physique"><span>Physique du quotidien</span><b>47</b></a></li>
+<li><a class="internal" href="/tags/digest/tech-ia"><span>Tech &amp; IA</span><b>58</b></a></li>
+<li><a class="internal" href="/le-digest/ephemeride"><span>Ça s&#x27;est passé…</span><b>107</b></a></li>
+<li><a class="internal" href="/feuilletons/"><span>Feuilletons</span><b>37</b></a></li>
+<li><a class="internal" href="/tags/digest/culture"><span>Culture</span><b>59</b></a></li>
+<li><a class="internal" href="/tags/digest/jeux-societe"><span>Jeux de société</span><b>59</b></a></li>
+<li><a class="internal" href="/tags/digest/jeux-video"><span>Jeux vidéo</span><b>59</b></a></li>
+<li><a class="internal" href="/tags/digest/sf"><span>Science-fiction</span><b>59</b></a></li>
+<li><a class="internal" href="/tags/digest/dossier"><span>Dossiers</span><b>59</b></a></li>
+<li><a class="internal" href="/experiences/"><span>Expériences à tester</span><b>47</b></a></li>
 </ul></aside></div>
 
-<section class="cdd-creme"><p class="cdd-kicker">Éphéméride</p><h2 id="ca-s-est-passe">Ça s'est passé un 24 décembre</h2><p>Les « Histoire, ce jour-là » et les anniversaires, rangés par jour de l'année, quelle que soit l'année.</p><ul class="cdd-eph"><li><span class="an">1818</span><a class="internal" href="/le-digest/articles/2026-12-24---en-plus,-ce-jour-l%C3%A0%E2%80%A6-24-d%C3%A9cembre-1818-la-premi%C3%A8re-de-%C2%AB-douce-nuit-%C2%BB,-avec-une-guitare">La première de « Douce nuit », avec une guitare</a></li><li><span class="an">1914</span><a class="internal" href="/le-digest/articles/2026-12-24---24-d%C3%A9cembre-1914-la-tr%C3%AAve-de-no%C3%ABl-dans-les-tranch%C3%A9es">La trêve de Noël dans les tranchées</a></li></ul><p class="cdd-liens"><a class="internal" href="/le-digest/ephemeride#j-12-23">← 23 décembre</a><a class="internal" href="/le-digest/ephemeride">Tous les jours de l'année →</a></p></section>
+<section class="cdd-creme"><p class="cdd-kicker">Éphéméride</p><h2 id="ca-s-est-passe">Ça s'est passé un 25 décembre</h2><p>Les « Histoire, ce jour-là » et les anniversaires, rangés par jour de l'année, quelle que soit l'année.</p><ul class="cdd-eph"><li><span class="an">1642</span><a class="internal" href="/le-digest/articles/2026-12-25---newton,-n%C3%A9-un-25-d%C3%A9cembre%E2%80%A6-ou-un-4-janvier">Newton, né un 25 décembre… ou un 4 janvier</a></li><li><span class="an">1776</span><a class="internal" href="/le-digest/articles/2026-12-25---25-d%C3%A9cembre-1776-washington-traverse-le-delaware-dans-la-temp%C3%AAte">Washington traverse le Delaware dans la tempête</a></li><li><span class="an">1977</span><a class="internal" href="/le-digest/articles/2026-12-25---en-plus,-ce-jour-l%C3%A0%E2%80%A6-25-d%C3%A9cembre-1977-charlie-chaplin-meurt,-et-son-cercueil-dispara%C3%AEt">Charlie Chaplin meurt, et son cercueil disparaît</a></li></ul><p class="cdd-liens"><a class="internal" href="/le-digest/ephemeride#j-12-24">← 24 décembre</a><a class="internal" href="/le-digest/ephemeride">Tous les jours de l'année →</a></p></section>
 
 <h2 id="tous-les-numeros">Tous les numéros</h2>
 
@@ -70,7 +70,7 @@ description: Mon journal du matin, rangé par numéro, par rubrique et par date.
 <a class="num" href="/le-digest/2026-12-22" title="Mardi 22 décembre 2026">22</a>
 <a class="num" href="/le-digest/2026-12-23" title="Mercredi 23 décembre 2026">23</a>
 <a class="num" href="/le-digest/2026-12-24" title="Jeudi 24 décembre 2026">24</a>
-<span>25</span>
+<a class="num" href="/le-digest/2026-12-25" title="Vendredi 25 décembre 2026">25</a>
 <span>26</span>
 <span>27</span>
 <span>28</span>

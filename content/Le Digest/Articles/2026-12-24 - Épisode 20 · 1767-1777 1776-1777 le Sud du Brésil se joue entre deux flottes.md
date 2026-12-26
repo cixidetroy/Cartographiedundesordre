@@ -26,4 +26,4 @@ Au même moment, à Lisbonne, le roi Joseph Ier meurt et sa fille, Marie Ière, 
 
 **Sources :** Wikipédia (« Spanish–Portuguese War (1776–1777) », anglais)
 
-<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-23---%C3%A9pisode-19-%C2%B7-1762-1763-la-guerre-dans-le-sud,-et-rio-de-janeiro-devient-la-capitale"><small>← Épisode 19</small>La guerre dans le Sud, et Rio de Janeiro devient la capitale</a><a class="droite" href="/feuilletons/histoire-du-br%C3%A9sil"><small>Tous les épisodes</small>Histoire du Brésil</a></nav>
+<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-23---%C3%A9pisode-19-%C2%B7-1762-1763-la-guerre-dans-le-sud,-et-rio-de-janeiro-devient-la-capitale"><small>← Épisode 19</small>La guerre dans le Sud, et Rio de Janeiro devient la capitale</a><a class="droite" href="/le-digest/articles/2026-12-25---%C3%A9pisode-21-%C2%B7-1788-1792-1789-1792-la-conjuration-du-minas-gerais,-et-un-seul-pendu"><small>Épisode 21 →</small>1789-1792 : la conjuration du Minas Gerais, et un seul pendu</a></nav>
