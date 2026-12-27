@@ -7,7 +7,7 @@ description: Les « Histoire, ce jour-là » et les anniversaires du Digest, ran
 
 <div class="cdd-orn cdd-orn-japon cdd-orn-short"></div>
 
-Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, rangés par jour de l'année, quelle que soit l'année : 107 événements sur 59 jours pour l'instant. Le calendrier se remplit au fil des numéros.
+Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, rangés par jour de l'année, quelle que soit l'année : 109 événements sur 60 jours pour l'instant. Le calendrier se remplit au fil des numéros.
 
 ## Octobre
 
@@ -299,4 +299,9 @@ Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, ran
 <li><span class="an">1642</span><a class="internal" href="/le-digest/articles/2026-12-25---newton,-n%C3%A9-un-25-d%C3%A9cembre%E2%80%A6-ou-un-4-janvier">Newton, né un 25 décembre… ou un 4 janvier</a></li>
 <li><span class="an">1776</span><a class="internal" href="/le-digest/articles/2026-12-25---25-d%C3%A9cembre-1776-washington-traverse-le-delaware-dans-la-temp%C3%AAte">Washington traverse le Delaware dans la tempête</a></li>
 <li><span class="an">1977</span><a class="internal" href="/le-digest/articles/2026-12-25---en-plus,-ce-jour-l%C3%A0%E2%80%A6-25-d%C3%A9cembre-1977-charlie-chaplin-meurt,-et-son-cercueil-dispara%C3%AEt">Charlie Chaplin meurt, et son cercueil disparaît</a></li>
+</ul></section>
+
+<section class="cdd-jour" id="j-12-26"><h3>26 décembre</h3><ul class="cdd-eph">
+<li><span class="an">1898</span><a class="internal" href="/le-digest/articles/2026-12-26---26-d%C3%A9cembre-1898-les-curie-annoncent-le-radium">Les Curie annoncent le radium</a></li>
+<li><span class="an">1999</span><a class="internal" href="/le-digest/articles/2026-12-26---en-plus,-ce-jour-l%C3%A0%E2%80%A6-26-d%C3%A9cembre-1999-lothar,-la-temp%C3%AAte-que-personne-n'avait-vue-venir">Lothar, la tempête que personne n&#x27;avait vue venir</a></li>
 </ul></section>

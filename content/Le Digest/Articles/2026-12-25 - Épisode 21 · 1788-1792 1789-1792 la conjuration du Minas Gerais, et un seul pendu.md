@@ -26,4 +26,4 @@ Le procès dure trois ans. En janvier 1790, Tiradentes prend sur lui toute la re
 
 **Sources :** Wikipédia (« Inconfidência Mineira », anglais), National Geographic Brasil (avril 2025)
 
-<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-24---%C3%A9pisode-20-%C2%B7-1767-1777-1776-1777-le-sud-du-br%C3%A9sil-se-joue-entre-deux-flottes"><small>← Épisode 20</small>1776-1777 : le Sud du Brésil se joue entre deux flottes</a><a class="droite" href="/feuilletons/histoire-du-br%C3%A9sil"><small>Tous les épisodes</small>Histoire du Brésil</a></nav>
+<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-24---%C3%A9pisode-20-%C2%B7-1767-1777-1776-1777-le-sud-du-br%C3%A9sil-se-joue-entre-deux-flottes"><small>← Épisode 20</small>1776-1777 : le Sud du Brésil se joue entre deux flottes</a><a class="droite" href="/le-digest/articles/2026-12-26---%C3%A9pisode-22-%C2%B7-1798-1799-%C3%A0-salvador,-des-affiches-%C3%A9crites-%C3%A0-la-main-appellent-%C3%A0-l'%C3%A9galit%C3%A9"><small>Épisode 22 →</small>À Salvador, des affiches écrites à la main appellent à l&#x27;égalité</a></nav>

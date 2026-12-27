@@ -7,9 +7,9 @@ description: Les phénomènes du quotidien expliqués par le Digest, avec une ex
 
 <div class="cdd-orn cdd-orn-nord cdd-orn-short"></div>
 
-Les 47 phénomènes de la rubrique Physique du quotidien, chacun avec une expérience à faire et, depuis décembre, le chapitre d'agrég qui l'explique. Chaque carte renvoie à l'article du Digest.
+Les 48 phénomènes de la rubrique Physique du quotidien, chacun avec une expérience à faire et, depuis décembre, le chapitre d'agrég qui l'explique. Chaque carte renvoie à l'article du Digest.
 
-<p class="cdd-chips"><a href="#lumière">Lumière (5)</a><a href="#ciel-et-espace">Ciel &amp; espace (5)</a><a href="#chaleur-et-froid">Chaleur &amp; froid (6)</a><a href="#mouvement-et-forces">Mouvement &amp; forces (8)</a><a href="#eau-et-glace">Eau &amp; glace (6)</a><a href="#chimie">Chimie (11)</a><a href="#ondes-et-sons">Ondes &amp; sons (6)</a><a href="#par-chapitre">Par chapitre d'agrég</a></p>
+<p class="cdd-chips"><a href="#lumière">Lumière (5)</a><a href="#ciel-et-espace">Ciel &amp; espace (5)</a><a href="#chaleur-et-froid">Chaleur &amp; froid (6)</a><a href="#mouvement-et-forces">Mouvement &amp; forces (8)</a><a href="#eau-et-glace">Eau &amp; glace (6)</a><a href="#chimie">Chimie (11)</a><a href="#ondes-et-sons">Ondes &amp; sons (6)</a><a href="#autres">Autres (1)</a><a href="#par-chapitre">Par chapitre d'agrég</a></p>
 
 <h2 id="lumière">Lumière</h2>
 <ul class="cdd-xp">
@@ -86,6 +86,11 @@ Les 47 phénomènes de la rubrique Physique du quotidien, chacun avec une expér
 <li><a class="internal" href="/le-digest/articles/2026-11-09---comment-le-micro-ondes-chauffe-t-il-les-aliments">Comment le micro-ondes chauffe-t-il les aliments ?</a><p>Retire le plateau tournant, pose une plaque de chocolat (ou de fromage râpé) et lance quelques secondes : des zones fondent, d&#x27;autres non. La distance entre deux zones fondues vaut la moitié de la longueur d&#x27;onde. Multiplie-la par 2, puis par 2,45 milliards : tu retrouves à peu près la vitesse de la lumière.</p><small>Digest du 9 nov. 2026</small></li>
 </ul>
 
+<h2 id="autres">Autres</h2>
+<ul class="cdd-xp">
+<li><a class="internal" href="/le-digest/articles/2026-12-26---pourquoi-rouler-deux-fois-plus-vite,-c'est-freiner-sur-quatre-fois-plus-de-distance">Pourquoi rouler deux fois plus vite, c&#x27;est freiner sur quatre fois plus de distance</a><span class="cours">Phys. Ch.17 · Approche énergétique — travail, énergie</span><p>Expérience simple : lancer un petit chariot à deux vitesses sur un plan horizontal freiné par un patin, mesurer les vitesses avec deux capteurs, et comparer les distances d&#x27;arrêt au rapport des carrés.</p><small>Digest du 26 déc. 2026</small></li>
+</ul>
+
 <h2 id="par-chapitre">Par chapitre d'agrég</h2>
 <ul class="cdd-chap">
 <li><span class="c">Phys. Ch.2 · Optique géométrique — Snell-Descartes, lentilles minces</span><a class="internal" href="/le-digest/articles/2026-12-16---pourquoi-la-paille-para%C3%AEt-cass%C3%A9e-dans-le-verre-d'eau">Pourquoi la paille paraît cassée dans le verre d&#x27;eau</a></li>
@@ -93,6 +98,7 @@ Les 47 phénomènes de la rubrique Physique du quotidien, chacun avec une expér
 <li><span class="c">Phys. Ch.14 · Ondes stationnaires — modes propres</span><a class="internal" href="/le-digest/articles/2026-12-22---pourquoi-le-plat-tourne-dans-le-micro-ondes">Pourquoi le plat tourne dans le micro-ondes</a> · <a class="internal" href="/le-digest/articles/2026-12-12---guitare-pourquoi-la-12e-case-donne-l'octave,-et-ce-que-sont-les-harmoniques">Guitare : pourquoi la 12e case donne l&#x27;octave, et ce que sont les harmoniques</a></li>
 <li><span class="c">Phys. Ch.15 · Cinématique du point</span><a class="internal" href="/le-digest/articles/2026-12-20---le-radar-tron%C3%A7on-comment-une-moyenne-suffit-%C3%A0-prouver-un-exc%C3%A8s-de-vitesse">Le radar tronçon : comment une moyenne suffit à prouver un excès de vitesse</a> · <a class="internal" href="/le-digest/articles/2026-12-18---pourquoi-les-virages-d'autoroute-ne-sont-pas-de-simples-arcs-de-cercle">Pourquoi les virages d&#x27;autoroute ne sont pas de simples arcs de cercle</a></li>
 <li><span class="c">Phys. Ch.16 · Dynamique newtonienne — PFD</span><a class="internal" href="/le-digest/articles/2026-12-24---tirer-la-nappe-sans-casser-la-vaisselle-un-tour-de-newton">Tirer la nappe sans casser la vaisselle : un tour de Newton</a></li>
+<li><span class="c">Phys. Ch.17 · Approche énergétique — travail, énergie</span><a class="internal" href="/le-digest/articles/2026-12-26---pourquoi-rouler-deux-fois-plus-vite,-c'est-freiner-sur-quatre-fois-plus-de-distance">Pourquoi rouler deux fois plus vite, c&#x27;est freiner sur quatre fois plus de distance</a></li>
 <li><span class="c">Chim. Ch.2 · Cinétique chimique — ordres, Arrhenius</span><a class="internal" href="/le-digest/articles/2026-12-19---pourquoi-la-colle-%C3%A9poxy-durcit-plus-vite-dans-le-gobelet-que-sur-la-pi%C3%A8ce">Pourquoi la colle époxy durcit plus vite dans le gobelet que sur la pièce</a></li>
 <li><span class="c">Chim. Ch.3 · Modèle de Lewis — VSEPR, mésomérie</span><a class="internal" href="/le-digest/articles/2026-12-11---pourquoi-les-ampoules-%C3%A0-filament-%C3%A9taient-remplies-d'argon">Pourquoi les ampoules à filament étaient remplies d&#x27;argon</a></li>
 <li><span class="c">Chim. Ch.4 · Forces intermoléculaires — solvants, extraction</span><a class="internal" href="/le-digest/articles/2026-12-15---pourquoi-l'eau-seule-ne-lave-pas-une-po%C3%AAle-grasse,-et-le-savon-si">Pourquoi l&#x27;eau seule ne lave pas une poêle grasse, et le savon si</a></li>
