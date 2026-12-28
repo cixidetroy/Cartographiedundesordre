@@ -7,7 +7,7 @@ description: Les « Histoire, ce jour-là » et les anniversaires du Digest, ran
 
 <div class="cdd-orn cdd-orn-japon cdd-orn-short"></div>
 
-Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, rangés par jour de l'année, quelle que soit l'année : 109 événements sur 60 jours pour l'instant. Le calendrier se remplit au fil des numéros.
+Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, rangés par jour de l'année, quelle que soit l'année : 112 événements sur 61 jours pour l'instant. Le calendrier se remplit au fil des numéros.
 
 ## Octobre
 
@@ -304,4 +304,10 @@ Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, ran
 <section class="cdd-jour" id="j-12-26"><h3>26 décembre</h3><ul class="cdd-eph">
 <li><span class="an">1898</span><a class="internal" href="/le-digest/articles/2026-12-26---26-d%C3%A9cembre-1898-les-curie-annoncent-le-radium">Les Curie annoncent le radium</a></li>
 <li><span class="an">1999</span><a class="internal" href="/le-digest/articles/2026-12-26---en-plus,-ce-jour-l%C3%A0%E2%80%A6-26-d%C3%A9cembre-1999-lothar,-la-temp%C3%AAte-que-personne-n'avait-vue-venir">Lothar, la tempête que personne n&#x27;avait vue venir</a></li>
+</ul></section>
+
+<section class="cdd-jour" id="j-12-27"><h3>27 décembre</h3><ul class="cdd-eph">
+<li><span class="an">1831</span><a class="internal" href="/le-digest/articles/2026-12-27---27-d%C3%A9cembre-1831-le-beagle-quitte-plymouth-avec-un-passager-de-22-ans,-charles-darwin">Le Beagle quitte Plymouth avec un passager de 22 ans, Charles Darwin</a></li>
+<li><span class="an">1904</span><a class="internal" href="/le-digest/articles/2026-12-27---27-d%C3%A9cembre-1904-peter-pan-s'envole-pour-la-premi%C3%A8re-fois,-sur-une-sc%C3%A8ne-de-londres">Peter Pan s&#x27;envole pour la première fois, sur une scène de Londres</a></li>
+<li><span class="an">1979</span><a class="internal" href="/le-digest/articles/2026-12-27---en-plus,-ce-jour-l%C3%A0%E2%80%A6-27-d%C3%A9cembre-1979-quarante-minutes-%C3%A0-kaboul,-et-dix-ans-de-guerre">Quarante minutes à Kaboul, et dix ans de guerre</a></li>
 </ul></section>

@@ -26,4 +26,4 @@ On négocie, on tire, on renégocie. L'après-midi, des soldats passés du côt�
 
 **Sources :** Wikipédia (« Prise de la Bastille », français) ; le contexte des États généraux (mai-juillet 1789) est rappelé de mémoire, non revérifié aujourd'hui
 
-<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-25---%C3%A9pisode-64-%C2%B7-1756-1763-1759-1763-une-nuit-sur-le-saint-laurent,-et-la-france-perd-le-canada"><small>← Épisode 64</small>1759-1763 : une nuit sur le Saint-Laurent, et la France perd le Canada</a><a class="droite" href="/feuilletons/histoire-de-france"><small>Tous les épisodes</small>Histoire de France</a></nav>
+<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-25---%C3%A9pisode-64-%C2%B7-1756-1763-1759-1763-une-nuit-sur-le-saint-laurent,-et-la-france-perd-le-canada"><small>← Épisode 64</small>1759-1763 : une nuit sur le Saint-Laurent, et la France perd le Canada</a><a class="droite" href="/le-digest/articles/2026-12-27---%C3%A9pisode-66-%C2%B7-1789-nuit-du-4-ao%C3%BBt-1789-en-une-s%C3%A9ance,-les-privil%C3%A8ges-tombent"><small>Épisode 66 →</small>Nuit du 4 août 1789 : en une séance, les privilèges tombent</a></nav>

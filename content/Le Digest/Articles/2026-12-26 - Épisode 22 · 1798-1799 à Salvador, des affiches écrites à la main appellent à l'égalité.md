@@ -26,4 +26,4 @@ Les arrestations s'enchaînent ; sous l'interrogatoire, les prisonniers dénonce
 
 **Sources :** Wikipédia (« Conjuração Baiana », portugais), Alma Preta (« Há 227 anos, a Revolta dos Búzios… »)
 
-<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-25---%C3%A9pisode-21-%C2%B7-1788-1792-1789-1792-la-conjuration-du-minas-gerais,-et-un-seul-pendu"><small>← Épisode 21</small>1789-1792 : la conjuration du Minas Gerais, et un seul pendu</a><a class="droite" href="/feuilletons/histoire-du-br%C3%A9sil"><small>Tous les épisodes</small>Histoire du Brésil</a></nav>
+<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-25---%C3%A9pisode-21-%C2%B7-1788-1792-1789-1792-la-conjuration-du-minas-gerais,-et-un-seul-pendu"><small>← Épisode 21</small>1789-1792 : la conjuration du Minas Gerais, et un seul pendu</a><a class="droite" href="/le-digest/articles/2026-12-27---%C3%A9pisode-23-%C2%B7-1807-1808-poursuivie-par-napol%C3%A9on,-la-cour-du-portugal-s'enfuit-%C3%A0-rio"><small>Épisode 23 →</small>Poursuivie par Napoléon, la cour du Portugal s&#x27;enfuit à Rio</a></nav>
