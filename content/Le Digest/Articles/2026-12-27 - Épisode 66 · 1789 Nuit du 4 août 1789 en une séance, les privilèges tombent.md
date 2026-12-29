@@ -26,4 +26,4 @@ Mais la nuit est plus belle que les décrets rédigés la semaine suivante. Cert
 
 **Sources :** Wikipédia (« Nuit du 4 août 1789 », « Grande Peur », français)
 
-<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-26---%C3%A9pisode-65-%C2%B7-1789-des-%C3%A9tats-g%C3%A9n%C3%A9raux-%C3%A0-la-bastille,-paris-cherche-de-la-poudre"><small>← Épisode 65</small>Des États généraux à la Bastille, Paris cherche de la poudre</a><a class="droite" href="/feuilletons/histoire-de-france"><small>Tous les épisodes</small>Histoire de France</a></nav>
+<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-26---%C3%A9pisode-65-%C2%B7-1789-des-%C3%A9tats-g%C3%A9n%C3%A9raux-%C3%A0-la-bastille,-paris-cherche-de-la-poudre"><small>← Épisode 65</small>Des États généraux à la Bastille, Paris cherche de la poudre</a><a class="droite" href="/le-digest/articles/2026-12-28---%C3%A9pisode-67-%C2%B7-octobre-1789-5-et-6-octobre-1789-les-femmes-de-paris-vont-chercher-le-roi-%C3%A0-versailles"><small>Épisode 67 →</small>5 et 6 octobre 1789 : les femmes de Paris vont chercher le roi à Versailles</a></nav>

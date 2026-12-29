@@ -7,7 +7,7 @@ description: Les « Histoire, ce jour-là » et les anniversaires du Digest, ran
 
 <div class="cdd-orn cdd-orn-japon cdd-orn-short"></div>
 
-Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, rangés par jour de l'année, quelle que soit l'année : 112 événements sur 61 jours pour l'instant. Le calendrier se remplit au fil des numéros.
+Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, rangés par jour de l'année, quelle que soit l'année : 115 événements sur 62 jours pour l'instant. Le calendrier se remplit au fil des numéros.
 
 ## Octobre
 
@@ -310,4 +310,10 @@ Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, ran
 <li><span class="an">1831</span><a class="internal" href="/le-digest/articles/2026-12-27---27-d%C3%A9cembre-1831-le-beagle-quitte-plymouth-avec-un-passager-de-22-ans,-charles-darwin">Le Beagle quitte Plymouth avec un passager de 22 ans, Charles Darwin</a></li>
 <li><span class="an">1904</span><a class="internal" href="/le-digest/articles/2026-12-27---27-d%C3%A9cembre-1904-peter-pan-s'envole-pour-la-premi%C3%A8re-fois,-sur-une-sc%C3%A8ne-de-londres">Peter Pan s&#x27;envole pour la première fois, sur une scène de Londres</a></li>
 <li><span class="an">1979</span><a class="internal" href="/le-digest/articles/2026-12-27---en-plus,-ce-jour-l%C3%A0%E2%80%A6-27-d%C3%A9cembre-1979-quarante-minutes-%C3%A0-kaboul,-et-dix-ans-de-guerre">Quarante minutes à Kaboul, et dix ans de guerre</a></li>
+</ul></section>
+
+<section class="cdd-jour" id="j-12-28"><h3>28 décembre</h3><ul class="cdd-eph">
+<li><span class="an">1612</span><a class="internal" href="/le-digest/articles/2026-12-28---28-d%C3%A9cembre-1612-galil%C3%A9e-voit-neptune%E2%80%A6-et-la-prend-pour-une-%C3%A9toile">Galilée voit Neptune… et la prend pour une étoile</a></li>
+<li><span class="an">1895</span><a class="internal" href="/le-digest/articles/2026-12-28---28-d%C3%A9cembre-1895-33-spectateurs,-un-franc-la-place,-et-le-cin%C3%A9ma-commence">33 spectateurs, un franc la place, et le cinéma commence</a></li>
+<li><span class="an">1908</span><a class="internal" href="/le-digest/articles/2026-12-28---en-plus,-ce-jour-l%C3%A0%E2%80%A6-28-d%C3%A9cembre-1908-37-secondes,-puis-la-mer,-%C3%A0-messine">37 secondes, puis la mer, à Messine</a></li>
 </ul></section>

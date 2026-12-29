@@ -7,9 +7,9 @@ description: Les phénomènes du quotidien expliqués par le Digest, avec une ex
 
 <div class="cdd-orn cdd-orn-nord cdd-orn-short"></div>
 
-Les 49 phénomènes de la rubrique Physique du quotidien, chacun avec une expérience à faire et, depuis décembre, le chapitre d'agrég qui l'explique. Chaque carte renvoie à l'article du Digest.
+Les 50 phénomènes de la rubrique Physique du quotidien, chacun avec une expérience à faire et, depuis décembre, le chapitre d'agrég qui l'explique. Chaque carte renvoie à l'article du Digest.
 
-<p class="cdd-chips"><a href="#lumière">Lumière (5)</a><a href="#ciel-et-espace">Ciel &amp; espace (5)</a><a href="#chaleur-et-froid">Chaleur &amp; froid (6)</a><a href="#mouvement-et-forces">Mouvement &amp; forces (8)</a><a href="#eau-et-glace">Eau &amp; glace (6)</a><a href="#chimie">Chimie (12)</a><a href="#ondes-et-sons">Ondes &amp; sons (6)</a><a href="#autres">Autres (1)</a><a href="#par-chapitre">Par chapitre d'agrég</a></p>
+<p class="cdd-chips"><a href="#lumière">Lumière (5)</a><a href="#ciel-et-espace">Ciel &amp; espace (5)</a><a href="#chaleur-et-froid">Chaleur &amp; froid (6)</a><a href="#mouvement-et-forces">Mouvement &amp; forces (8)</a><a href="#eau-et-glace">Eau &amp; glace (6)</a><a href="#chimie">Chimie (12)</a><a href="#ondes-et-sons">Ondes &amp; sons (6)</a><a href="#autres">Autres (2)</a><a href="#par-chapitre">Par chapitre d'agrég</a></p>
 
 <h2 id="lumière">Lumière</h2>
 <ul class="cdd-xp">
@@ -89,6 +89,7 @@ Les 49 phénomènes de la rubrique Physique du quotidien, chacun avec une expér
 
 <h2 id="autres">Autres</h2>
 <ul class="cdd-xp">
+<li><a class="internal" href="/le-digest/articles/2026-12-28---le-casque-%C3%A0-r%C3%A9duction-de-bruit-faire-taire-un-son-en-en-ajoutant-un-autre">Le casque à réduction de bruit : faire taire un son en en ajoutant un autre</a><span class="cours">Phys. Ch.13 · Interférences — trous de Young</span><p>Expérience simple : deux haut-parleurs alimentés par le même générateur basse fréquence (vers 200 Hz), l&#x27;un branché à l&#x27;envers ; en se déplaçant devant eux, on entend le son faiblir et revenir, puis on compare avec un son plus aigu.</p><small>Digest du 28 déc. 2026</small></li>
 <li><a class="internal" href="/le-digest/articles/2026-12-26---pourquoi-rouler-deux-fois-plus-vite,-c'est-freiner-sur-quatre-fois-plus-de-distance">Pourquoi rouler deux fois plus vite, c&#x27;est freiner sur quatre fois plus de distance</a><span class="cours">Phys. Ch.17 · Approche énergétique — travail, énergie</span><p>Expérience simple : lancer un petit chariot à deux vitesses sur un plan horizontal freiné par un patin, mesurer les vitesses avec deux capteurs, et comparer les distances d&#x27;arrêt au rapport des carrés.</p><small>Digest du 26 déc. 2026</small></li>
 </ul>
 
@@ -96,6 +97,7 @@ Les 49 phénomènes de la rubrique Physique du quotidien, chacun avec une expér
 <ul class="cdd-chap">
 <li><span class="c">Phys. Ch.2 · Optique géométrique — Snell-Descartes, lentilles minces</span><a class="internal" href="/le-digest/articles/2026-12-16---pourquoi-la-paille-para%C3%AEt-cass%C3%A9e-dans-le-verre-d'eau">Pourquoi la paille paraît cassée dans le verre d&#x27;eau</a></li>
 <li><span class="c">Phys. Ch.8 · Régime sinusoïdal – Résonance</span><a class="internal" href="/le-digest/articles/2026-12-14---chercher-une-station-de-radio-la-r%C3%A9sonance-qui-fait-le-tri">Chercher une station de radio : la résonance qui fait le tri</a></li>
+<li><span class="c">Phys. Ch.13 · Interférences — trous de Young</span><a class="internal" href="/le-digest/articles/2026-12-28---le-casque-%C3%A0-r%C3%A9duction-de-bruit-faire-taire-un-son-en-en-ajoutant-un-autre">Le casque à réduction de bruit : faire taire un son en en ajoutant un autre</a></li>
 <li><span class="c">Phys. Ch.14 · Ondes stationnaires — modes propres</span><a class="internal" href="/le-digest/articles/2026-12-22---pourquoi-le-plat-tourne-dans-le-micro-ondes">Pourquoi le plat tourne dans le micro-ondes</a> · <a class="internal" href="/le-digest/articles/2026-12-12---guitare-pourquoi-la-12e-case-donne-l'octave,-et-ce-que-sont-les-harmoniques">Guitare : pourquoi la 12e case donne l&#x27;octave, et ce que sont les harmoniques</a></li>
 <li><span class="c">Phys. Ch.15 · Cinématique du point</span><a class="internal" href="/le-digest/articles/2026-12-20---le-radar-tron%C3%A7on-comment-une-moyenne-suffit-%C3%A0-prouver-un-exc%C3%A8s-de-vitesse">Le radar tronçon : comment une moyenne suffit à prouver un excès de vitesse</a> · <a class="internal" href="/le-digest/articles/2026-12-18---pourquoi-les-virages-d'autoroute-ne-sont-pas-de-simples-arcs-de-cercle">Pourquoi les virages d&#x27;autoroute ne sont pas de simples arcs de cercle</a></li>
 <li><span class="c">Phys. Ch.16 · Dynamique newtonienne — PFD</span><a class="internal" href="/le-digest/articles/2026-12-24---tirer-la-nappe-sans-casser-la-vaisselle-un-tour-de-newton">Tirer la nappe sans casser la vaisselle : un tour de Newton</a></li>

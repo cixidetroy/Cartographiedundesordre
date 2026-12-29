@@ -5,41 +5,41 @@ description: Mon journal du matin, rangé par numéro, par rubrique et par date.
 
 <!-- Page construite par scripts/pages_digest.py : ne pas la modifier à la main. -->
 
-<div class="cdd-digest-tete"><p class="cdd-kicker">Chaque matin, un numéro</p><span class="cdd-orn cdd-orn-nord cdd-orn-short"></span><p>Mon journal du matin : l'actualité, les sciences, un peu de physique à tester, l'histoire, des jeux, de la science-fiction et un dossier. 61 numéros depuis le 27 octobre 2026.</p><button type="button" class="cdd-cherche" onclick="document.querySelector('.search-button')?.click()">Chercher dans le Digest…</button></div>
+<div class="cdd-digest-tete"><p class="cdd-kicker">Chaque matin, un numéro</p><span class="cdd-orn cdd-orn-nord cdd-orn-short"></span><p>Mon journal du matin : l'actualité, les sciences, un peu de physique à tester, l'histoire, des jeux, de la science-fiction et un dossier. 62 numéros depuis le 27 octobre 2026.</p><button type="button" class="cdd-cherche" onclick="document.querySelector('.search-button')?.click()">Chercher dans le Digest…</button></div>
 
 <div class="cdd-deux">
-<section class="cdd-dernier"><p class="cdd-kicker">Le dernier numéro</p><h2 id="dernier-numero">Dimanche 27 décembre 2026</h2><ul class="cdd-liste">
-<li><span class="rub">Actualité</span><a class="internal" href="/le-digest/articles/2026-12-27---l'euro-tombe-%C3%A0-son-plus-bas-depuis-mars-2025,-%C3%A9cras%C3%A9-par-le-%C2%AB-dollar-de-l'ia-%C2%BB">L&#x27;euro tombe à son plus bas depuis mars 2025, écrasé par le « dollar de l&#x27;IA »</a></li>
-<li><span class="rub">Actualité</span><a class="internal" href="/le-digest/articles/2026-12-27---pour-aller-plus-loin%E2%80%A6-au-portugal,-un-m%C3%A9nage-sur-quatre-n'est-plus-qu'une-seule-personne">Pour aller plus loin… Au Portugal, un ménage sur quatre n&#x27;est plus qu&#x27;une seule personne</a></li>
-<li><span class="rub">Sciences</span><a class="internal" href="/le-digest/articles/2026-12-27---une-fleur-de-100-millions-d'ann%C3%A9es-cach%C3%A9e-dans-une-pierre-de-mus%C3%A9e-depuis-130-ans">Une fleur de 100 millions d&#x27;années cachée dans une pierre de musée depuis 130 ans</a></li>
-<li><span class="rub">Physique</span><a class="internal" href="/le-digest/articles/2026-12-27---pourquoi-l'huile-d'olive-est-liquide-et-le-beurre-solide-une-affaire-de-coudes">Pourquoi l&#x27;huile d&#x27;olive est liquide et le beurre solide : une affaire de coudes</a></li>
-<li><span class="rub">Tech &amp; IA</span><a class="internal" href="/le-digest/articles/2026-12-27---quatre-cents-robots-humano%C3%AFdes-font-la-vaisselle-jour-et-nuit%E2%80%A6-pour-apprendre-ensemble">Quatre cents robots humanoïdes font la vaisselle jour et nuit… pour apprendre ensemble</a></li>
-<li><span class="rub">Ça s&#x27;est passé</span><a class="internal" href="/le-digest/articles/2026-12-27---27-d%C3%A9cembre-1831-le-beagle-quitte-plymouth-avec-un-passager-de-22-ans,-charles-darwin">27 décembre 1831 : le Beagle quitte Plymouth avec un passager de 22 ans, Charles Darwin</a></li>
-<li><span class="rub">Ça s&#x27;est passé</span><a class="internal" href="/le-digest/articles/2026-12-27---en-plus,-ce-jour-l%C3%A0%E2%80%A6-27-d%C3%A9cembre-1979-quarante-minutes-%C3%A0-kaboul,-et-dix-ans-de-guerre">En plus, ce jour-là… 27 décembre 1979 : quarante minutes à Kaboul, et dix ans de guerre</a></li>
-<li><span class="rub">Feuilleton France</span><a class="internal" href="/le-digest/articles/2026-12-27---%C3%A9pisode-66-%C2%B7-1789-nuit-du-4-ao%C3%BBt-1789-en-une-s%C3%A9ance,-les-privil%C3%A8ges-tombent">Épisode 66 · 1789 : Nuit du 4 août 1789 : en une séance, les privilèges tombent</a></li>
-<li><span class="rub">Feuilleton Brésil</span><a class="internal" href="/le-digest/articles/2026-12-27---%C3%A9pisode-23-%C2%B7-1807-1808-poursuivie-par-napol%C3%A9on,-la-cour-du-portugal-s'enfuit-%C3%A0-rio">Épisode 23 · 1807-1808 : poursuivie par Napoléon, la cour du Portugal s&#x27;enfuit à Rio</a></li>
-<li><span class="rub">Culture</span><a class="internal" href="/le-digest/articles/2026-12-27---27-d%C3%A9cembre-1904-peter-pan-s'envole-pour-la-premi%C3%A8re-fois,-sur-une-sc%C3%A8ne-de-londres">27 décembre 1904 : Peter Pan s&#x27;envole pour la première fois, sur une scène de Londres</a></li>
-<li><span class="rub">Jeu de société</span><a class="internal" href="/le-digest/articles/2026-12-27---6-qui-prend-!-(1994)-104-cartes,-des-t%C3%AAtes-de-b%C5%93uf-et-le-chaos-ma%C3%AEtris%C3%A9">6 qui prend ! (1994) : 104 cartes, des têtes de bœuf et le chaos maîtrisé</a></li>
-<li><span class="rub">Jeu vidéo</span><a class="internal" href="/le-digest/articles/2026-12-27---sortir-une-d%C3%A9mo,-ou-se-faire-copier-par-l'ia-le-pari-gagnant-de-drunken-goddess-reflux">Sortir une démo, ou se faire copier par l&#x27;IA ? Le pari gagnant de Drunken Goddess Reflux</a></li>
-<li><span class="rub">SF</span><a class="internal" href="/le-digest/articles/2026-12-27---%C2%AB-the-persistence-of-vision-%C2%BB-(john-varley)-la-ville-o%C3%B9-tout-le-monde-est-sourd-et-aveugle">« The Persistence of Vision » (John Varley) : la ville où tout le monde est sourd et aveugle</a></li>
-<li><span class="rub">Dossier</span><a class="internal" href="/le-digest/articles/2026-12-27---le-microbiote-les-milliards-de-passagers-de-ton-intestin">Le microbiote : les milliards de passagers de ton intestin</a></li>
-</ul><p><a class="internal" href="/le-digest/2026-12-27">Lire le numéro en entier →</a></p></section>
+<section class="cdd-dernier"><p class="cdd-kicker">Le dernier numéro</p><h2 id="dernier-numero">Lundi 28 décembre 2026</h2><ul class="cdd-liste">
+<li><span class="rub">Actualité</span><a class="internal" href="/le-digest/articles/2026-12-28---en-serbie,-un-professeur-de-chimie-%C3%A9lu-pr%C3%A9sident-avec-plus-de-80--percent-des-voix-le-mouvement-%C3%A9tudiant-prend-la-derni%C3%A8re-cl%C3%A9-du-pouvoir">En Serbie, un professeur de chimie élu président avec plus de 80 % des voix : le mouvement étudiant prend la dernière clé du pouvoir</a></li>
+<li><span class="rub">Actualité</span><a class="internal" href="/le-digest/articles/2026-12-28---pour-aller-plus-loin%E2%80%A6-aura,-prompter,-%C2%AB-%C3%AAtre-cooked-%C2%BB-les-mots-de-2026">Pour aller plus loin… Aura, prompter, « être cooked » : les mots de 2026</a></li>
+<li><span class="rub">Sciences</span><a class="internal" href="/le-digest/articles/2026-12-28---sous-la-banquise,-en-pleine-nuit-polaire,-le-petit-peuple-de-l'oc%C3%A9an-ne-s'en-va-pas">Sous la banquise, en pleine nuit polaire, le petit peuple de l&#x27;océan ne s&#x27;en va pas</a></li>
+<li><span class="rub">Physique</span><a class="internal" href="/le-digest/articles/2026-12-28---le-casque-%C3%A0-r%C3%A9duction-de-bruit-faire-taire-un-son-en-en-ajoutant-un-autre">Le casque à réduction de bruit : faire taire un son en en ajoutant un autre</a></li>
+<li><span class="rub">Tech &amp; IA</span><a class="internal" href="/le-digest/articles/2026-12-28---des-pirates-nord-cor%C3%A9ens-ont-utilis%C3%A9-chatgpt,-gemini,-claude-et-grok-pour-voler-plus-de-400-millions-de-dollars">Des pirates nord-coréens ont utilisé ChatGPT, Gemini, Claude et Grok pour voler plus de 400 millions de dollars</a></li>
+<li><span class="rub">Ça s&#x27;est passé</span><a class="internal" href="/le-digest/articles/2026-12-28---28-d%C3%A9cembre-1895-33-spectateurs,-un-franc-la-place,-et-le-cin%C3%A9ma-commence">28 décembre 1895 : 33 spectateurs, un franc la place, et le cinéma commence</a></li>
+<li><span class="rub">Ça s&#x27;est passé</span><a class="internal" href="/le-digest/articles/2026-12-28---en-plus,-ce-jour-l%C3%A0%E2%80%A6-28-d%C3%A9cembre-1908-37-secondes,-puis-la-mer,-%C3%A0-messine">En plus, ce jour-là… 28 décembre 1908 : 37 secondes, puis la mer, à Messine</a></li>
+<li><span class="rub">Feuilleton France</span><a class="internal" href="/le-digest/articles/2026-12-28---%C3%A9pisode-67-%C2%B7-octobre-1789-5-et-6-octobre-1789-les-femmes-de-paris-vont-chercher-le-roi-%C3%A0-versailles">Épisode 67 · octobre 1789 : 5 et 6 octobre 1789 : les femmes de Paris vont chercher le roi à Versailles</a></li>
+<li><span class="rub">Feuilleton Brésil</span><a class="internal" href="/le-digest/articles/2026-12-28---%C3%A9pisode-24-%C2%B7-1808-dans-une-colonie-o%C3%B9-imprimer-%C3%A9tait-interdit,-la-premi%C3%A8re-presse-arrive-dans-les-bagages-du-roi">Épisode 24 · 1808 : dans une colonie où imprimer était interdit, la première presse arrive dans les bagages du roi</a></li>
+<li><span class="rub">Culture</span><a class="internal" href="/le-digest/articles/2026-12-28---28-d%C3%A9cembre-1612-galil%C3%A9e-voit-neptune%E2%80%A6-et-la-prend-pour-une-%C3%A9toile">28 décembre 1612 : Galilée voit Neptune… et la prend pour une étoile</a></li>
+<li><span class="rub">Jeu de société</span><a class="internal" href="/le-digest/articles/2026-12-28---chez-l'%C3%A9diteur-de-magic-et-de-donjons-et-dragons,-les-cr%C3%A9ateurs-votent-massivement-pour-un-syndicat">Chez l&#x27;éditeur de Magic et de Donjons et Dragons, les créateurs votent massivement pour un syndicat</a></li>
+<li><span class="rub">Jeu vidéo</span><a class="internal" href="/le-digest/articles/2026-12-28---untitled-goose-game-(2019)-une-oie,-une-liste-de-b%C3%AAtises,-et-le-jeu-d'infiltration-devient-une-com%C3%A9die">Untitled Goose Game (2019) : une oie, une liste de bêtises, et le jeu d&#x27;infiltration devient une comédie</a></li>
+<li><span class="rub">SF</span><a class="internal" href="/le-digest/articles/2026-12-28---le-serpent-du-r%C3%AAve-(vonda-n.-mcintyre)-une-gu%C3%A9risseuse,-trois-serpents-et-une-qu%C3%AAte">Le Serpent du rêve (Vonda N. McIntyre) : une guérisseuse, trois serpents et une quête</a></li>
+<li><span class="rub">Dossier</span><a class="internal" href="/le-digest/articles/2026-12-28---le-jeu-d'horreur-comment-le-jeu-vid%C3%A9o-a-appris-%C3%A0-faire-peur">Le jeu d&#x27;horreur : comment le jeu vidéo a appris à faire peur</a></li>
+</ul><p><a class="internal" href="/le-digest/2026-12-28">Lire le numéro en entier →</a></p></section>
 <aside class="cdd-rubriques"><h3>Par rubrique</h3><ul>
-<li><a class="internal" href="/tags/digest/actualite"><span>Actualité</span><b>113</b></a></li>
-<li><a class="internal" href="/tags/digest/sciences"><span>Sciences</span><b>60</b></a></li>
-<li><a class="internal" href="/tags/digest/physique"><span>Physique du quotidien</span><b>49</b></a></li>
-<li><a class="internal" href="/tags/digest/tech-ia"><span>Tech &amp; IA</span><b>60</b></a></li>
-<li><a class="internal" href="/le-digest/ephemeride"><span>Ça s&#x27;est passé…</span><b>112</b></a></li>
-<li><a class="internal" href="/feuilletons/"><span>Feuilletons</span><b>41</b></a></li>
-<li><a class="internal" href="/tags/digest/culture"><span>Culture</span><b>61</b></a></li>
-<li><a class="internal" href="/tags/digest/jeux-societe"><span>Jeux de société</span><b>61</b></a></li>
-<li><a class="internal" href="/tags/digest/jeux-video"><span>Jeux vidéo</span><b>61</b></a></li>
-<li><a class="internal" href="/tags/digest/sf"><span>Science-fiction</span><b>61</b></a></li>
-<li><a class="internal" href="/tags/digest/dossier"><span>Dossiers</span><b>61</b></a></li>
-<li><a class="internal" href="/experiences/"><span>Expériences à tester</span><b>49</b></a></li>
+<li><a class="internal" href="/tags/digest/actualite"><span>Actualité</span><b>115</b></a></li>
+<li><a class="internal" href="/tags/digest/sciences"><span>Sciences</span><b>61</b></a></li>
+<li><a class="internal" href="/tags/digest/physique"><span>Physique du quotidien</span><b>50</b></a></li>
+<li><a class="internal" href="/tags/digest/tech-ia"><span>Tech &amp; IA</span><b>61</b></a></li>
+<li><a class="internal" href="/le-digest/ephemeride"><span>Ça s&#x27;est passé…</span><b>115</b></a></li>
+<li><a class="internal" href="/feuilletons/"><span>Feuilletons</span><b>43</b></a></li>
+<li><a class="internal" href="/tags/digest/culture"><span>Culture</span><b>62</b></a></li>
+<li><a class="internal" href="/tags/digest/jeux-societe"><span>Jeux de société</span><b>62</b></a></li>
+<li><a class="internal" href="/tags/digest/jeux-video"><span>Jeux vidéo</span><b>62</b></a></li>
+<li><a class="internal" href="/tags/digest/sf"><span>Science-fiction</span><b>62</b></a></li>
+<li><a class="internal" href="/tags/digest/dossier"><span>Dossiers</span><b>62</b></a></li>
+<li><a class="internal" href="/experiences/"><span>Expériences à tester</span><b>50</b></a></li>
 </ul></aside></div>
 
-<section class="cdd-creme"><p class="cdd-kicker">Éphéméride</p><h2 id="ca-s-est-passe">Ça s'est passé un 27 décembre</h2><p>Les « Histoire, ce jour-là » et les anniversaires, rangés par jour de l'année, quelle que soit l'année.</p><ul class="cdd-eph"><li><span class="an">1831</span><a class="internal" href="/le-digest/articles/2026-12-27---27-d%C3%A9cembre-1831-le-beagle-quitte-plymouth-avec-un-passager-de-22-ans,-charles-darwin">Le Beagle quitte Plymouth avec un passager de 22 ans, Charles Darwin</a></li><li><span class="an">1904</span><a class="internal" href="/le-digest/articles/2026-12-27---27-d%C3%A9cembre-1904-peter-pan-s'envole-pour-la-premi%C3%A8re-fois,-sur-une-sc%C3%A8ne-de-londres">Peter Pan s&#x27;envole pour la première fois, sur une scène de Londres</a></li><li><span class="an">1979</span><a class="internal" href="/le-digest/articles/2026-12-27---en-plus,-ce-jour-l%C3%A0%E2%80%A6-27-d%C3%A9cembre-1979-quarante-minutes-%C3%A0-kaboul,-et-dix-ans-de-guerre">Quarante minutes à Kaboul, et dix ans de guerre</a></li></ul><p class="cdd-liens"><a class="internal" href="/le-digest/ephemeride#j-12-26">← 26 décembre</a><a class="internal" href="/le-digest/ephemeride">Tous les jours de l'année →</a></p></section>
+<section class="cdd-creme"><p class="cdd-kicker">Éphéméride</p><h2 id="ca-s-est-passe">Ça s'est passé un 28 décembre</h2><p>Les « Histoire, ce jour-là » et les anniversaires, rangés par jour de l'année, quelle que soit l'année.</p><ul class="cdd-eph"><li><span class="an">1612</span><a class="internal" href="/le-digest/articles/2026-12-28---28-d%C3%A9cembre-1612-galil%C3%A9e-voit-neptune%E2%80%A6-et-la-prend-pour-une-%C3%A9toile">Galilée voit Neptune… et la prend pour une étoile</a></li><li><span class="an">1895</span><a class="internal" href="/le-digest/articles/2026-12-28---28-d%C3%A9cembre-1895-33-spectateurs,-un-franc-la-place,-et-le-cin%C3%A9ma-commence">33 spectateurs, un franc la place, et le cinéma commence</a></li><li><span class="an">1908</span><a class="internal" href="/le-digest/articles/2026-12-28---en-plus,-ce-jour-l%C3%A0%E2%80%A6-28-d%C3%A9cembre-1908-37-secondes,-puis-la-mer,-%C3%A0-messine">37 secondes, puis la mer, à Messine</a></li></ul><p class="cdd-liens"><a class="internal" href="/le-digest/ephemeride#j-12-27">← 27 décembre</a><a class="internal" href="/le-digest/ephemeride">Tous les jours de l'année →</a></p></section>
 
 <h2 id="tous-les-numeros">Tous les numéros</h2>
 
@@ -73,7 +73,7 @@ description: Mon journal du matin, rangé par numéro, par rubrique et par date.
 <a class="num" href="/le-digest/2026-12-25" title="Vendredi 25 décembre 2026">25</a>
 <a class="num" href="/le-digest/2026-12-26" title="Samedi 26 décembre 2026">26</a>
 <a class="num" href="/le-digest/2026-12-27" title="Dimanche 27 décembre 2026">27</a>
-<span>28</span>
+<a class="num" href="/le-digest/2026-12-28" title="Lundi 28 décembre 2026">28</a>
 <span>29</span>
 <span>30</span>
 <span>31</span>
