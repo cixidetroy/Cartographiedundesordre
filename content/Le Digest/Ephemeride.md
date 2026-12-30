@@ -7,7 +7,7 @@ description: Les « Histoire, ce jour-là » et les anniversaires du Digest, ran
 
 <div class="cdd-orn cdd-orn-japon cdd-orn-short"></div>
 
-Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, rangés par jour de l'année, quelle que soit l'année : 115 événements sur 62 jours pour l'instant. Le calendrier se remplit au fil des numéros.
+Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, rangés par jour de l'année, quelle que soit l'année : 121 événements sur 64 jours pour l'instant. Le calendrier se remplit au fil des numéros.
 
 ## Octobre
 
@@ -278,6 +278,12 @@ Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, ran
 <li><span class="an">1989</span><a class="internal" href="/le-digest/articles/2026-12-20---en-plus,-ce-jour-l%C3%A0%E2%80%A6-20-d%C3%A9cembre-1989-les-%C3%A9tats-unis-envahissent-le-panama">Les États-Unis envahissent le Panama</a></li>
 </ul></section>
 
+<section class="cdd-jour" id="j-12-21"><h3>21 décembre</h3><ul class="cdd-eph">
+<li><span class="an">1913</span><a class="internal" href="/le-digest/articles/2026-12-21---21-d%C3%A9cembre-1913-le-premier-mot-crois%C3%A9-avait-la-forme-d'un-losange">Le premier mot croisé avait la forme d&#x27;un losange</a></li>
+<li><span class="an">1937</span><a class="internal" href="/le-digest/articles/2026-12-21---en-plus,-ce-jour-l%C3%A0%E2%80%A6-21-d%C3%A9cembre-1937-blanche-neige-fait-taire-les-moqueurs">Blanche-Neige fait taire les moqueurs</a></li>
+<li><span class="an">1968</span><a class="internal" href="/le-digest/articles/2026-12-21---21-d%C3%A9cembre-1968-apollo-8,-les-premiers-humains-%C3%A0-quitter-la-terre-pour-de-bon">Apollo 8, les premiers humains à quitter la Terre pour de bon</a></li>
+</ul></section>
+
 <section class="cdd-jour" id="j-12-22"><h3>22 décembre</h3><ul class="cdd-eph">
 <li><span class="an">1808</span><a class="internal" href="/le-digest/articles/2026-12-22---22-d%C3%A9cembre-1808-quatre-heures-de-beethoven-dans-une-salle-glaciale">Quatre heures de Beethoven dans une salle glaciale</a></li>
 <li><span class="an">1894</span><a class="internal" href="/le-digest/articles/2026-12-22---22-d%C3%A9cembre-1894-dreyfus-condamn%C3%A9,-sur-un-dossier-que-sa-d%C3%A9fense-n'a-jamais-vu">Dreyfus condamné, sur un dossier que sa défense n&#x27;a jamais vu</a></li>
@@ -316,4 +322,10 @@ Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, ran
 <li><span class="an">1612</span><a class="internal" href="/le-digest/articles/2026-12-28---28-d%C3%A9cembre-1612-galil%C3%A9e-voit-neptune%E2%80%A6-et-la-prend-pour-une-%C3%A9toile">Galilée voit Neptune… et la prend pour une étoile</a></li>
 <li><span class="an">1895</span><a class="internal" href="/le-digest/articles/2026-12-28---28-d%C3%A9cembre-1895-33-spectateurs,-un-franc-la-place,-et-le-cin%C3%A9ma-commence">33 spectateurs, un franc la place, et le cinéma commence</a></li>
 <li><span class="an">1908</span><a class="internal" href="/le-digest/articles/2026-12-28---en-plus,-ce-jour-l%C3%A0%E2%80%A6-28-d%C3%A9cembre-1908-37-secondes,-puis-la-mer,-%C3%A0-messine">37 secondes, puis la mer, à Messine</a></li>
+</ul></section>
+
+<section class="cdd-jour" id="j-12-29"><h3>29 décembre</h3><ul class="cdd-eph">
+<li><span class="an">1170</span><a class="internal" href="/le-digest/articles/2026-12-29---29-d%C3%A9cembre-1170-quatre-chevaliers-tuent-l'archev%C3%AAque-thomas-becket-dans-sa-cath%C3%A9drale">Quatre chevaliers tuent l&#x27;archevêque Thomas Becket dans sa cathédrale</a></li>
+<li><span class="an">1890</span><a class="internal" href="/le-digest/articles/2026-12-29---en-plus,-ce-jour-l%C3%A0%E2%80%A6-29-d%C3%A9cembre-1890-le-massacre-de-wounded-knee">Le massacre de Wounded Knee</a></li>
+<li><span class="an">1959</span><a class="internal" href="/le-digest/articles/2026-12-29---29-d%C3%A9cembre-1959-richard-feynman-propose-d'%C3%A9crire-l'encyclop%C3%A9die-sur-une-t%C3%AAte-d'%C3%A9pingle">Richard Feynman propose d&#x27;écrire l&#x27;encyclopédie sur une tête d&#x27;épingle</a></li>
 </ul></section>

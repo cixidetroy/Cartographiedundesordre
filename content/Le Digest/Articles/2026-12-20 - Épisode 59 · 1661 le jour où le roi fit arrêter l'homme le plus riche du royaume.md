@@ -26,4 +26,4 @@ Trois semaines plus tard, le 5 septembre 1661, le roi est à Nantes, avec ses mi
 
 **Sources :** Hérodote.net (« 5 septembre 1661 »), Wikipédia (« Nicolas Fouquet », français)
 
-<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-19---%C3%A9pisode-58-%C2%B7-1642-1653-1649-le-petit-roi-qui-fuit-paris-en-pleine-nuit"><small>← Épisode 58</small>1649 : le petit roi qui fuit Paris en pleine nuit</a><a class="droite" href="/le-digest/articles/2026-12-22---%C3%A9pisode-61-%C2%B7-1681-1685-des-soldats-dans-la-maison,-jusqu'%C3%A0-ce-qu'on-change-de-religion"><small>Épisode 61 →</small>Des soldats dans la maison, jusqu&#x27;à ce qu&#x27;on change de religion</a></nav>
+<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-19---%C3%A9pisode-58-%C2%B7-1642-1653-1649-le-petit-roi-qui-fuit-paris-en-pleine-nuit"><small>← Épisode 58</small>1649 : le petit roi qui fuit Paris en pleine nuit</a><a class="droite" href="/le-digest/articles/2026-12-21---%C3%A9pisode-60-%C2%B7-1661-1682-%C3%A0-versailles,-le-roi-qui-n'avait-pas-assez-d'eau"><small>Épisode 60 →</small>À Versailles, le roi qui n&#x27;avait pas assez d&#x27;eau</a></nav>

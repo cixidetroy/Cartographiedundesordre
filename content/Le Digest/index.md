@@ -5,41 +5,41 @@ description: Mon journal du matin, rangé par numéro, par rubrique et par date.
 
 <!-- Page construite par scripts/pages_digest.py : ne pas la modifier à la main. -->
 
-<div class="cdd-digest-tete"><p class="cdd-kicker">Chaque matin, un numéro</p><span class="cdd-orn cdd-orn-nord cdd-orn-short"></span><p>Mon journal du matin : l'actualité, les sciences, un peu de physique à tester, l'histoire, des jeux, de la science-fiction et un dossier. 62 numéros depuis le 27 octobre 2026.</p><button type="button" class="cdd-cherche" onclick="document.querySelector('.search-button')?.click()">Chercher dans le Digest…</button></div>
+<div class="cdd-digest-tete"><p class="cdd-kicker">Chaque matin, un numéro</p><span class="cdd-orn cdd-orn-nord cdd-orn-short"></span><p>Mon journal du matin : l'actualité, les sciences, un peu de physique à tester, l'histoire, des jeux, de la science-fiction et un dossier. 64 numéros depuis le 27 octobre 2026.</p><button type="button" class="cdd-cherche" onclick="document.querySelector('.search-button')?.click()">Chercher dans le Digest…</button></div>
 
 <div class="cdd-deux">
-<section class="cdd-dernier"><p class="cdd-kicker">Le dernier numéro</p><h2 id="dernier-numero">Lundi 28 décembre 2026</h2><ul class="cdd-liste">
-<li><span class="rub">Actualité</span><a class="internal" href="/le-digest/articles/2026-12-28---en-serbie,-un-professeur-de-chimie-%C3%A9lu-pr%C3%A9sident-avec-plus-de-80--percent-des-voix-le-mouvement-%C3%A9tudiant-prend-la-derni%C3%A8re-cl%C3%A9-du-pouvoir">En Serbie, un professeur de chimie élu président avec plus de 80 % des voix : le mouvement étudiant prend la dernière clé du pouvoir</a></li>
-<li><span class="rub">Actualité</span><a class="internal" href="/le-digest/articles/2026-12-28---pour-aller-plus-loin%E2%80%A6-aura,-prompter,-%C2%AB-%C3%AAtre-cooked-%C2%BB-les-mots-de-2026">Pour aller plus loin… Aura, prompter, « être cooked » : les mots de 2026</a></li>
-<li><span class="rub">Sciences</span><a class="internal" href="/le-digest/articles/2026-12-28---sous-la-banquise,-en-pleine-nuit-polaire,-le-petit-peuple-de-l'oc%C3%A9an-ne-s'en-va-pas">Sous la banquise, en pleine nuit polaire, le petit peuple de l&#x27;océan ne s&#x27;en va pas</a></li>
-<li><span class="rub">Physique</span><a class="internal" href="/le-digest/articles/2026-12-28---le-casque-%C3%A0-r%C3%A9duction-de-bruit-faire-taire-un-son-en-en-ajoutant-un-autre">Le casque à réduction de bruit : faire taire un son en en ajoutant un autre</a></li>
-<li><span class="rub">Tech &amp; IA</span><a class="internal" href="/le-digest/articles/2026-12-28---des-pirates-nord-cor%C3%A9ens-ont-utilis%C3%A9-chatgpt,-gemini,-claude-et-grok-pour-voler-plus-de-400-millions-de-dollars">Des pirates nord-coréens ont utilisé ChatGPT, Gemini, Claude et Grok pour voler plus de 400 millions de dollars</a></li>
-<li><span class="rub">Ça s&#x27;est passé</span><a class="internal" href="/le-digest/articles/2026-12-28---28-d%C3%A9cembre-1895-33-spectateurs,-un-franc-la-place,-et-le-cin%C3%A9ma-commence">28 décembre 1895 : 33 spectateurs, un franc la place, et le cinéma commence</a></li>
-<li><span class="rub">Ça s&#x27;est passé</span><a class="internal" href="/le-digest/articles/2026-12-28---en-plus,-ce-jour-l%C3%A0%E2%80%A6-28-d%C3%A9cembre-1908-37-secondes,-puis-la-mer,-%C3%A0-messine">En plus, ce jour-là… 28 décembre 1908 : 37 secondes, puis la mer, à Messine</a></li>
-<li><span class="rub">Feuilleton France</span><a class="internal" href="/le-digest/articles/2026-12-28---%C3%A9pisode-67-%C2%B7-octobre-1789-5-et-6-octobre-1789-les-femmes-de-paris-vont-chercher-le-roi-%C3%A0-versailles">Épisode 67 · octobre 1789 : 5 et 6 octobre 1789 : les femmes de Paris vont chercher le roi à Versailles</a></li>
-<li><span class="rub">Feuilleton Brésil</span><a class="internal" href="/le-digest/articles/2026-12-28---%C3%A9pisode-24-%C2%B7-1808-dans-une-colonie-o%C3%B9-imprimer-%C3%A9tait-interdit,-la-premi%C3%A8re-presse-arrive-dans-les-bagages-du-roi">Épisode 24 · 1808 : dans une colonie où imprimer était interdit, la première presse arrive dans les bagages du roi</a></li>
-<li><span class="rub">Culture</span><a class="internal" href="/le-digest/articles/2026-12-28---28-d%C3%A9cembre-1612-galil%C3%A9e-voit-neptune%E2%80%A6-et-la-prend-pour-une-%C3%A9toile">28 décembre 1612 : Galilée voit Neptune… et la prend pour une étoile</a></li>
-<li><span class="rub">Jeu de société</span><a class="internal" href="/le-digest/articles/2026-12-28---chez-l'%C3%A9diteur-de-magic-et-de-donjons-et-dragons,-les-cr%C3%A9ateurs-votent-massivement-pour-un-syndicat">Chez l&#x27;éditeur de Magic et de Donjons et Dragons, les créateurs votent massivement pour un syndicat</a></li>
-<li><span class="rub">Jeu vidéo</span><a class="internal" href="/le-digest/articles/2026-12-28---untitled-goose-game-(2019)-une-oie,-une-liste-de-b%C3%AAtises,-et-le-jeu-d'infiltration-devient-une-com%C3%A9die">Untitled Goose Game (2019) : une oie, une liste de bêtises, et le jeu d&#x27;infiltration devient une comédie</a></li>
-<li><span class="rub">SF</span><a class="internal" href="/le-digest/articles/2026-12-28---le-serpent-du-r%C3%AAve-(vonda-n.-mcintyre)-une-gu%C3%A9risseuse,-trois-serpents-et-une-qu%C3%AAte">Le Serpent du rêve (Vonda N. McIntyre) : une guérisseuse, trois serpents et une quête</a></li>
-<li><span class="rub">Dossier</span><a class="internal" href="/le-digest/articles/2026-12-28---le-jeu-d'horreur-comment-le-jeu-vid%C3%A9o-a-appris-%C3%A0-faire-peur">Le jeu d&#x27;horreur : comment le jeu vidéo a appris à faire peur</a></li>
-</ul><p><a class="internal" href="/le-digest/2026-12-28">Lire le numéro en entier →</a></p></section>
+<section class="cdd-dernier"><p class="cdd-kicker">Le dernier numéro</p><h2 id="dernier-numero">Mardi 29 décembre 2026</h2><ul class="cdd-liste">
+<li><span class="rub">Actualité</span><a class="internal" href="/le-digest/articles/2026-12-29---%C3%A0-paris,-le-bhv-ferme-pour-de-bon-apr%C3%A8s-170-ans-650-salari%C3%A9s-dans-l'attente">À Paris, le BHV ferme pour de bon après 170 ans : 650 salariés dans l&#x27;attente</a></li>
+<li><span class="rub">Actualité</span><a class="internal" href="/le-digest/articles/2026-12-29---pour-aller-plus-loin%E2%80%A6-%C3%A9tats-unis-forts-de-leur-victoire,-les-d%C3%A9mocrates-veulent-r%C3%A9former-la-cour-supr%C3%AAme">Pour aller plus loin… États-Unis : forts de leur victoire, les démocrates veulent réformer la Cour suprême</a></li>
+<li><span class="rub">Sciences</span><a class="internal" href="/le-digest/articles/2026-12-29---une-fleur-de-100-millions-d'ann%C3%A9es-dormait-dans-un-caillou-de-mus%C3%A9e-depuis-plus-de-130-ans">Une fleur de 100 millions d&#x27;années dormait dans un caillou de musée depuis plus de 130 ans</a></li>
+<li><span class="rub">Physique</span><a class="internal" href="/le-digest/articles/2026-12-29---la-cocotte-minute-vingt-degr%C3%A9s-de-plus,-et-la-cuisson-va-trois-fois-plus-vite">La cocotte-minute : vingt degrés de plus, et la cuisson va trois fois plus vite</a></li>
+<li><span class="rub">Tech &amp; IA</span><a class="internal" href="/le-digest/articles/2026-12-29---chez-nvidia,-un-petit-mod%C3%A8le-d'ia-qui-repasse-plusieurs-fois-dans-ses-propres-couches-pour-mieux-r%C3%A9fl%C3%A9chir">Chez Nvidia, un petit modèle d&#x27;IA qui repasse plusieurs fois dans ses propres couches pour mieux réfléchir</a></li>
+<li><span class="rub">Ça s&#x27;est passé</span><a class="internal" href="/le-digest/articles/2026-12-29---29-d%C3%A9cembre-1170-quatre-chevaliers-tuent-l'archev%C3%AAque-thomas-becket-dans-sa-cath%C3%A9drale">29 décembre 1170 : quatre chevaliers tuent l&#x27;archevêque Thomas Becket dans sa cathédrale</a></li>
+<li><span class="rub">Ça s&#x27;est passé</span><a class="internal" href="/le-digest/articles/2026-12-29---en-plus,-ce-jour-l%C3%A0%E2%80%A6-29-d%C3%A9cembre-1890-le-massacre-de-wounded-knee">En plus, ce jour-là… 29 décembre 1890 : le massacre de Wounded Knee</a></li>
+<li><span class="rub">Feuilleton France</span><a class="internal" href="/le-digest/articles/2026-12-29---%C3%A9pisode-68-%C2%B7-1790-14-juillet-1790-sous-la-pluie,-la-france-vient-jurer-d'%C3%AAtre-unie-au-champ-de-mars">Épisode 68 · 1790 : 14 juillet 1790 : sous la pluie, la France vient jurer d&#x27;être unie au Champ-de-Mars</a></li>
+<li><span class="rub">Feuilleton Brésil</span><a class="internal" href="/le-digest/articles/2026-12-29---%C3%A9pisode-25-%C2%B7-1815-1818-pour-qu'un-roi-puisse-rester-%C3%A0-rio,-le-br%C3%A9sil-devient-un-royaume">Épisode 25 · 1815-1818 : pour qu&#x27;un roi puisse rester à Rio, le Brésil devient un royaume</a></li>
+<li><span class="rub">Culture</span><a class="internal" href="/le-digest/articles/2026-12-29---29-d%C3%A9cembre-1959-richard-feynman-propose-d'%C3%A9crire-l'encyclop%C3%A9die-sur-une-t%C3%AAte-d'%C3%A9pingle">29 décembre 1959 : Richard Feynman propose d&#x27;écrire l&#x27;encyclopédie sur une tête d&#x27;épingle</a></li>
+<li><span class="rub">Jeu de société</span><a class="internal" href="/le-digest/articles/2026-12-29---gloomhaven-(2017)-le-donjon-sans-d%C3%A9s-qui-a-domin%C3%A9-le-classement-des-joueurs-pendant-cinq-ans">Gloomhaven (2017) : le donjon sans dés qui a dominé le classement des joueurs pendant cinq ans</a></li>
+<li><span class="rub">Jeu vidéo</span><a class="internal" href="/le-digest/articles/2026-12-29---gesundheit!-le-cr%C3%A9ateur-d'un-petit-jeu-culte-d%C3%A9nonce-une-version-steam-sortie-de-nulle-part">Gesundheit! : le créateur d&#x27;un petit jeu culte dénonce une version Steam sortie de nulle part</a></li>
+<li><span class="rub">SF</span><a class="internal" href="/le-digest/articles/2026-12-29---%C2%AB-giants-%C2%BB-(edward-bryant)-des-fourmis-g%C3%A9antes-face-%C3%A0-la-loi-du-carr%C3%A9-et-du-cube">« giANTS » (Edward Bryant) : des fourmis géantes face à la loi du carré et du cube</a></li>
+<li><span class="rub">Dossier</span><a class="internal" href="/le-digest/articles/2026-12-29---bousculades-comment-une-foule-devient-mortelle,-et-comment-l'%C3%A9viter">Bousculades : comment une foule devient mortelle, et comment l&#x27;éviter</a></li>
+</ul><p><a class="internal" href="/le-digest/2026-12-29">Lire le numéro en entier →</a></p></section>
 <aside class="cdd-rubriques"><h3>Par rubrique</h3><ul>
-<li><a class="internal" href="/tags/digest/actualite"><span>Actualité</span><b>115</b></a></li>
-<li><a class="internal" href="/tags/digest/sciences"><span>Sciences</span><b>61</b></a></li>
-<li><a class="internal" href="/tags/digest/physique"><span>Physique du quotidien</span><b>50</b></a></li>
-<li><a class="internal" href="/tags/digest/tech-ia"><span>Tech &amp; IA</span><b>61</b></a></li>
-<li><a class="internal" href="/le-digest/ephemeride"><span>Ça s&#x27;est passé…</span><b>115</b></a></li>
-<li><a class="internal" href="/feuilletons/"><span>Feuilletons</span><b>43</b></a></li>
-<li><a class="internal" href="/tags/digest/culture"><span>Culture</span><b>62</b></a></li>
-<li><a class="internal" href="/tags/digest/jeux-societe"><span>Jeux de société</span><b>62</b></a></li>
-<li><a class="internal" href="/tags/digest/jeux-video"><span>Jeux vidéo</span><b>62</b></a></li>
-<li><a class="internal" href="/tags/digest/sf"><span>Science-fiction</span><b>62</b></a></li>
-<li><a class="internal" href="/tags/digest/dossier"><span>Dossiers</span><b>62</b></a></li>
-<li><a class="internal" href="/experiences/"><span>Expériences à tester</span><b>50</b></a></li>
+<li><a class="internal" href="/tags/digest/actualite"><span>Actualité</span><b>119</b></a></li>
+<li><a class="internal" href="/tags/digest/sciences"><span>Sciences</span><b>63</b></a></li>
+<li><a class="internal" href="/tags/digest/physique"><span>Physique du quotidien</span><b>52</b></a></li>
+<li><a class="internal" href="/tags/digest/tech-ia"><span>Tech &amp; IA</span><b>63</b></a></li>
+<li><a class="internal" href="/le-digest/ephemeride"><span>Ça s&#x27;est passé…</span><b>121</b></a></li>
+<li><a class="internal" href="/feuilletons/"><span>Feuilletons</span><b>47</b></a></li>
+<li><a class="internal" href="/tags/digest/culture"><span>Culture</span><b>64</b></a></li>
+<li><a class="internal" href="/tags/digest/jeux-societe"><span>Jeux de société</span><b>64</b></a></li>
+<li><a class="internal" href="/tags/digest/jeux-video"><span>Jeux vidéo</span><b>64</b></a></li>
+<li><a class="internal" href="/tags/digest/sf"><span>Science-fiction</span><b>64</b></a></li>
+<li><a class="internal" href="/tags/digest/dossier"><span>Dossiers</span><b>64</b></a></li>
+<li><a class="internal" href="/experiences/"><span>Expériences à tester</span><b>52</b></a></li>
 </ul></aside></div>
 
-<section class="cdd-creme"><p class="cdd-kicker">Éphéméride</p><h2 id="ca-s-est-passe">Ça s'est passé un 28 décembre</h2><p>Les « Histoire, ce jour-là » et les anniversaires, rangés par jour de l'année, quelle que soit l'année.</p><ul class="cdd-eph"><li><span class="an">1612</span><a class="internal" href="/le-digest/articles/2026-12-28---28-d%C3%A9cembre-1612-galil%C3%A9e-voit-neptune%E2%80%A6-et-la-prend-pour-une-%C3%A9toile">Galilée voit Neptune… et la prend pour une étoile</a></li><li><span class="an">1895</span><a class="internal" href="/le-digest/articles/2026-12-28---28-d%C3%A9cembre-1895-33-spectateurs,-un-franc-la-place,-et-le-cin%C3%A9ma-commence">33 spectateurs, un franc la place, et le cinéma commence</a></li><li><span class="an">1908</span><a class="internal" href="/le-digest/articles/2026-12-28---en-plus,-ce-jour-l%C3%A0%E2%80%A6-28-d%C3%A9cembre-1908-37-secondes,-puis-la-mer,-%C3%A0-messine">37 secondes, puis la mer, à Messine</a></li></ul><p class="cdd-liens"><a class="internal" href="/le-digest/ephemeride#j-12-27">← 27 décembre</a><a class="internal" href="/le-digest/ephemeride">Tous les jours de l'année →</a></p></section>
+<section class="cdd-creme"><p class="cdd-kicker">Éphéméride</p><h2 id="ca-s-est-passe">Ça s'est passé un 29 décembre</h2><p>Les « Histoire, ce jour-là » et les anniversaires, rangés par jour de l'année, quelle que soit l'année.</p><ul class="cdd-eph"><li><span class="an">1170</span><a class="internal" href="/le-digest/articles/2026-12-29---29-d%C3%A9cembre-1170-quatre-chevaliers-tuent-l'archev%C3%AAque-thomas-becket-dans-sa-cath%C3%A9drale">Quatre chevaliers tuent l&#x27;archevêque Thomas Becket dans sa cathédrale</a></li><li><span class="an">1890</span><a class="internal" href="/le-digest/articles/2026-12-29---en-plus,-ce-jour-l%C3%A0%E2%80%A6-29-d%C3%A9cembre-1890-le-massacre-de-wounded-knee">Le massacre de Wounded Knee</a></li><li><span class="an">1959</span><a class="internal" href="/le-digest/articles/2026-12-29---29-d%C3%A9cembre-1959-richard-feynman-propose-d'%C3%A9crire-l'encyclop%C3%A9die-sur-une-t%C3%AAte-d'%C3%A9pingle">Richard Feynman propose d&#x27;écrire l&#x27;encyclopédie sur une tête d&#x27;épingle</a></li></ul><p class="cdd-liens"><a class="internal" href="/le-digest/ephemeride#j-12-28">← 28 décembre</a><a class="internal" href="/le-digest/ephemeride">Tous les jours de l'année →</a></p></section>
 
 <h2 id="tous-les-numeros">Tous les numéros</h2>
 
@@ -66,7 +66,7 @@ description: Mon journal du matin, rangé par numéro, par rubrique et par date.
 <a class="num" href="/le-digest/2026-12-18" title="Vendredi 18 décembre 2026">18</a>
 <a class="num" href="/le-digest/2026-12-19" title="Samedi 19 décembre 2026">19</a>
 <a class="num" href="/le-digest/2026-12-20" title="Dimanche 20 décembre 2026">20</a>
-<span>21</span>
+<a class="num" href="/le-digest/2026-12-21" title="Lundi 21 décembre 2026">21</a>
 <a class="num" href="/le-digest/2026-12-22" title="Mardi 22 décembre 2026">22</a>
 <a class="num" href="/le-digest/2026-12-23" title="Mercredi 23 décembre 2026">23</a>
 <a class="num" href="/le-digest/2026-12-24" title="Jeudi 24 décembre 2026">24</a>
@@ -74,7 +74,7 @@ description: Mon journal du matin, rangé par numéro, par rubrique et par date.
 <a class="num" href="/le-digest/2026-12-26" title="Samedi 26 décembre 2026">26</a>
 <a class="num" href="/le-digest/2026-12-27" title="Dimanche 27 décembre 2026">27</a>
 <a class="num" href="/le-digest/2026-12-28" title="Lundi 28 décembre 2026">28</a>
-<span>29</span>
+<a class="num" href="/le-digest/2026-12-29" title="Mardi 29 décembre 2026">29</a>
 <span>30</span>
 <span>31</span>
 </div></div>

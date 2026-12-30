@@ -25,4 +25,4 @@ Le matin du 5 octobre, des femmes des marchés se rassemblent devant l'Hôtel de
 
 **Sources :** Wikipédia (« Journées des 5 et 6 octobre 1789 », français ; « Women's March on Versailles », anglais)
 
-<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-27---%C3%A9pisode-66-%C2%B7-1789-nuit-du-4-ao%C3%BBt-1789-en-une-s%C3%A9ance,-les-privil%C3%A8ges-tombent"><small>← Épisode 66</small>Nuit du 4 août 1789 : en une séance, les privilèges tombent</a><a class="droite" href="/feuilletons/histoire-de-france"><small>Tous les épisodes</small>Histoire de France</a></nav>
+<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-27---%C3%A9pisode-66-%C2%B7-1789-nuit-du-4-ao%C3%BBt-1789-en-une-s%C3%A9ance,-les-privil%C3%A8ges-tombent"><small>← Épisode 66</small>Nuit du 4 août 1789 : en une séance, les privilèges tombent</a><a class="droite" href="/le-digest/articles/2026-12-29---%C3%A9pisode-68-%C2%B7-1790-14-juillet-1790-sous-la-pluie,-la-france-vient-jurer-d'%C3%AAtre-unie-au-champ-de-mars"><small>Épisode 68 →</small>14 juillet 1790 : sous la pluie, la France vient jurer d&#x27;être unie au Champ-de-Mars</a></nav>

@@ -26,4 +26,4 @@ Les voix libres viennent alors de loin. À Londres, un Brésilien exilé, Hipól
 
 **Sources :** Wikipédia (« Imprensa no Brasil », « Impressão Régia (Rio de Janeiro) », portugais ; « Gazeta do Rio de Janeiro », anglais)
 
-<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-27---%C3%A9pisode-23-%C2%B7-1807-1808-poursuivie-par-napol%C3%A9on,-la-cour-du-portugal-s'enfuit-%C3%A0-rio"><small>← Épisode 23</small>Poursuivie par Napoléon, la cour du Portugal s&#x27;enfuit à Rio</a><a class="droite" href="/feuilletons/histoire-du-br%C3%A9sil"><small>Tous les épisodes</small>Histoire du Brésil</a></nav>
+<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-27---%C3%A9pisode-23-%C2%B7-1807-1808-poursuivie-par-napol%C3%A9on,-la-cour-du-portugal-s'enfuit-%C3%A0-rio"><small>← Épisode 23</small>Poursuivie par Napoléon, la cour du Portugal s&#x27;enfuit à Rio</a><a class="droite" href="/le-digest/articles/2026-12-29---%C3%A9pisode-25-%C2%B7-1815-1818-pour-qu'un-roi-puisse-rester-%C3%A0-rio,-le-br%C3%A9sil-devient-un-royaume"><small>Épisode 25 →</small>Pour qu&#x27;un roi puisse rester à Rio, le Brésil devient un royaume</a></nav>
