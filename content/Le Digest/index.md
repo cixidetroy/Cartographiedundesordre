@@ -5,41 +5,41 @@ description: Mon journal du matin, rangé par numéro, par rubrique et par date.
 
 <!-- Page construite par scripts/pages_digest.py : ne pas la modifier à la main. -->
 
-<div class="cdd-digest-tete"><p class="cdd-kicker">Chaque matin, un numéro</p><span class="cdd-orn cdd-orn-nord cdd-orn-short"></span><p>Mon journal du matin : l'actualité, les sciences, un peu de physique à tester, l'histoire, des jeux, de la science-fiction et un dossier. 64 numéros depuis le 27 octobre 2026.</p><button type="button" class="cdd-cherche" onclick="document.querySelector('.search-button')?.click()">Chercher dans le Digest…</button></div>
+<div class="cdd-digest-tete"><p class="cdd-kicker">Chaque matin, un numéro</p><span class="cdd-orn cdd-orn-nord cdd-orn-short"></span><p>Mon journal du matin : l'actualité, les sciences, un peu de physique à tester, l'histoire, des jeux, de la science-fiction et un dossier. 65 numéros depuis le 27 octobre 2026.</p><button type="button" class="cdd-cherche" onclick="document.querySelector('.search-button')?.click()">Chercher dans le Digest…</button></div>
 
 <div class="cdd-deux">
-<section class="cdd-dernier"><p class="cdd-kicker">Le dernier numéro</p><h2 id="dernier-numero">Mardi 29 décembre 2026</h2><ul class="cdd-liste">
-<li><span class="rub">Actualité</span><a class="internal" href="/le-digest/articles/2026-12-29---%C3%A0-paris,-le-bhv-ferme-pour-de-bon-apr%C3%A8s-170-ans-650-salari%C3%A9s-dans-l'attente">À Paris, le BHV ferme pour de bon après 170 ans : 650 salariés dans l&#x27;attente</a></li>
-<li><span class="rub">Actualité</span><a class="internal" href="/le-digest/articles/2026-12-29---pour-aller-plus-loin%E2%80%A6-%C3%A9tats-unis-forts-de-leur-victoire,-les-d%C3%A9mocrates-veulent-r%C3%A9former-la-cour-supr%C3%AAme">Pour aller plus loin… États-Unis : forts de leur victoire, les démocrates veulent réformer la Cour suprême</a></li>
-<li><span class="rub">Sciences</span><a class="internal" href="/le-digest/articles/2026-12-29---une-fleur-de-100-millions-d'ann%C3%A9es-dormait-dans-un-caillou-de-mus%C3%A9e-depuis-plus-de-130-ans">Une fleur de 100 millions d&#x27;années dormait dans un caillou de musée depuis plus de 130 ans</a></li>
-<li><span class="rub">Physique</span><a class="internal" href="/le-digest/articles/2026-12-29---la-cocotte-minute-vingt-degr%C3%A9s-de-plus,-et-la-cuisson-va-trois-fois-plus-vite">La cocotte-minute : vingt degrés de plus, et la cuisson va trois fois plus vite</a></li>
-<li><span class="rub">Tech &amp; IA</span><a class="internal" href="/le-digest/articles/2026-12-29---chez-nvidia,-un-petit-mod%C3%A8le-d'ia-qui-repasse-plusieurs-fois-dans-ses-propres-couches-pour-mieux-r%C3%A9fl%C3%A9chir">Chez Nvidia, un petit modèle d&#x27;IA qui repasse plusieurs fois dans ses propres couches pour mieux réfléchir</a></li>
-<li><span class="rub">Ça s&#x27;est passé</span><a class="internal" href="/le-digest/articles/2026-12-29---29-d%C3%A9cembre-1170-quatre-chevaliers-tuent-l'archev%C3%AAque-thomas-becket-dans-sa-cath%C3%A9drale">29 décembre 1170 : quatre chevaliers tuent l&#x27;archevêque Thomas Becket dans sa cathédrale</a></li>
-<li><span class="rub">Ça s&#x27;est passé</span><a class="internal" href="/le-digest/articles/2026-12-29---en-plus,-ce-jour-l%C3%A0%E2%80%A6-29-d%C3%A9cembre-1890-le-massacre-de-wounded-knee">En plus, ce jour-là… 29 décembre 1890 : le massacre de Wounded Knee</a></li>
-<li><span class="rub">Feuilleton France</span><a class="internal" href="/le-digest/articles/2026-12-29---%C3%A9pisode-68-%C2%B7-1790-14-juillet-1790-sous-la-pluie,-la-france-vient-jurer-d'%C3%AAtre-unie-au-champ-de-mars">Épisode 68 · 1790 : 14 juillet 1790 : sous la pluie, la France vient jurer d&#x27;être unie au Champ-de-Mars</a></li>
-<li><span class="rub">Feuilleton Brésil</span><a class="internal" href="/le-digest/articles/2026-12-29---%C3%A9pisode-25-%C2%B7-1815-1818-pour-qu'un-roi-puisse-rester-%C3%A0-rio,-le-br%C3%A9sil-devient-un-royaume">Épisode 25 · 1815-1818 : pour qu&#x27;un roi puisse rester à Rio, le Brésil devient un royaume</a></li>
-<li><span class="rub">Culture</span><a class="internal" href="/le-digest/articles/2026-12-29---29-d%C3%A9cembre-1959-richard-feynman-propose-d'%C3%A9crire-l'encyclop%C3%A9die-sur-une-t%C3%AAte-d'%C3%A9pingle">29 décembre 1959 : Richard Feynman propose d&#x27;écrire l&#x27;encyclopédie sur une tête d&#x27;épingle</a></li>
-<li><span class="rub">Jeu de société</span><a class="internal" href="/le-digest/articles/2026-12-29---gloomhaven-(2017)-le-donjon-sans-d%C3%A9s-qui-a-domin%C3%A9-le-classement-des-joueurs-pendant-cinq-ans">Gloomhaven (2017) : le donjon sans dés qui a dominé le classement des joueurs pendant cinq ans</a></li>
-<li><span class="rub">Jeu vidéo</span><a class="internal" href="/le-digest/articles/2026-12-29---gesundheit!-le-cr%C3%A9ateur-d'un-petit-jeu-culte-d%C3%A9nonce-une-version-steam-sortie-de-nulle-part">Gesundheit! : le créateur d&#x27;un petit jeu culte dénonce une version Steam sortie de nulle part</a></li>
-<li><span class="rub">SF</span><a class="internal" href="/le-digest/articles/2026-12-29---%C2%AB-giants-%C2%BB-(edward-bryant)-des-fourmis-g%C3%A9antes-face-%C3%A0-la-loi-du-carr%C3%A9-et-du-cube">« giANTS » (Edward Bryant) : des fourmis géantes face à la loi du carré et du cube</a></li>
-<li><span class="rub">Dossier</span><a class="internal" href="/le-digest/articles/2026-12-29---bousculades-comment-une-foule-devient-mortelle,-et-comment-l'%C3%A9viter">Bousculades : comment une foule devient mortelle, et comment l&#x27;éviter</a></li>
-</ul><p><a class="internal" href="/le-digest/2026-12-29">Lire le numéro en entier →</a></p></section>
+<section class="cdd-dernier"><p class="cdd-kicker">Le dernier numéro</p><h2 id="dernier-numero">Mercredi 30 décembre 2026</h2><ul class="cdd-liste">
+<li><span class="rub">Actualité</span><a class="internal" href="/le-digest/articles/2026-12-30---en-mongolie,-un-gar%C3%A7on-de-11-ans,-n%C3%A9-aux-%C3%A9tats-unis,-devient-le-chef-du-bouddhisme-du-pays">En Mongolie, un garçon de 11 ans, né aux États-Unis, devient le chef du bouddhisme du pays</a></li>
+<li><span class="rub">Actualité</span><a class="internal" href="/le-digest/articles/2026-12-30---pour-aller-plus-loin%E2%80%A6-%C3%A9pargne-retraite-les-parents-d'un-enfant-gravement-malade-ou-handicap%C3%A9-peuvent-d%C3%A9bloquer-leur-per">Pour aller plus loin… Épargne retraite : les parents d&#x27;un enfant gravement malade ou handicapé peuvent débloquer leur PER</a></li>
+<li><span class="rub">Sciences</span><a class="internal" href="/le-digest/articles/2026-12-30---le-v%C3%A9lociraptor-n'%C3%A9tait-pas-une-esp%C3%A8ce,-mais-quatre">Le vélociraptor n&#x27;était pas une espèce, mais quatre</a></li>
+<li><span class="rub">Physique</span><a class="internal" href="/le-digest/articles/2026-12-30---pourquoi-la-pluie-ne-nous-assomme-pas-la-vitesse-limite-des-gouttes">Pourquoi la pluie ne nous assomme pas : la vitesse limite des gouttes</a></li>
+<li><span class="rub">Tech &amp; IA</span><a class="internal" href="/le-digest/articles/2026-12-30---vodafone-pirat%C3%A9-au-royaume-uni-des-coordonn%C3%A9es-bancaires-de-pr%C3%A8s-de-25-000-clients-expos%C3%A9es">Vodafone piraté au Royaume-Uni : des coordonnées bancaires de près de 25 000 clients exposées</a></li>
+<li><span class="rub">Ça s&#x27;est passé</span><a class="internal" href="/le-digest/articles/2026-12-30---30-d%C3%A9cembre-1896-%C3%A0-manille,-l'espagne-fusille-jos%C3%A9-rizal,-l'%C3%A9crivain-qui-a-r%C3%A9veill%C3%A9-les-philippines">30 décembre 1896 : à Manille, l&#x27;Espagne fusille José Rizal, l&#x27;écrivain qui a réveillé les Philippines</a></li>
+<li><span class="rub">Ça s&#x27;est passé</span><a class="internal" href="/le-digest/articles/2026-12-30---en-plus,-ce-jour-l%C3%A0%E2%80%A6-30-d%C3%A9cembre-1916-l'assassinat-de-raspoutine">En plus, ce jour-là… 30 décembre 1916 : l&#x27;assassinat de Raspoutine</a></li>
+<li><span class="rub">Feuilleton France</span><a class="internal" href="/le-digest/articles/2026-12-30---%C3%A9pisode-69-%C2%B7-1791-juin-1791-le-roi-s'enfuit-d%C3%A9guis%C3%A9-en-valet,-et-un-ma%C3%AEtre-de-poste-le-reconna%C3%AEt">Épisode 69 · 1791 : Juin 1791 : le roi s&#x27;enfuit déguisé en valet, et un maître de poste le reconnaît</a></li>
+<li><span class="rub">Feuilleton Brésil</span><a class="internal" href="/le-digest/articles/2026-12-30---%C3%A9pisode-26-%C2%B7-1816-1831-des-artistes-fran%C3%A7ais-d%C3%A9barquent-%C3%A0-rio-pour-y-fonder-une-%C3%A9cole-des-beaux-arts">Épisode 26 · 1816-1831 : des artistes français débarquent à Rio pour y fonder une école des beaux-arts</a></li>
+<li><span class="rub">Culture</span><a class="internal" href="/le-digest/articles/2026-12-30---30-d%C3%A9cembre-1865-naissance-de-rudyard-kipling,-l'auteur-du-livre-de-la-jungle">30 décembre 1865 : naissance de Rudyard Kipling, l&#x27;auteur du Livre de la jungle</a></li>
+<li><span class="rub">Jeu de société</span><a class="internal" href="/le-digest/articles/2026-12-30---star-trek-space-hunt-captain-sonar-passe-dans-l'espace,-et-la-critique-reste-froide">Star Trek : Space Hunt : Captain Sonar passe dans l&#x27;espace, et la critique reste froide</a></li>
+<li><span class="rub">Jeu vidéo</span><a class="internal" href="/le-digest/articles/2026-12-30---superhot-(2016)-le-jeu-de-tir-o%C3%B9-le-temps-n'avance-que-quand-tu-bouges">Superhot (2016) : le jeu de tir où le temps n&#x27;avance que quand tu bouges</a></li>
+<li><span class="rub">SF</span><a class="internal" href="/le-digest/articles/2026-12-30---%C2%AB-sandkings-%C2%BB-%C2%AB-les-rois-des-sables-%C2%BB-(george-r.-r.-martin)-des-cr%C3%A9atures-qui-v%C3%A9n%C3%A8rent-leur-propri%C3%A9taire">« Sandkings » / « Les Rois des sables » (George R. R. Martin) : des créatures qui vénèrent leur propriétaire</a></li>
+<li><span class="rub">Dossier</span><a class="internal" href="/le-digest/articles/2026-12-30---les-guerres-de-l'opium-quand-la-chine-a-perdu-hong-kong">Les guerres de l&#x27;opium : quand la Chine a perdu Hong Kong</a></li>
+</ul><p><a class="internal" href="/le-digest/2026-12-30">Lire le numéro en entier →</a></p></section>
 <aside class="cdd-rubriques"><h3>Par rubrique</h3><ul>
-<li><a class="internal" href="/tags/digest/actualite"><span>Actualité</span><b>119</b></a></li>
-<li><a class="internal" href="/tags/digest/sciences"><span>Sciences</span><b>63</b></a></li>
-<li><a class="internal" href="/tags/digest/physique"><span>Physique du quotidien</span><b>52</b></a></li>
-<li><a class="internal" href="/tags/digest/tech-ia"><span>Tech &amp; IA</span><b>63</b></a></li>
-<li><a class="internal" href="/le-digest/ephemeride"><span>Ça s&#x27;est passé…</span><b>121</b></a></li>
-<li><a class="internal" href="/feuilletons/"><span>Feuilletons</span><b>47</b></a></li>
-<li><a class="internal" href="/tags/digest/culture"><span>Culture</span><b>64</b></a></li>
-<li><a class="internal" href="/tags/digest/jeux-societe"><span>Jeux de société</span><b>64</b></a></li>
-<li><a class="internal" href="/tags/digest/jeux-video"><span>Jeux vidéo</span><b>64</b></a></li>
-<li><a class="internal" href="/tags/digest/sf"><span>Science-fiction</span><b>64</b></a></li>
-<li><a class="internal" href="/tags/digest/dossier"><span>Dossiers</span><b>64</b></a></li>
-<li><a class="internal" href="/experiences/"><span>Expériences à tester</span><b>52</b></a></li>
+<li><a class="internal" href="/tags/digest/actualite"><span>Actualité</span><b>121</b></a></li>
+<li><a class="internal" href="/tags/digest/sciences"><span>Sciences</span><b>64</b></a></li>
+<li><a class="internal" href="/tags/digest/physique"><span>Physique du quotidien</span><b>53</b></a></li>
+<li><a class="internal" href="/tags/digest/tech-ia"><span>Tech &amp; IA</span><b>64</b></a></li>
+<li><a class="internal" href="/le-digest/ephemeride"><span>Ça s&#x27;est passé…</span><b>124</b></a></li>
+<li><a class="internal" href="/feuilletons/"><span>Feuilletons</span><b>49</b></a></li>
+<li><a class="internal" href="/tags/digest/culture"><span>Culture</span><b>65</b></a></li>
+<li><a class="internal" href="/tags/digest/jeux-societe"><span>Jeux de société</span><b>65</b></a></li>
+<li><a class="internal" href="/tags/digest/jeux-video"><span>Jeux vidéo</span><b>65</b></a></li>
+<li><a class="internal" href="/tags/digest/sf"><span>Science-fiction</span><b>65</b></a></li>
+<li><a class="internal" href="/tags/digest/dossier"><span>Dossiers</span><b>65</b></a></li>
+<li><a class="internal" href="/experiences/"><span>Expériences à tester</span><b>53</b></a></li>
 </ul></aside></div>
 
-<section class="cdd-creme"><p class="cdd-kicker">Éphéméride</p><h2 id="ca-s-est-passe">Ça s'est passé un 29 décembre</h2><p>Les « Histoire, ce jour-là » et les anniversaires, rangés par jour de l'année, quelle que soit l'année.</p><ul class="cdd-eph"><li><span class="an">1170</span><a class="internal" href="/le-digest/articles/2026-12-29---29-d%C3%A9cembre-1170-quatre-chevaliers-tuent-l'archev%C3%AAque-thomas-becket-dans-sa-cath%C3%A9drale">Quatre chevaliers tuent l&#x27;archevêque Thomas Becket dans sa cathédrale</a></li><li><span class="an">1890</span><a class="internal" href="/le-digest/articles/2026-12-29---en-plus,-ce-jour-l%C3%A0%E2%80%A6-29-d%C3%A9cembre-1890-le-massacre-de-wounded-knee">Le massacre de Wounded Knee</a></li><li><span class="an">1959</span><a class="internal" href="/le-digest/articles/2026-12-29---29-d%C3%A9cembre-1959-richard-feynman-propose-d'%C3%A9crire-l'encyclop%C3%A9die-sur-une-t%C3%AAte-d'%C3%A9pingle">Richard Feynman propose d&#x27;écrire l&#x27;encyclopédie sur une tête d&#x27;épingle</a></li></ul><p class="cdd-liens"><a class="internal" href="/le-digest/ephemeride#j-12-28">← 28 décembre</a><a class="internal" href="/le-digest/ephemeride">Tous les jours de l'année →</a></p></section>
+<section class="cdd-creme"><p class="cdd-kicker">Éphéméride</p><h2 id="ca-s-est-passe">Ça s'est passé un 30 décembre</h2><p>Les « Histoire, ce jour-là » et les anniversaires, rangés par jour de l'année, quelle que soit l'année.</p><ul class="cdd-eph"><li><span class="an">1865</span><a class="internal" href="/le-digest/articles/2026-12-30---30-d%C3%A9cembre-1865-naissance-de-rudyard-kipling,-l'auteur-du-livre-de-la-jungle">Naissance de Rudyard Kipling, l&#x27;auteur du Livre de la jungle</a></li><li><span class="an">1896</span><a class="internal" href="/le-digest/articles/2026-12-30---30-d%C3%A9cembre-1896-%C3%A0-manille,-l'espagne-fusille-jos%C3%A9-rizal,-l'%C3%A9crivain-qui-a-r%C3%A9veill%C3%A9-les-philippines">À Manille, l&#x27;Espagne fusille José Rizal, l&#x27;écrivain qui a réveillé les Philippines</a></li><li><span class="an">1916</span><a class="internal" href="/le-digest/articles/2026-12-30---en-plus,-ce-jour-l%C3%A0%E2%80%A6-30-d%C3%A9cembre-1916-l'assassinat-de-raspoutine">L&#x27;assassinat de Raspoutine</a></li></ul><p class="cdd-liens"><a class="internal" href="/le-digest/ephemeride#j-12-29">← 29 décembre</a><a class="internal" href="/le-digest/ephemeride">Tous les jours de l'année →</a></p></section>
 
 <h2 id="tous-les-numeros">Tous les numéros</h2>
 
@@ -75,7 +75,7 @@ description: Mon journal du matin, rangé par numéro, par rubrique et par date.
 <a class="num" href="/le-digest/2026-12-27" title="Dimanche 27 décembre 2026">27</a>
 <a class="num" href="/le-digest/2026-12-28" title="Lundi 28 décembre 2026">28</a>
 <a class="num" href="/le-digest/2026-12-29" title="Mardi 29 décembre 2026">29</a>
-<span>30</span>
+<a class="num" href="/le-digest/2026-12-30" title="Mercredi 30 décembre 2026">30</a>
 <span>31</span>
 </div></div>
 <div class="cdd-cal"><h3>Novembre 2026</h3><div class="grille"><b>L</b><b>M</b><b>M</b><b>J</b><b>V</b><b>S</b><b>D</b>

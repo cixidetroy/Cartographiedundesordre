@@ -7,7 +7,7 @@ description: Les « Histoire, ce jour-là » et les anniversaires du Digest, ran
 
 <div class="cdd-orn cdd-orn-japon cdd-orn-short"></div>
 
-Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, rangés par jour de l'année, quelle que soit l'année : 121 événements sur 64 jours pour l'instant. Le calendrier se remplit au fil des numéros.
+Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, rangés par jour de l'année, quelle que soit l'année : 124 événements sur 65 jours pour l'instant. Le calendrier se remplit au fil des numéros.
 
 ## Octobre
 
@@ -328,4 +328,10 @@ Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, ran
 <li><span class="an">1170</span><a class="internal" href="/le-digest/articles/2026-12-29---29-d%C3%A9cembre-1170-quatre-chevaliers-tuent-l'archev%C3%AAque-thomas-becket-dans-sa-cath%C3%A9drale">Quatre chevaliers tuent l&#x27;archevêque Thomas Becket dans sa cathédrale</a></li>
 <li><span class="an">1890</span><a class="internal" href="/le-digest/articles/2026-12-29---en-plus,-ce-jour-l%C3%A0%E2%80%A6-29-d%C3%A9cembre-1890-le-massacre-de-wounded-knee">Le massacre de Wounded Knee</a></li>
 <li><span class="an">1959</span><a class="internal" href="/le-digest/articles/2026-12-29---29-d%C3%A9cembre-1959-richard-feynman-propose-d'%C3%A9crire-l'encyclop%C3%A9die-sur-une-t%C3%AAte-d'%C3%A9pingle">Richard Feynman propose d&#x27;écrire l&#x27;encyclopédie sur une tête d&#x27;épingle</a></li>
+</ul></section>
+
+<section class="cdd-jour" id="j-12-30"><h3>30 décembre</h3><ul class="cdd-eph">
+<li><span class="an">1865</span><a class="internal" href="/le-digest/articles/2026-12-30---30-d%C3%A9cembre-1865-naissance-de-rudyard-kipling,-l'auteur-du-livre-de-la-jungle">Naissance de Rudyard Kipling, l&#x27;auteur du Livre de la jungle</a></li>
+<li><span class="an">1896</span><a class="internal" href="/le-digest/articles/2026-12-30---30-d%C3%A9cembre-1896-%C3%A0-manille,-l'espagne-fusille-jos%C3%A9-rizal,-l'%C3%A9crivain-qui-a-r%C3%A9veill%C3%A9-les-philippines">À Manille, l&#x27;Espagne fusille José Rizal, l&#x27;écrivain qui a réveillé les Philippines</a></li>
+<li><span class="an">1916</span><a class="internal" href="/le-digest/articles/2026-12-30---en-plus,-ce-jour-l%C3%A0%E2%80%A6-30-d%C3%A9cembre-1916-l'assassinat-de-raspoutine">L&#x27;assassinat de Raspoutine</a></li>
 </ul></section>

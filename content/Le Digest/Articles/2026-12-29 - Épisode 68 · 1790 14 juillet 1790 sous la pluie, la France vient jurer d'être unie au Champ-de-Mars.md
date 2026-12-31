@@ -26,4 +26,4 @@ Le jour venu, il pleut sans arrêt. Des délégués de tous les départements d�
 
 **Sources :** Wikipédia (« Fête de la Fédération », français et anglais)
 
-<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-28---%C3%A9pisode-67-%C2%B7-octobre-1789-5-et-6-octobre-1789-les-femmes-de-paris-vont-chercher-le-roi-%C3%A0-versailles"><small>← Épisode 67</small>5 et 6 octobre 1789 : les femmes de Paris vont chercher le roi à Versailles</a><a class="droite" href="/feuilletons/histoire-de-france"><small>Tous les épisodes</small>Histoire de France</a></nav>
+<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-28---%C3%A9pisode-67-%C2%B7-octobre-1789-5-et-6-octobre-1789-les-femmes-de-paris-vont-chercher-le-roi-%C3%A0-versailles"><small>← Épisode 67</small>5 et 6 octobre 1789 : les femmes de Paris vont chercher le roi à Versailles</a><a class="droite" href="/le-digest/articles/2026-12-30---%C3%A9pisode-69-%C2%B7-1791-juin-1791-le-roi-s'enfuit-d%C3%A9guis%C3%A9-en-valet,-et-un-ma%C3%AEtre-de-poste-le-reconna%C3%AEt"><small>Épisode 69 →</small>Juin 1791 : le roi s&#x27;enfuit déguisé en valet, et un maître de poste le reconnaît</a></nav>
