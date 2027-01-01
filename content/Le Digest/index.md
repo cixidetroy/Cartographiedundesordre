@@ -5,41 +5,41 @@ description: Mon journal du matin, rangé par numéro, par rubrique et par date.
 
 <!-- Page construite par scripts/pages_digest.py : ne pas la modifier à la main. -->
 
-<div class="cdd-digest-tete"><p class="cdd-kicker">Chaque matin, un numéro</p><span class="cdd-orn cdd-orn-nord cdd-orn-short"></span><p>Mon journal du matin : l'actualité, les sciences, un peu de physique à tester, l'histoire, des jeux, de la science-fiction et un dossier. 65 numéros depuis le 27 octobre 2026.</p><button type="button" class="cdd-cherche" onclick="document.querySelector('.search-button')?.click()">Chercher dans le Digest…</button></div>
+<div class="cdd-digest-tete"><p class="cdd-kicker">Chaque matin, un numéro</p><span class="cdd-orn cdd-orn-nord cdd-orn-short"></span><p>Mon journal du matin : l'actualité, les sciences, un peu de physique à tester, l'histoire, des jeux, de la science-fiction et un dossier. 66 numéros depuis le 27 octobre 2026.</p><button type="button" class="cdd-cherche" onclick="document.querySelector('.search-button')?.click()">Chercher dans le Digest…</button></div>
 
 <div class="cdd-deux">
-<section class="cdd-dernier"><p class="cdd-kicker">Le dernier numéro</p><h2 id="dernier-numero">Mercredi 30 décembre 2026</h2><ul class="cdd-liste">
-<li><span class="rub">Actualité</span><a class="internal" href="/le-digest/articles/2026-12-30---en-mongolie,-un-gar%C3%A7on-de-11-ans,-n%C3%A9-aux-%C3%A9tats-unis,-devient-le-chef-du-bouddhisme-du-pays">En Mongolie, un garçon de 11 ans, né aux États-Unis, devient le chef du bouddhisme du pays</a></li>
-<li><span class="rub">Actualité</span><a class="internal" href="/le-digest/articles/2026-12-30---pour-aller-plus-loin%E2%80%A6-%C3%A9pargne-retraite-les-parents-d'un-enfant-gravement-malade-ou-handicap%C3%A9-peuvent-d%C3%A9bloquer-leur-per">Pour aller plus loin… Épargne retraite : les parents d&#x27;un enfant gravement malade ou handicapé peuvent débloquer leur PER</a></li>
-<li><span class="rub">Sciences</span><a class="internal" href="/le-digest/articles/2026-12-30---le-v%C3%A9lociraptor-n'%C3%A9tait-pas-une-esp%C3%A8ce,-mais-quatre">Le vélociraptor n&#x27;était pas une espèce, mais quatre</a></li>
-<li><span class="rub">Physique</span><a class="internal" href="/le-digest/articles/2026-12-30---pourquoi-la-pluie-ne-nous-assomme-pas-la-vitesse-limite-des-gouttes">Pourquoi la pluie ne nous assomme pas : la vitesse limite des gouttes</a></li>
-<li><span class="rub">Tech &amp; IA</span><a class="internal" href="/le-digest/articles/2026-12-30---vodafone-pirat%C3%A9-au-royaume-uni-des-coordonn%C3%A9es-bancaires-de-pr%C3%A8s-de-25-000-clients-expos%C3%A9es">Vodafone piraté au Royaume-Uni : des coordonnées bancaires de près de 25 000 clients exposées</a></li>
-<li><span class="rub">Ça s&#x27;est passé</span><a class="internal" href="/le-digest/articles/2026-12-30---30-d%C3%A9cembre-1896-%C3%A0-manille,-l'espagne-fusille-jos%C3%A9-rizal,-l'%C3%A9crivain-qui-a-r%C3%A9veill%C3%A9-les-philippines">30 décembre 1896 : à Manille, l&#x27;Espagne fusille José Rizal, l&#x27;écrivain qui a réveillé les Philippines</a></li>
-<li><span class="rub">Ça s&#x27;est passé</span><a class="internal" href="/le-digest/articles/2026-12-30---en-plus,-ce-jour-l%C3%A0%E2%80%A6-30-d%C3%A9cembre-1916-l'assassinat-de-raspoutine">En plus, ce jour-là… 30 décembre 1916 : l&#x27;assassinat de Raspoutine</a></li>
-<li><span class="rub">Feuilleton France</span><a class="internal" href="/le-digest/articles/2026-12-30---%C3%A9pisode-69-%C2%B7-1791-juin-1791-le-roi-s'enfuit-d%C3%A9guis%C3%A9-en-valet,-et-un-ma%C3%AEtre-de-poste-le-reconna%C3%AEt">Épisode 69 · 1791 : Juin 1791 : le roi s&#x27;enfuit déguisé en valet, et un maître de poste le reconnaît</a></li>
-<li><span class="rub">Feuilleton Brésil</span><a class="internal" href="/le-digest/articles/2026-12-30---%C3%A9pisode-26-%C2%B7-1816-1831-des-artistes-fran%C3%A7ais-d%C3%A9barquent-%C3%A0-rio-pour-y-fonder-une-%C3%A9cole-des-beaux-arts">Épisode 26 · 1816-1831 : des artistes français débarquent à Rio pour y fonder une école des beaux-arts</a></li>
-<li><span class="rub">Culture</span><a class="internal" href="/le-digest/articles/2026-12-30---30-d%C3%A9cembre-1865-naissance-de-rudyard-kipling,-l'auteur-du-livre-de-la-jungle">30 décembre 1865 : naissance de Rudyard Kipling, l&#x27;auteur du Livre de la jungle</a></li>
-<li><span class="rub">Jeu de société</span><a class="internal" href="/le-digest/articles/2026-12-30---star-trek-space-hunt-captain-sonar-passe-dans-l'espace,-et-la-critique-reste-froide">Star Trek : Space Hunt : Captain Sonar passe dans l&#x27;espace, et la critique reste froide</a></li>
-<li><span class="rub">Jeu vidéo</span><a class="internal" href="/le-digest/articles/2026-12-30---superhot-(2016)-le-jeu-de-tir-o%C3%B9-le-temps-n'avance-que-quand-tu-bouges">Superhot (2016) : le jeu de tir où le temps n&#x27;avance que quand tu bouges</a></li>
-<li><span class="rub">SF</span><a class="internal" href="/le-digest/articles/2026-12-30---%C2%AB-sandkings-%C2%BB-%C2%AB-les-rois-des-sables-%C2%BB-(george-r.-r.-martin)-des-cr%C3%A9atures-qui-v%C3%A9n%C3%A8rent-leur-propri%C3%A9taire">« Sandkings » / « Les Rois des sables » (George R. R. Martin) : des créatures qui vénèrent leur propriétaire</a></li>
-<li><span class="rub">Dossier</span><a class="internal" href="/le-digest/articles/2026-12-30---les-guerres-de-l'opium-quand-la-chine-a-perdu-hong-kong">Les guerres de l&#x27;opium : quand la Chine a perdu Hong Kong</a></li>
-</ul><p><a class="internal" href="/le-digest/2026-12-30">Lire le numéro en entier →</a></p></section>
+<section class="cdd-dernier"><p class="cdd-kicker">Le dernier numéro</p><h2 id="dernier-numero">Jeudi 31 décembre 2026</h2><ul class="cdd-liste">
+<li><span class="rub">Actualité</span><a class="internal" href="/le-digest/articles/2026-12-31---ce-qui-change-le-1er-janvier-timbre-plus-cher,-gaz-en-hausse,-chaudi%C3%A8res-%C3%A0-gaz-bannies-du-neuf">Ce qui change le 1er janvier : timbre plus cher, gaz en hausse, chaudières à gaz bannies du neuf</a></li>
+<li><span class="rub">Actualité</span><a class="internal" href="/le-digest/articles/2026-12-31---pour-aller-plus-loin%E2%80%A6-guatemala-deux-tombes-royales-mayas-intactes,-et-l'ombre-d'une-cit%C3%A9-lointaine">Pour aller plus loin… Guatemala : deux tombes royales mayas intactes, et l&#x27;ombre d&#x27;une cité lointaine</a></li>
+<li><span class="rub">Sciences</span><a class="internal" href="/le-digest/articles/2026-12-31---du-bois-de-balsa-transform%C3%A9-en-film-transparent,-presque-aussi-r%C3%A9sistant-que-l'aluminium">Du bois de balsa transformé en film transparent, presque aussi résistant que l&#x27;aluminium</a></li>
+<li><span class="rub">Physique</span><a class="internal" href="/le-digest/articles/2026-12-31---pourquoi-le-gel-hydroalcoolique-s%C3%A8che-si-vite-et-refroidit-les-mains">Pourquoi le gel hydroalcoolique sèche si vite et refroidit les mains</a></li>
+<li><span class="rub">Tech &amp; IA</span><a class="internal" href="/le-digest/articles/2026-12-31---chatgpt-fabrique-maintenant-des-bruitages-et-des-musiques-%C3%A0-partir-d'une-phrase">ChatGPT fabrique maintenant des bruitages et des musiques à partir d&#x27;une phrase</a></li>
+<li><span class="rub">Ça s&#x27;est passé</span><a class="internal" href="/le-digest/articles/2026-12-31---31-d%C3%A9cembre-1999-%C3%A0-midi,-le-canal-de-panama-revient-au-panama">31 décembre 1999 : à midi, le canal de Panama revient au Panama</a></li>
+<li><span class="rub">Ça s&#x27;est passé</span><a class="internal" href="/le-digest/articles/2026-12-31---en-plus,-ce-jour-l%C3%A0%E2%80%A6-31-d%C3%A9cembre-1923-pour-la-premi%C3%A8re-fois,-la-radio-fait-entendre-big-ben">En plus, ce jour-là… 31 décembre 1923 : pour la première fois, la radio fait entendre Big Ben</a></li>
+<li><span class="rub">Feuilleton France</span><a class="internal" href="/le-digest/articles/2026-12-31---%C3%A9pisode-70-%C2%B7-1792-10-ao%C3%BBt-1792-paris-prend-les-tuileries,-et-la-royaut%C3%A9-s'effondre">Épisode 70 · 1792 : 10 août 1792 : Paris prend les Tuileries, et la royauté s&#x27;effondre</a></li>
+<li><span class="rub">Feuilleton Brésil</span><a class="internal" href="/le-digest/articles/2026-12-31---%C3%A9pisode-27-%C2%B7-1817-%C3%A0-recife,-un-coup-d'%C3%A9p%C3%A9e-d%C3%A9clenche-une-r%C3%A9publique-qui-dure-moins-de-trois-mois">Épisode 27 · 1817 : à Recife, un coup d&#x27;épée déclenche une république qui dure moins de trois mois</a></li>
+<li><span class="rub">Culture</span><a class="internal" href="/le-digest/articles/2026-12-31---31-d%C3%A9cembre-1879-edison-illumine-menlo-park-pour-le-r%C3%A9veillon">31 décembre 1879 : Edison illumine Menlo Park pour le réveillon</a></li>
+<li><span class="rub">Jeu de société</span><a class="internal" href="/le-digest/articles/2026-12-31---dobble-(2009)-le-jeu-de-rapidit%C3%A9-cach%C3%A9-dans-une-g%C3%A9om%C3%A9trie-%C3%A0-57-points">Dobble (2009) : le jeu de rapidité caché dans une géométrie à 57 points</a></li>
+<li><span class="rub">Jeu vidéo</span><a class="internal" href="/le-digest/articles/2026-12-31---lumi-a-cat-in-the-mist,-un-jeu-d'infiltration-o%C3%B9-l'on-est-un-chat,-sorti-le-jour-de-no%C3%ABl">Lumi : A Cat in the Mist, un jeu d&#x27;infiltration où l&#x27;on est un chat, sorti le jour de Noël</a></li>
+<li><span class="rub">SF</span><a class="internal" href="/le-digest/articles/2026-12-31---%C2%AB-enemy-mine-%C2%BB-(barry-b.-longyear)-un-humain-et-un-extraterrestre-naufrag%C3%A9s-ensemble">« Enemy Mine » (Barry B. Longyear) : un humain et un extraterrestre naufragés ensemble</a></li>
+<li><span class="rub">Dossier</span><a class="internal" href="/le-digest/articles/2026-12-31---le-paiement-sans-contact-ce-qui-se-passe-en-une-demi-seconde-entre-ta-carte-et-le-terminal">Le paiement sans contact : ce qui se passe en une demi-seconde entre ta carte et le terminal</a></li>
+</ul><p><a class="internal" href="/le-digest/2026-12-31">Lire le numéro en entier →</a></p></section>
 <aside class="cdd-rubriques"><h3>Par rubrique</h3><ul>
-<li><a class="internal" href="/tags/digest/actualite"><span>Actualité</span><b>121</b></a></li>
-<li><a class="internal" href="/tags/digest/sciences"><span>Sciences</span><b>64</b></a></li>
-<li><a class="internal" href="/tags/digest/physique"><span>Physique du quotidien</span><b>53</b></a></li>
-<li><a class="internal" href="/tags/digest/tech-ia"><span>Tech &amp; IA</span><b>64</b></a></li>
-<li><a class="internal" href="/le-digest/ephemeride"><span>Ça s&#x27;est passé…</span><b>124</b></a></li>
-<li><a class="internal" href="/feuilletons/"><span>Feuilletons</span><b>49</b></a></li>
-<li><a class="internal" href="/tags/digest/culture"><span>Culture</span><b>65</b></a></li>
-<li><a class="internal" href="/tags/digest/jeux-societe"><span>Jeux de société</span><b>65</b></a></li>
-<li><a class="internal" href="/tags/digest/jeux-video"><span>Jeux vidéo</span><b>65</b></a></li>
-<li><a class="internal" href="/tags/digest/sf"><span>Science-fiction</span><b>65</b></a></li>
-<li><a class="internal" href="/tags/digest/dossier"><span>Dossiers</span><b>65</b></a></li>
-<li><a class="internal" href="/experiences/"><span>Expériences à tester</span><b>53</b></a></li>
+<li><a class="internal" href="/tags/digest/actualite"><span>Actualité</span><b>123</b></a></li>
+<li><a class="internal" href="/tags/digest/sciences"><span>Sciences</span><b>65</b></a></li>
+<li><a class="internal" href="/tags/digest/physique"><span>Physique du quotidien</span><b>54</b></a></li>
+<li><a class="internal" href="/tags/digest/tech-ia"><span>Tech &amp; IA</span><b>65</b></a></li>
+<li><a class="internal" href="/le-digest/ephemeride"><span>Ça s&#x27;est passé…</span><b>127</b></a></li>
+<li><a class="internal" href="/feuilletons/"><span>Feuilletons</span><b>51</b></a></li>
+<li><a class="internal" href="/tags/digest/culture"><span>Culture</span><b>66</b></a></li>
+<li><a class="internal" href="/tags/digest/jeux-societe"><span>Jeux de société</span><b>66</b></a></li>
+<li><a class="internal" href="/tags/digest/jeux-video"><span>Jeux vidéo</span><b>66</b></a></li>
+<li><a class="internal" href="/tags/digest/sf"><span>Science-fiction</span><b>66</b></a></li>
+<li><a class="internal" href="/tags/digest/dossier"><span>Dossiers</span><b>66</b></a></li>
+<li><a class="internal" href="/experiences/"><span>Expériences à tester</span><b>54</b></a></li>
 </ul></aside></div>
 
-<section class="cdd-creme"><p class="cdd-kicker">Éphéméride</p><h2 id="ca-s-est-passe">Ça s'est passé un 30 décembre</h2><p>Les « Histoire, ce jour-là » et les anniversaires, rangés par jour de l'année, quelle que soit l'année.</p><ul class="cdd-eph"><li><span class="an">1865</span><a class="internal" href="/le-digest/articles/2026-12-30---30-d%C3%A9cembre-1865-naissance-de-rudyard-kipling,-l'auteur-du-livre-de-la-jungle">Naissance de Rudyard Kipling, l&#x27;auteur du Livre de la jungle</a></li><li><span class="an">1896</span><a class="internal" href="/le-digest/articles/2026-12-30---30-d%C3%A9cembre-1896-%C3%A0-manille,-l'espagne-fusille-jos%C3%A9-rizal,-l'%C3%A9crivain-qui-a-r%C3%A9veill%C3%A9-les-philippines">À Manille, l&#x27;Espagne fusille José Rizal, l&#x27;écrivain qui a réveillé les Philippines</a></li><li><span class="an">1916</span><a class="internal" href="/le-digest/articles/2026-12-30---en-plus,-ce-jour-l%C3%A0%E2%80%A6-30-d%C3%A9cembre-1916-l'assassinat-de-raspoutine">L&#x27;assassinat de Raspoutine</a></li></ul><p class="cdd-liens"><a class="internal" href="/le-digest/ephemeride#j-12-29">← 29 décembre</a><a class="internal" href="/le-digest/ephemeride">Tous les jours de l'année →</a></p></section>
+<section class="cdd-creme"><p class="cdd-kicker">Éphéméride</p><h2 id="ca-s-est-passe">Ça s'est passé un 31 décembre</h2><p>Les « Histoire, ce jour-là » et les anniversaires, rangés par jour de l'année, quelle que soit l'année.</p><ul class="cdd-eph"><li><span class="an">1879</span><a class="internal" href="/le-digest/articles/2026-12-31---31-d%C3%A9cembre-1879-edison-illumine-menlo-park-pour-le-r%C3%A9veillon">Edison illumine Menlo Park pour le réveillon</a></li><li><span class="an">1923</span><a class="internal" href="/le-digest/articles/2026-12-31---en-plus,-ce-jour-l%C3%A0%E2%80%A6-31-d%C3%A9cembre-1923-pour-la-premi%C3%A8re-fois,-la-radio-fait-entendre-big-ben">Pour la première fois, la radio fait entendre Big Ben</a></li><li><span class="an">1999</span><a class="internal" href="/le-digest/articles/2026-12-31---31-d%C3%A9cembre-1999-%C3%A0-midi,-le-canal-de-panama-revient-au-panama">À midi, le canal de Panama revient au Panama</a></li></ul><p class="cdd-liens"><a class="internal" href="/le-digest/ephemeride#j-12-30">← 30 décembre</a><a class="internal" href="/le-digest/ephemeride">Tous les jours de l'année →</a></p></section>
 
 <h2 id="tous-les-numeros">Tous les numéros</h2>
 
@@ -76,7 +76,7 @@ description: Mon journal du matin, rangé par numéro, par rubrique et par date.
 <a class="num" href="/le-digest/2026-12-28" title="Lundi 28 décembre 2026">28</a>
 <a class="num" href="/le-digest/2026-12-29" title="Mardi 29 décembre 2026">29</a>
 <a class="num" href="/le-digest/2026-12-30" title="Mercredi 30 décembre 2026">30</a>
-<span>31</span>
+<a class="num" href="/le-digest/2026-12-31" title="Jeudi 31 décembre 2026">31</a>
 </div></div>
 <div class="cdd-cal"><h3>Novembre 2026</h3><div class="grille"><b>L</b><b>M</b><b>M</b><b>J</b><b>V</b><b>S</b><b>D</b>
 <span></span><span></span><span></span><span></span><span></span><span></span>

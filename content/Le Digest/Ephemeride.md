@@ -7,7 +7,7 @@ description: Les « Histoire, ce jour-là » et les anniversaires du Digest, ran
 
 <div class="cdd-orn cdd-orn-japon cdd-orn-short"></div>
 
-Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, rangés par jour de l'année, quelle que soit l'année : 124 événements sur 65 jours pour l'instant. Le calendrier se remplit au fil des numéros.
+Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, rangés par jour de l'année, quelle que soit l'année : 127 événements sur 66 jours pour l'instant. Le calendrier se remplit au fil des numéros.
 
 ## Octobre
 
@@ -334,4 +334,10 @@ Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, ran
 <li><span class="an">1865</span><a class="internal" href="/le-digest/articles/2026-12-30---30-d%C3%A9cembre-1865-naissance-de-rudyard-kipling,-l'auteur-du-livre-de-la-jungle">Naissance de Rudyard Kipling, l&#x27;auteur du Livre de la jungle</a></li>
 <li><span class="an">1896</span><a class="internal" href="/le-digest/articles/2026-12-30---30-d%C3%A9cembre-1896-%C3%A0-manille,-l'espagne-fusille-jos%C3%A9-rizal,-l'%C3%A9crivain-qui-a-r%C3%A9veill%C3%A9-les-philippines">À Manille, l&#x27;Espagne fusille José Rizal, l&#x27;écrivain qui a réveillé les Philippines</a></li>
 <li><span class="an">1916</span><a class="internal" href="/le-digest/articles/2026-12-30---en-plus,-ce-jour-l%C3%A0%E2%80%A6-30-d%C3%A9cembre-1916-l'assassinat-de-raspoutine">L&#x27;assassinat de Raspoutine</a></li>
+</ul></section>
+
+<section class="cdd-jour" id="j-12-31"><h3>31 décembre</h3><ul class="cdd-eph">
+<li><span class="an">1879</span><a class="internal" href="/le-digest/articles/2026-12-31---31-d%C3%A9cembre-1879-edison-illumine-menlo-park-pour-le-r%C3%A9veillon">Edison illumine Menlo Park pour le réveillon</a></li>
+<li><span class="an">1923</span><a class="internal" href="/le-digest/articles/2026-12-31---en-plus,-ce-jour-l%C3%A0%E2%80%A6-31-d%C3%A9cembre-1923-pour-la-premi%C3%A8re-fois,-la-radio-fait-entendre-big-ben">Pour la première fois, la radio fait entendre Big Ben</a></li>
+<li><span class="an">1999</span><a class="internal" href="/le-digest/articles/2026-12-31---31-d%C3%A9cembre-1999-%C3%A0-midi,-le-canal-de-panama-revient-au-panama">À midi, le canal de Panama revient au Panama</a></li>
 </ul></section>

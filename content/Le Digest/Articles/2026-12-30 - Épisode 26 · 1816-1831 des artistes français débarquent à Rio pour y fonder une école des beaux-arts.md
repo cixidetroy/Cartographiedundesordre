@@ -26,4 +26,4 @@ Il faut dix ans de patience. L'Académie impériale des beaux-arts ouvre enfin l
 
 **Sources :** Wikipédia (« Missão Artística Francesa », portugais ; « Jean-Baptiste Debret », français)
 
-<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-29---%C3%A9pisode-25-%C2%B7-1815-1818-pour-qu'un-roi-puisse-rester-%C3%A0-rio,-le-br%C3%A9sil-devient-un-royaume"><small>← Épisode 25</small>Pour qu&#x27;un roi puisse rester à Rio, le Brésil devient un royaume</a><a class="droite" href="/feuilletons/histoire-du-br%C3%A9sil"><small>Tous les épisodes</small>Histoire du Brésil</a></nav>
+<nav class="cdd-prevnext"><a href="/le-digest/articles/2026-12-29---%C3%A9pisode-25-%C2%B7-1815-1818-pour-qu'un-roi-puisse-rester-%C3%A0-rio,-le-br%C3%A9sil-devient-un-royaume"><small>← Épisode 25</small>Pour qu&#x27;un roi puisse rester à Rio, le Brésil devient un royaume</a><a class="droite" href="/le-digest/articles/2026-12-31---%C3%A9pisode-27-%C2%B7-1817-%C3%A0-recife,-un-coup-d'%C3%A9p%C3%A9e-d%C3%A9clenche-une-r%C3%A9publique-qui-dure-moins-de-trois-mois"><small>Épisode 27 →</small>À Recife, un coup d&#x27;épée déclenche une république qui dure moins de trois mois</a></nav>
