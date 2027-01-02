@@ -7,7 +7,15 @@ description: Les « Histoire, ce jour-là » et les anniversaires du Digest, ran
 
 <div class="cdd-orn cdd-orn-japon cdd-orn-short"></div>
 
-Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, rangés par jour de l'année, quelle que soit l'année : 127 événements sur 66 jours pour l'instant. Le calendrier se remplit au fil des numéros.
+Les « Histoire, ce jour-là » et les anniversaires de naissance du Digest, rangés par jour de l'année, quelle que soit l'année : 129 événements sur 67 jours pour l'instant. Le calendrier se remplit au fil des numéros.
+
+## Janvier
+
+<section class="cdd-jour" id="j-01-02"><h3>2 janvier</h3><ul class="cdd-eph">
+<li><span class="an">1492</span><a class="internal" href="/le-digest/articles/2027-01-02---2-janvier-1492-grenade-se-rend,-et-le-dernier-royaume-musulman-d'espagne-dispara%C3%AEt">Grenade se rend, et le dernier royaume musulman d&#x27;Espagne disparaît</a></li>
+<li><span class="an">1959</span><a class="internal" href="/le-digest/articles/2027-01-02---en-plus,-ce-jour-l%C3%A0%E2%80%A6-2-janvier-1959-la-sonde-sovi%C3%A9tique-luna-1-rate-la-lune,-et-devient-le-premier-objet-humain-%C3%A0-quitter-la-terre-pour-de-bon">La sonde soviétique Luna 1 rate la Lune, et devient le premier objet humain à quitter la Terre pour de bon</a></li>
+</ul></section>
+
 
 ## Octobre
 

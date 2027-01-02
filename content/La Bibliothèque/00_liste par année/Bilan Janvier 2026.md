@@ -15,7 +15,7 @@ Janvier a été un mois de lecture **très dense** :
 
 📚 **Essais**
 
-- _Trois Mexiques_ de J. M. G. Le Clézio : une première partie assez froide, puis une suite beaucoup plus intéressante. Une lecture nuancée, qui m’a davantage convaincue sur la fin. Je ne connaissais Le Clézio que par une nouvelle étudiée au lycée qui m'avait profondément marquée, et j'ai retrouvé le style incroyable dans la deuxième partie. Dommage que le première paraissent plus une réponse à une autre personne qu'adressée aux lecteurs. 
+- _Trois Mexique_ de J. M. G. Le Clézio : une première partie assez froide, puis une suite beaucoup plus intéressante. Une lecture nuancée, qui m’a davantage convaincue sur la fin. Je ne connaissais Le Clézio que par une nouvelle étudiée au lycée qui m'avait profondément marquée, et j'ai retrouvé le style incroyable dans la deuxième partie. Dommage que le première paraissent plus une réponse à une autre personne qu'adressée aux lecteurs. 
     
 - _Faut-il en finir avec les contes de fée ?_ de Jennifer Tamas : un essai accessible, pas très poussé, mais stimulant. J’ai trouvé intéressant de découvrir des versions de contes oubliées ou mises de côté. Une lecture qui donne surtout envie d’aller lire ailleurs.
     

@@ -2,7 +2,7 @@
 tags:
   - histoire/xxe
 ---
-# [[Trois Mexiques]]
+# [[Trois Mexique]]
 
 — auteur : [[J. M. G. Le Clézio]]  
 — type : essai littéraire / portraits  

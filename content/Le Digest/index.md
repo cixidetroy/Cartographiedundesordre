@@ -25,17 +25,17 @@ description: Mon journal du matin, rangé par numéro, par rubrique et par date.
 <li><span class="rub">Dossier</span><a class="internal" href="/le-digest/articles/2026-12-31---le-paiement-sans-contact-ce-qui-se-passe-en-une-demi-seconde-entre-ta-carte-et-le-terminal">Le paiement sans contact : ce qui se passe en une demi-seconde entre ta carte et le terminal</a></li>
 </ul><p><a class="internal" href="/le-digest/2026-12-31">Lire le numéro en entier →</a></p></section>
 <aside class="cdd-rubriques"><h3>Par rubrique</h3><ul>
-<li><a class="internal" href="/tags/digest/actualite"><span>Actualité</span><b>123</b></a></li>
-<li><a class="internal" href="/tags/digest/sciences"><span>Sciences</span><b>65</b></a></li>
-<li><a class="internal" href="/tags/digest/physique"><span>Physique du quotidien</span><b>54</b></a></li>
-<li><a class="internal" href="/tags/digest/tech-ia"><span>Tech &amp; IA</span><b>65</b></a></li>
-<li><a class="internal" href="/le-digest/ephemeride"><span>Ça s&#x27;est passé…</span><b>127</b></a></li>
-<li><a class="internal" href="/feuilletons/"><span>Feuilletons</span><b>51</b></a></li>
-<li><a class="internal" href="/tags/digest/culture"><span>Culture</span><b>66</b></a></li>
-<li><a class="internal" href="/tags/digest/jeux-societe"><span>Jeux de société</span><b>66</b></a></li>
-<li><a class="internal" href="/tags/digest/jeux-video"><span>Jeux vidéo</span><b>66</b></a></li>
-<li><a class="internal" href="/tags/digest/sf"><span>Science-fiction</span><b>66</b></a></li>
-<li><a class="internal" href="/tags/digest/dossier"><span>Dossiers</span><b>66</b></a></li>
+<li><a class="internal" href="/tags/digest/actualite"><span>Actualité</span><b>125</b></a></li>
+<li><a class="internal" href="/tags/digest/sciences"><span>Sciences</span><b>66</b></a></li>
+<li><a class="internal" href="/tags/digest/physique"><span>Physique du quotidien</span><b>55</b></a></li>
+<li><a class="internal" href="/tags/digest/tech-ia"><span>Tech &amp; IA</span><b>66</b></a></li>
+<li><a class="internal" href="/le-digest/ephemeride"><span>Ça s&#x27;est passé…</span><b>129</b></a></li>
+<li><a class="internal" href="/feuilletons/"><span>Feuilletons</span><b>53</b></a></li>
+<li><a class="internal" href="/tags/digest/culture"><span>Culture</span><b>67</b></a></li>
+<li><a class="internal" href="/tags/digest/jeux-societe"><span>Jeux de société</span><b>67</b></a></li>
+<li><a class="internal" href="/tags/digest/jeux-video"><span>Jeux vidéo</span><b>67</b></a></li>
+<li><a class="internal" href="/tags/digest/sf"><span>Science-fiction</span><b>67</b></a></li>
+<li><a class="internal" href="/tags/digest/dossier"><span>Dossiers</span><b>67</b></a></li>
 <li><a class="internal" href="/experiences/"><span>Expériences à tester</span><b>54</b></a></li>
 </ul></aside></div>
 

@@ -37,7 +37,7 @@
    -- 386 pages, 7h43
    **Note : 5.5/10
 
-6. **[[Trois Mexiques]]**  
+6. **[[Trois Mexique]]**  
    — auteur : [[J. M. G. Le Clézio]]  
    — type : essai / portraits littéraires  
    — lecture : janvier 2026  
@@ -357,6 +357,12 @@
     — lecture : 1er avril-15 avril 2026  
     **Note : 7.5 / 10**
 
+67. **[[A song for a new day - Sarah Pinsker|A Song for a New Day]]**  
+    — autrice : [[Sarah Pinsker]]  
+    — type : roman / science-fiction  
+    — lecture : 15 avril 2026  
+    **Note : 8 / 10**
+
 ### Mai
 
 57. **[[Ne le dis à personne]]**  
@@ -437,8 +443,166 @@
     — lecture : 28 octobre 2026  
     **Note : 6 / 10**
 
-le chat du rabbin – tome 2 (en cours)
+### Décembre
 
+68. **[[La Vie invisible d'Addie LaRue]]**  
+    — autrice : [[V. E. Schwab]]  
+    — type : roman / fantasy  
+    — lecture : 1er octobre – 17 décembre 2026  
+    **Note : 3,5 / 10**
 
+69. **[[Jeffty Is Five]]**  
+    — auteur : [[Harlan Ellison]]  
+    — type : nouvelle / fantastique  
+    — lecture : décembre 2026  
+    **Note : 7 / 10**
 
+### Lectures 2026 sans date
 
+70. **[[Mitsuo – Tome 1]]**  
+    — scénario : [[Jérôme Hamon]]  
+    — dessin : [[Gijé]]  
+    — type : BD / roman graphique, drame  
+    — lecture : 2026 (date à préciser)  
+    **Note : 8 / 10**
+
+71. **[[Mitsuo – Tome 2]]**  
+    — scénario : [[Jérôme Hamon]]  
+    — dessin : [[Gijé]]  
+    — type : BD / roman graphique, drame  
+    — lecture : 2026 (date à préciser)  
+    **Note : 7 / 10**
+
+72. **[[Knight Club – Tome 1]]**  
+    — scénario : [[Arthur De Pins]]  
+    — dessin : [[Arthur De Pins]]  
+    — type : BD / aventure, comédie  
+    — lecture : 2026 (date à préciser)  
+    **Note : 8,5 / 10**
+
+73. **[[Terre ou Lune – Première partie]]**  
+    — scénario : [[Jade Khoo]]  
+    — dessin : [[Jade Khoo]]  
+    — type : BD / science-fiction  
+    — lecture : 2026 (date à préciser)  
+    **Note : 7 / 10**
+
+74. **[[Soli Deo Gloria]]**  
+    — scénario : [[Jean-Christophe Deveney]]  
+    — dessin : [[Édouard Cour]]  
+    — type : BD / roman graphique historique  
+    — lecture : 2026 (date à préciser)  
+    **Note : 9 / 10**
+
+75. **[[Le Chat du Rabbin – Tome 2]]**  
+    — scénario : [[Joann Sfar]]  
+    — dessin : [[Joann Sfar]]  
+    — type : BD / fable philosophique  
+    — lecture : 2026 (date à préciser)  
+    **Note : 7 / 10**
+
+76. **[[Le Chat du Rabbin – Tome 3]]**  
+    — scénario : [[Joann Sfar]]  
+    — dessin : [[Joann Sfar]]  
+    — type : BD / fable philosophique  
+    — lecture : 2026 (date à préciser)  
+    **Note : 6 / 10**
+
+77. **[[Le Chat du Rabbin – Tome 4]]**  
+    — scénario : [[Joann Sfar]]  
+    — dessin : [[Joann Sfar]]  
+    — type : BD / fable philosophique  
+    — lecture : 2026 (date à préciser)  
+    **Note : 6 / 10**
+
+78. **[[Le Chat du Rabbin – Tome 5]]**  
+    — scénario : [[Joann Sfar]]  
+    — dessin : [[Joann Sfar]]  
+    — type : BD / fable philosophique  
+    — lecture : 2026 (date à préciser)  
+    **Note : 5 / 10**
+
+79. **[[Le Chat du Rabbin – Tome 6]]**  
+    — scénario : [[Joann Sfar]]  
+    — dessin : [[Joann Sfar]]  
+    — type : BD / fable philosophique  
+    — lecture : 2026 (date à préciser)  
+    **Note : 5 / 10**
+
+80. **[[Promenons-nous dans l’espace – Tome 3]]**  
+    — auteur : [[Inuhiko Doronoda]]  
+    — type : manga / science-fiction  
+    — lecture : 2026 (date à préciser)  
+    **Note : 9 / 10**
+
+81. **[[Promenons-nous dans l’espace – Tome 4]]**  
+    — auteur : [[Inuhiko Doronoda]]  
+    — type : manga / science-fiction  
+    — lecture : 2026 (date à préciser)  
+    **Note : 9 / 10**
+
+82. **[[Thermae Romae – Tome 1]]**  
+    — autrice : [[Mari Yamazaki]]  
+    — type : manga / historique  
+    — lecture : 2026 (date à préciser)  
+    **Note : 5 / 10**
+
+83. **[[Thermae Romae – Tome 2]]**  
+    — autrice : [[Mari Yamazaki]]  
+    — type : manga / historique  
+    — lecture : 2026 (date à préciser)  
+    **Note : 5 / 10**
+
+84. **[[Demon Slayer – Tome 1]]**  
+    — auteur·ice : [[Koyoharu Gotouge]]  
+    — type : manga / fantastique  
+    — lecture : 2026 (date à préciser)  
+    **Note : 7 / 10**
+
+85. **[[Bride Stories – Tome 1]]**  
+    — autrice : [[Kaoru Mori]]  
+    — type : manga / historique  
+    — lecture : 2026 (date à préciser)  
+    **Note : 7,5 / 10**
+
+86. **[[Bride Stories – Tome 2]]**  
+    — autrice : [[Kaoru Mori]]  
+    — type : manga / historique  
+    — lecture : 2026 (date à préciser)  
+    **Note : 7 / 10**
+
+87. **[[L’Énigme de Turnglass]]**  
+    — auteur : [[Gareth Rubin]]  
+    — type : roman / policier  
+    — lecture : 2026 (date à préciser)  
+    **Note : 5,5 / 10**
+
+88. **[[La Tresse]]**  
+    — autrice : [[Laetitia Colombani]]  
+    — type : roman  
+    — lecture : 2026 (date à préciser)  
+    **Note : 8,5 / 10**
+
+89. **[[Un jour sans femme]]**  
+    — autrice : [[Laetitia Colombani]]  
+    — type : roman  
+    — lecture : 2026 (date à préciser)  
+    **Note : 9,5 / 10**
+
+90. **[[La Société protectrice des kaijus]]**  
+    — auteur : [[John Scalzi]]  
+    — type : roman / science-fiction  
+    — lecture : 2026 (date à préciser)  
+    **Note : 4,5 / 10**
+
+91. **[[Superméchant débutant]]**  
+    — auteur : [[John Scalzi]]  
+    — type : roman / science-fiction  
+    — lecture : 2026 (date à préciser)  
+    **Note : 6 / 10**
+
+92. **[[The River Has Roots]]**  
+    — autrice : [[Amal El-Mohtar]]  
+    — type : roman court / fantasy  
+    — lecture : 2026 (date à préciser)  
+    **Note : 8,5 / 10**
